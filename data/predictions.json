@@ -1,14 +1,14 @@
 {
   "schema_version": "1.0",
-  "generated_at_utc": "2026-12-06T05:54:46.194985+00:00",
+  "generated_at_utc": "2026-12-06T06:57:05.991841+00:00",
   "model": {
-    "trained_at": "2026-11-29T06:43:56.276025+00:00",
+    "trained_at": "2026-12-06T06:57:03.228290+00:00",
     "method": "DixonColes+Elo+XGBoost(isotonic)",
     "holdout_metrics": {
-      "n": 205,
-      "log_loss": 0.9598363637924194,
-      "brier": 0.5693912364291254,
-      "accuracy": 0.6,
+      "n": 203,
+      "log_loss": 1.1124249696731567,
+      "brier": 0.6126771495281106,
+      "accuracy": 0.5320197044334976,
       "market_log_loss": null
     }
   },
@@ -32,49 +32,49 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.445,
-        "draw": 0.2969,
-        "away": 0.2581
+        "home": 0.4151,
+        "draw": 0.3143,
+        "away": 0.2705
       },
       "market_probabilities": {
-        "home": 0.4186,
-        "draw": 0.3045,
-        "away": 0.2769
+        "home": 0.416,
+        "draw": 0.3044,
+        "away": 0.2795
       },
       "scoreline_top": [
         {
           "score": "1-1",
-          "p": 0.1291
+          "p": 0.1293
         },
         {
           "score": "1-0",
-          "p": 0.1083
+          "p": 0.1015
         },
         {
           "score": "2-1",
-          "p": 0.0919
+          "p": 0.0909
         },
         {
           "score": "2-0",
-          "p": 0.0855
+          "p": 0.0799
         },
         {
           "score": "0-0",
-          "p": 0.0825
+          "p": 0.0794
         }
       ],
       "expected_goals": {
-        "home": 1.5,
-        "away": 1.08
+        "home": 1.48,
+        "away": 1.14
       },
       "derived": {
-        "p_over_2_5": 0.4742,
-        "p_btts": 0.5173
+        "p_over_2_5": 0.486,
+        "p_btts": 0.5312
       },
       "ratings": {
-        "elo_home": 1517.9,
-        "elo_away": 1528.8,
-        "elo_diff": -10.9
+        "elo_home": 1507.5,
+        "elo_away": 1541.6,
+        "elo_diff": -34.2
       }
     },
     {
@@ -96,19 +96,19 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.4618,
-        "draw": 0.3302,
-        "away": 0.208
+        "home": 0.4769,
+        "draw": 0.3199,
+        "away": 0.2032
       },
       "market_probabilities": null,
       "scoreline_top": [
         {
           "score": "1-1",
-          "p": 0.1256
+          "p": 0.1247
         },
         {
           "score": "1-0",
-          "p": 0.107
+          "p": 0.1002
         },
         {
           "score": "2-1",
@@ -116,25 +116,25 @@
         },
         {
           "score": "2-0",
-          "p": 0.0889
+          "p": 0.0848
         },
         {
           "score": "0-0",
-          "p": 0.0776
+          "p": 0.0731
         }
       ],
       "expected_goals": {
-        "home": 1.57,
-        "away": 1.06
+        "home": 1.59,
+        "away": 1.11
       },
       "derived": {
-        "p_over_2_5": 0.4904,
-        "p_btts": 0.5244
+        "p_over_2_5": 0.5078,
+        "p_btts": 0.5411
       },
       "ratings": {
-        "elo_home": 1508.5,
+        "elo_home": 1505.3,
         "elo_away": 1496.4,
-        "elo_diff": 12.1
+        "elo_diff": 8.9
       }
     },
     {
@@ -156,49 +156,49 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.4328,
-        "draw": 0.3069,
-        "away": 0.2603
+        "home": 0.44,
+        "draw": 0.289,
+        "away": 0.2709
       },
       "market_probabilities": {
-        "home": 0.4061,
-        "draw": 0.2848,
-        "away": 0.3091
+        "home": 0.4048,
+        "draw": 0.2884,
+        "away": 0.3068
       },
       "scoreline_top": [
         {
           "score": "1-1",
-          "p": 0.1331
+          "p": 0.1309
         },
         {
           "score": "1-0",
-          "p": 0.1239
-        },
-        {
-          "score": "0-0",
-          "p": 0.099
-        },
-        {
-          "score": "2-0",
-          "p": 0.0913
+          "p": 0.1175
         },
         {
           "score": "2-1",
-          "p": 0.089
+          "p": 0.0914
+        },
+        {
+          "score": "2-0",
+          "p": 0.0912
+        },
+        {
+          "score": "0-0",
+          "p": 0.091
         }
       ],
       "expected_goals": {
-        "home": 1.4,
-        "away": 0.97
+        "home": 1.47,
+        "away": 1.0
       },
       "derived": {
-        "p_over_2_5": 0.4246,
-        "p_btts": 0.4759
+        "p_over_2_5": 0.4489,
+        "p_btts": 0.4939
       },
       "ratings": {
-        "elo_home": 1600.1,
-        "elo_away": 1571.2,
-        "elo_diff": 28.9
+        "elo_home": 1602.1,
+        "elo_away": 1558.1,
+        "elo_diff": 44.0
       }
     },
     {
@@ -220,45 +220,45 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.345,
-        "draw": 0.2903,
-        "away": 0.3647
+        "home": 0.3564,
+        "draw": 0.277,
+        "away": 0.3667
       },
       "market_probabilities": null,
       "scoreline_top": [
         {
           "score": "1-1",
-          "p": 0.1408
-        },
-        {
-          "score": "0-1",
-          "p": 0.1221
+          "p": 0.1415
         },
         {
           "score": "0-0",
-          "p": 0.1205
+          "p": 0.1249
+        },
+        {
+          "score": "0-1",
+          "p": 0.1244
         },
         {
           "score": "1-0",
-          "p": 0.1121
+          "p": 0.1135
         },
         {
           "score": "1-2",
-          "p": 0.0758
+          "p": 0.075
         }
       ],
       "expected_goals": {
-        "home": 1.04,
-        "away": 1.13
+        "home": 1.02,
+        "away": 1.12
       },
       "derived": {
-        "p_over_2_5": 0.37,
-        "p_btts": 0.4449
+        "p_over_2_5": 0.3608,
+        "p_btts": 0.4377
       },
       "ratings": {
         "elo_home": 1634.1,
-        "elo_away": 1676.4,
-        "elo_diff": -42.3
+        "elo_away": 1675.9,
+        "elo_diff": -41.8
       }
     },
     {
@@ -280,45 +280,45 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.3134,
-        "draw": 0.31,
-        "away": 0.3766
+        "home": 0.1584,
+        "draw": 0.3117,
+        "away": 0.53
       },
       "market_probabilities": null,
       "scoreline_top": [
         {
           "score": "1-1",
-          "p": 0.1322
+          "p": 0.1143
         },
         {
           "score": "0-1",
-          "p": 0.1196
-        },
-        {
-          "score": "0-0",
-          "p": 0.0943
+          "p": 0.1017
         },
         {
           "score": "1-2",
-          "p": 0.0899
+          "p": 0.0987
         },
         {
           "score": "0-2",
-          "p": 0.0898
+          "p": 0.0976
+        },
+        {
+          "score": "0-0",
+          "p": 0.0648
         }
       ],
       "expected_goals": {
-        "home": 1.0,
-        "away": 1.43
+        "home": 1.01,
+        "away": 1.82
       },
       "derived": {
-        "p_over_2_5": 0.4379,
-        "p_btts": 0.4871
+        "p_over_2_5": 0.5374,
+        "p_btts": 0.5387
       },
       "ratings": {
-        "elo_home": 1576.2,
-        "elo_away": 1619.5,
-        "elo_diff": -43.3
+        "elo_home": 1556.9,
+        "elo_away": 1628.7,
+        "elo_diff": -71.8
       }
     },
     {
@@ -340,23 +340,23 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.4726,
-        "draw": 0.2697,
-        "away": 0.2577
+        "home": 0.4554,
+        "draw": 0.2739,
+        "away": 0.2707
       },
       "market_probabilities": null,
       "scoreline_top": [
         {
           "score": "1-0",
-          "p": 0.1227
+          "p": 0.1209
         },
         {
           "score": "1-1",
-          "p": 0.119
+          "p": 0.1201
         },
         {
           "score": "2-0",
-          "p": 0.109
+          "p": 0.1073
         },
         {
           "score": "2-1",
@@ -364,21 +364,21 @@
         },
         {
           "score": "0-0",
-          "p": 0.0811
+          "p": 0.081
         }
       ],
       "expected_goals": {
-        "home": 1.7,
-        "away": 0.88
+        "home": 1.69,
+        "away": 0.9
       },
       "derived": {
-        "p_over_2_5": 0.4775,
-        "p_btts": 0.4853
+        "p_over_2_5": 0.479,
+        "p_btts": 0.4897
       },
       "ratings": {
         "elo_home": 1633.0,
-        "elo_away": 1562.2,
-        "elo_diff": 70.8
+        "elo_away": 1565.9,
+        "elo_diff": 67.1
       }
     },
     {
@@ -400,45 +400,45 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.1862,
-        "draw": 0.2428,
-        "away": 0.571
+        "home": 0.1235,
+        "draw": 0.2922,
+        "away": 0.5843
       },
       "market_probabilities": null,
       "scoreline_top": [
         {
-          "score": "0-2",
-          "p": 0.1144
-        },
-        {
           "score": "0-1",
-          "p": 0.1071
+          "p": 0.1199
         },
         {
           "score": "1-1",
-          "p": 0.1011
+          "p": 0.1155
+        },
+        {
+          "score": "0-2",
+          "p": 0.1114
         },
         {
           "score": "1-2",
-          "p": 0.0985
+          "p": 0.0974
         },
         {
-          "score": "0-3",
-          "p": 0.0779
+          "score": "0-0",
+          "p": 0.0766
         }
       ],
       "expected_goals": {
-        "home": 0.86,
-        "away": 2.04
+        "home": 0.87,
+        "away": 1.77
       },
       "derived": {
-        "p_over_2_5": 0.5552,
-        "p_btts": 0.5073
+        "p_over_2_5": 0.4934,
+        "p_btts": 0.4895
       },
       "ratings": {
-        "elo_home": 1537.6,
-        "elo_away": 1746.0,
-        "elo_diff": -208.4
+        "elo_home": 1545.3,
+        "elo_away": 1754.1,
+        "elo_diff": -208.9
       }
     },
     {
@@ -460,45 +460,45 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.1968,
-        "draw": 0.2458,
-        "away": 0.5574
+        "home": 0.1397,
+        "draw": 0.2327,
+        "away": 0.6277
       },
       "market_probabilities": null,
       "scoreline_top": [
         {
           "score": "1-1",
-          "p": 0.1053
+          "p": 0.1097
         },
         {
           "score": "0-2",
-          "p": 0.1022
+          "p": 0.0998
         },
         {
           "score": "1-2",
-          "p": 0.0996
+          "p": 0.0994
         },
         {
           "score": "0-1",
-          "p": 0.098
+          "p": 0.0992
         },
         {
           "score": "0-3",
-          "p": 0.0676
+          "p": 0.0634
         }
       ],
       "expected_goals": {
-        "home": 0.97,
-        "away": 1.98
+        "home": 1.0,
+        "away": 1.91
       },
       "derived": {
-        "p_over_2_5": 0.5674,
-        "p_btts": 0.5419
+        "p_over_2_5": 0.5545,
+        "p_btts": 0.5423
       },
       "ratings": {
-        "elo_home": 1497.7,
-        "elo_away": 1799.3,
-        "elo_diff": -301.6
+        "elo_home": 1521.9,
+        "elo_away": 1786.6,
+        "elo_diff": -264.8
       }
     },
     {
@@ -520,45 +520,45 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.6108,
-        "draw": 0.2252,
-        "away": 0.1641
+        "home": 0.6116,
+        "draw": 0.2081,
+        "away": 0.1803
       },
       "market_probabilities": null,
       "scoreline_top": [
         {
           "score": "2-1",
-          "p": 0.0948
+          "p": 0.0945
         },
         {
           "score": "1-1",
-          "p": 0.085
+          "p": 0.0852
         },
         {
           "score": "2-0",
-          "p": 0.0769
+          "p": 0.0755
         },
         {
           "score": "3-1",
-          "p": 0.074
+          "p": 0.0736
         },
         {
           "score": "1-0",
-          "p": 0.0617
+          "p": 0.0604
         }
       ],
       "expected_goals": {
         "home": 2.34,
-        "away": 1.23
+        "away": 1.25
       },
       "derived": {
-        "p_over_2_5": 0.6925,
-        "p_btts": 0.6443
+        "p_over_2_5": 0.6949,
+        "p_btts": 0.6492
       },
       "ratings": {
-        "elo_home": 1699.0,
-        "elo_away": 1512.1,
-        "elo_diff": 186.9
+        "elo_home": 1704.4,
+        "elo_away": 1523.4,
+        "elo_diff": 181.0
       }
     },
     {
@@ -580,45 +580,45 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.3566,
-        "draw": 0.2301,
-        "away": 0.4133
+        "home": 0.2543,
+        "draw": 0.337,
+        "away": 0.4088
       },
       "market_probabilities": null,
       "scoreline_top": [
         {
           "score": "1-2",
-          "p": 0.0904
+          "p": 0.085
         },
         {
           "score": "1-1",
-          "p": 0.09
+          "p": 0.0821
         },
         {
           "score": "2-2",
-          "p": 0.0678
+          "p": 0.0703
         },
         {
           "score": "2-1",
-          "p": 0.0644
+          "p": 0.0645
         },
         {
           "score": "1-3",
-          "p": 0.0634
+          "p": 0.0618
         }
       ],
       "expected_goals": {
-        "home": 1.5,
-        "away": 2.11
+        "home": 1.65,
+        "away": 2.18
       },
       "derived": {
-        "p_over_2_5": 0.6985,
-        "p_btts": 0.6867
+        "p_over_2_5": 0.7364,
+        "p_btts": 0.7213
       },
       "ratings": {
-        "elo_home": 1577.7,
-        "elo_away": 1703.0,
-        "elo_diff": -125.3
+        "elo_home": 1587.6,
+        "elo_away": 1707.1,
+        "elo_diff": -119.5
       }
     },
     {
@@ -640,45 +640,45 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.1952,
-        "draw": 0.2629,
-        "away": 0.5419
+        "home": 0.1035,
+        "draw": 0.2621,
+        "away": 0.6344
       },
       "market_probabilities": null,
       "scoreline_top": [
         {
           "score": "0-1",
-          "p": 0.1247
+          "p": 0.131
         },
         {
           "score": "0-2",
-          "p": 0.122
+          "p": 0.125
         },
         {
           "score": "1-1",
-          "p": 0.1081
+          "p": 0.11
         },
         {
           "score": "1-2",
-          "p": 0.0968
+          "p": 0.0957
         },
         {
-          "score": "0-3",
-          "p": 0.0764
+          "score": "0-0",
+          "p": 0.08
         }
       ],
       "expected_goals": {
-        "home": 0.79,
-        "away": 1.88
+        "home": 0.77,
+        "away": 1.83
       },
       "derived": {
-        "p_over_2_5": 0.4995,
-        "p_btts": 0.4691
+        "p_over_2_5": 0.4806,
+        "p_btts": 0.4547
       },
       "ratings": {
-        "elo_home": 1507.9,
-        "elo_away": 1868.8,
-        "elo_diff": -360.9
+        "elo_home": 1512.9,
+        "elo_away": 1876.0,
+        "elo_diff": -363.1
       }
     },
     {
@@ -700,49 +700,49 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.5911,
-        "draw": 0.2986,
-        "away": 0.1102
+        "home": 0.5306,
+        "draw": 0.3387,
+        "away": 0.1307
       },
       "market_probabilities": {
-        "home": 0.6488,
-        "draw": 0.2206,
-        "away": 0.1306
+        "home": 0.6483,
+        "draw": 0.2209,
+        "away": 0.1308
       },
       "scoreline_top": [
         {
           "score": "1-0",
-          "p": 0.1287
+          "p": 0.1303
         },
         {
           "score": "2-0",
-          "p": 0.1231
+          "p": 0.1229
         },
         {
           "score": "1-1",
-          "p": 0.1097
+          "p": 0.1115
         },
         {
           "score": "2-1",
-          "p": 0.0962
+          "p": 0.0959
         },
         {
           "score": "0-0",
-          "p": 0.0779
+          "p": 0.0806
         }
       ],
       "expected_goals": {
-        "home": 1.84,
+        "home": 1.81,
         "away": 0.78
       },
       "derived": {
-        "p_over_2_5": 0.4867,
-        "p_btts": 0.4612
+        "p_over_2_5": 0.4789,
+        "p_btts": 0.4584
       },
       "ratings": {
-        "elo_home": 1736.5,
+        "elo_home": 1732.9,
         "elo_away": 1629.2,
-        "elo_diff": 107.4
+        "elo_diff": 103.8
       }
     },
     {
@@ -764,49 +764,49 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.3928,
-        "draw": 0.3207,
-        "away": 0.2865
+        "home": 0.3985,
+        "draw": 0.2671,
+        "away": 0.3344
       },
       "market_probabilities": {
-        "home": 0.3601,
-        "draw": 0.3267,
-        "away": 0.3132
+        "home": 0.358,
+        "draw": 0.3282,
+        "away": 0.3138
       },
       "scoreline_top": [
         {
           "score": "0-0",
-          "p": 0.1902
+          "p": 0.191
         },
         {
           "score": "1-0",
-          "p": 0.1693
+          "p": 0.1717
         },
         {
           "score": "1-1",
-          "p": 0.136
+          "p": 0.1358
         },
         {
           "score": "0-1",
-          "p": 0.1292
+          "p": 0.1264
         },
         {
           "score": "2-0",
-          "p": 0.084
+          "p": 0.0864
         }
       ],
       "expected_goals": {
-        "home": 0.96,
-        "away": 0.74
+        "home": 0.97,
+        "away": 0.72
       },
       "derived": {
-        "p_over_2_5": 0.2411,
-        "p_btts": 0.3276
+        "p_over_2_5": 0.2405,
+        "p_btts": 0.3261
       },
       "ratings": {
-        "elo_home": 1555.9,
-        "elo_away": 1555.6,
-        "elo_diff": 0.4
+        "elo_home": 1546.4,
+        "elo_away": 1547.0,
+        "elo_diff": -0.6
       }
     },
     {
@@ -828,45 +828,45 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.5213,
-        "draw": 0.3373,
-        "away": 0.1414
+        "home": 0.5447,
+        "draw": 0.2988,
+        "away": 0.1564
       },
       "market_probabilities": null,
       "scoreline_top": [
         {
           "score": "1-0",
-          "p": 0.1795
+          "p": 0.1821
         },
         {
           "score": "2-0",
-          "p": 0.1454
+          "p": 0.1468
         },
         {
           "score": "0-0",
-          "p": 0.1225
+          "p": 0.1253
         },
         {
           "score": "1-1",
-          "p": 0.1102
+          "p": 0.1099
         },
         {
           "score": "2-1",
-          "p": 0.0827
+          "p": 0.0817
         }
       ],
       "expected_goals": {
         "home": 1.57,
-        "away": 0.57
+        "away": 0.56
       },
       "derived": {
-        "p_over_2_5": 0.3619,
-        "p_btts": 0.3489
+        "p_over_2_5": 0.3562,
+        "p_btts": 0.3431
       },
       "ratings": {
-        "elo_home": 1670.7,
-        "elo_away": 1515.7,
-        "elo_diff": 155.0
+        "elo_home": 1674.3,
+        "elo_away": 1514.5,
+        "elo_diff": 159.8
       }
     },
     {
@@ -888,49 +888,49 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.5125,
-        "draw": 0.261,
-        "away": 0.2264
+        "home": 0.5196,
+        "draw": 0.253,
+        "away": 0.2275
       },
       "market_probabilities": {
-        "home": 0.4742,
+        "home": 0.4747,
         "draw": 0.2561,
-        "away": 0.2697
+        "away": 0.2692
       },
       "scoreline_top": [
         {
-          "score": "2-0",
-          "p": 0.1005
+          "score": "2-1",
+          "p": 0.099
         },
         {
-          "score": "2-1",
-          "p": 0.0989
+          "score": "2-0",
+          "p": 0.0983
         },
         {
           "score": "1-1",
-          "p": 0.0956
+          "p": 0.0962
         },
         {
           "score": "1-0",
-          "p": 0.0881
+          "p": 0.086
         },
         {
-          "score": "3-0",
-          "p": 0.0727
+          "score": "3-1",
+          "p": 0.0714
         }
       ],
       "expected_goals": {
         "home": 2.17,
-        "away": 0.98
+        "away": 1.01
       },
       "derived": {
-        "p_over_2_5": 0.6105,
-        "p_btts": 0.5593
+        "p_over_2_5": 0.6141,
+        "p_btts": 0.5665
       },
       "ratings": {
-        "elo_home": 1604.4,
-        "elo_away": 1486.4,
-        "elo_diff": 118.1
+        "elo_home": 1593.6,
+        "elo_away": 1486.7,
+        "elo_diff": 106.8
       }
     },
     {
@@ -952,45 +952,45 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.4968,
-        "draw": 0.2461,
-        "away": 0.2571
+        "home": 0.4661,
+        "draw": 0.2344,
+        "away": 0.2995
       },
       "market_probabilities": null,
       "scoreline_top": [
         {
           "score": "1-1",
-          "p": 0.1075
+          "p": 0.1126
         },
         {
           "score": "2-1",
-          "p": 0.0984
-        },
-        {
-          "score": "2-0",
-          "p": 0.0853
+          "p": 0.0973
         },
         {
           "score": "1-0",
-          "p": 0.0839
+          "p": 0.0852
         },
         {
-          "score": "3-1",
-          "p": 0.0629
+          "score": "2-0",
+          "p": 0.0826
+        },
+        {
+          "score": "1-2",
+          "p": 0.063
         }
       ],
       "expected_goals": {
-        "home": 1.92,
-        "away": 1.15
+        "home": 1.82,
+        "away": 1.18
       },
       "derived": {
-        "p_over_2_5": 0.5928,
-        "p_btts": 0.5889
+        "p_over_2_5": 0.5763,
+        "p_btts": 0.5856
       },
       "ratings": {
-        "elo_home": 1673.8,
-        "elo_away": 1638.0,
-        "elo_diff": 35.8
+        "elo_home": 1649.7,
+        "elo_away": 1650.7,
+        "elo_diff": -1.0
       }
     },
     {
@@ -1012,45 +1012,45 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.4177,
-        "draw": 0.2934,
-        "away": 0.2889
+        "home": 0.3852,
+        "draw": 0.3155,
+        "away": 0.2993
       },
       "market_probabilities": null,
       "scoreline_top": [
         {
           "score": "1-1",
-          "p": 0.1284
-        },
-        {
-          "score": "1-0",
-          "p": 0.0874
+          "p": 0.1245
         },
         {
           "score": "2-1",
-          "p": 0.085
-        },
-        {
-          "score": "0-1",
-          "p": 0.0821
+          "p": 0.0845
         },
         {
           "score": "1-2",
-          "p": 0.0802
+          "p": 0.0826
+        },
+        {
+          "score": "1-0",
+          "p": 0.0784
+        },
+        {
+          "score": "0-1",
+          "p": 0.0765
         }
       ],
       "expected_goals": {
-        "home": 1.39,
-        "away": 1.31
+        "home": 1.43,
+        "away": 1.4
       },
       "derived": {
-        "p_over_2_5": 0.5062,
-        "p_btts": 0.5542
+        "p_over_2_5": 0.5369,
+        "p_btts": 0.5787
       },
       "ratings": {
-        "elo_home": 1599.2,
-        "elo_away": 1584.6,
-        "elo_diff": 14.6
+        "elo_home": 1591.8,
+        "elo_away": 1585.9,
+        "elo_diff": 5.9
       }
     },
     {
@@ -1072,49 +1072,49 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.48,
-        "draw": 0.262,
-        "away": 0.2579
+        "home": 0.5133,
+        "draw": 0.236,
+        "away": 0.2507
       },
       "market_probabilities": {
         "home": 0.5668,
-        "draw": 0.239,
-        "away": 0.1942
+        "draw": 0.2388,
+        "away": 0.1944
       },
       "scoreline_top": [
         {
           "score": "1-1",
-          "p": 0.1353
+          "p": 0.1367
         },
         {
           "score": "1-0",
-          "p": 0.1235
+          "p": 0.123
         },
         {
           "score": "0-0",
-          "p": 0.103
+          "p": 0.1055
         },
         {
           "score": "0-1",
-          "p": 0.0896
+          "p": 0.0919
         },
         {
-          "score": "2-0",
-          "p": 0.0872
+          "score": "2-1",
+          "p": 0.0854
         }
       ],
       "expected_goals": {
-        "home": 1.34,
-        "away": 0.99
+        "home": 1.32,
+        "away": 1.0
       },
       "derived": {
-        "p_over_2_5": 0.4137,
-        "p_btts": 0.4717
+        "p_over_2_5": 0.4081,
+        "p_btts": 0.4694
       },
       "ratings": {
-        "elo_home": 1563.2,
+        "elo_home": 1550.4,
         "elo_away": 1497.9,
-        "elo_diff": 65.3
+        "elo_diff": 52.5
       }
     },
     {
@@ -1136,45 +1136,45 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.4853,
-        "draw": 0.2932,
-        "away": 0.2216
+        "home": 0.4726,
+        "draw": 0.2822,
+        "away": 0.2451
       },
       "market_probabilities": null,
       "scoreline_top": [
         {
           "score": "1-1",
-          "p": 0.1133
+          "p": 0.1191
         },
         {
           "score": "2-1",
-          "p": 0.0967
+          "p": 0.0959
         },
         {
           "score": "1-0",
-          "p": 0.0847
+          "p": 0.0915
         },
         {
           "score": "2-0",
-          "p": 0.0806
+          "p": 0.0826
         },
         {
           "score": "1-2",
-          "p": 0.0647
+          "p": 0.0657
         }
       ],
       "expected_goals": {
-        "home": 1.79,
-        "away": 1.2
+        "home": 1.7,
+        "away": 1.16
       },
       "derived": {
-        "p_over_2_5": 0.5748,
-        "p_btts": 0.5875
+        "p_over_2_5": 0.5439,
+        "p_btts": 0.5667
       },
       "ratings": {
-        "elo_home": 1513.6,
-        "elo_away": 1562.0,
-        "elo_diff": -48.4
+        "elo_home": 1514.4,
+        "elo_away": 1560.1,
+        "elo_diff": -45.6
       }
     },
     {
@@ -1196,40 +1196,40 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.4379,
-        "draw": 0.2973,
-        "away": 0.2648
+        "home": 0.432,
+        "draw": 0.2932,
+        "away": 0.2748
       },
       "market_probabilities": null,
       "scoreline_top": [
         {
           "score": "1-1",
-          "p": 0.1378
+          "p": 0.1384
         },
         {
           "score": "1-0",
-          "p": 0.1248
+          "p": 0.1245
         },
         {
           "score": "0-0",
-          "p": 0.1102
+          "p": 0.1112
         },
         {
           "score": "0-1",
-          "p": 0.0972
+          "p": 0.0973
         },
         {
           "score": "2-0",
-          "p": 0.0831
+          "p": 0.0829
         }
       ],
       "expected_goals": {
-        "home": 1.27,
+        "home": 1.26,
         "away": 1.0
       },
       "derived": {
-        "p_over_2_5": 0.395,
-        "p_btts": 0.4604
+        "p_over_2_5": 0.3936,
+        "p_btts": 0.4599
       },
       "ratings": {
         "elo_home": 1500.0,
@@ -1256,49 +1256,49 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.7538,
-        "draw": 0.1656,
-        "away": 0.0806
+        "home": 0.7488,
+        "draw": 0.1697,
+        "away": 0.0815
       },
       "market_probabilities": {
-        "home": 0.8106,
-        "draw": 0.1145,
-        "away": 0.0749
+        "home": 0.8105,
+        "draw": 0.1148,
+        "away": 0.0747
       },
       "scoreline_top": [
         {
           "score": "2-0",
-          "p": 0.1143
+          "p": 0.1114
         },
         {
           "score": "2-1",
-          "p": 0.0962
+          "p": 0.0969
         },
         {
           "score": "1-0",
-          "p": 0.0951
-        },
-        {
-          "score": "3-0",
-          "p": 0.0878
+          "p": 0.0932
         },
         {
           "score": "1-1",
-          "p": 0.0876
+          "p": 0.0894
+        },
+        {
+          "score": "3-0",
+          "p": 0.0848
         }
       ],
       "expected_goals": {
-        "home": 2.3,
-        "away": 0.84
+        "home": 2.28,
+        "away": 0.87
       },
       "derived": {
-        "p_over_2_5": 0.6084,
-        "p_btts": 0.5163
+        "p_over_2_5": 0.6099,
+        "p_btts": 0.5261
       },
       "ratings": {
-        "elo_home": 1633.4,
+        "elo_home": 1619.7,
         "elo_away": 1500.0,
-        "elo_diff": 133.4
+        "elo_diff": 119.7
       }
     },
     {
@@ -1320,40 +1320,40 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.2339,
-        "draw": 0.3216,
-        "away": 0.4445
+        "home": 0.1974,
+        "draw": 0.3196,
+        "away": 0.483
       },
       "market_probabilities": null,
       "scoreline_top": [
         {
           "score": "1-1",
-          "p": 0.1261
+          "p": 0.1268
         },
         {
           "score": "0-1",
-          "p": 0.1136
+          "p": 0.1127
         },
         {
           "score": "1-2",
-          "p": 0.0943
+          "p": 0.0941
         },
         {
           "score": "0-2",
-          "p": 0.0938
+          "p": 0.093
         },
         {
           "score": "0-0",
-          "p": 0.082
+          "p": 0.0825
         }
       ],
       "expected_goals": {
         "home": 1.01,
-        "away": 1.57
+        "away": 1.56
       },
       "derived": {
-        "p_over_2_5": 0.4754,
-        "p_btts": 0.5081
+        "p_over_2_5": 0.4753,
+        "p_btts": 0.5095
       },
       "ratings": {
         "elo_home": 1500.0,
@@ -1380,45 +1380,45 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.6044,
-        "draw": 0.2282,
-        "away": 0.1674
+        "home": 0.6513,
+        "draw": 0.174,
+        "away": 0.1747
       },
       "market_probabilities": null,
       "scoreline_top": [
         {
           "score": "2-1",
-          "p": 0.096
+          "p": 0.0948
         },
         {
           "score": "1-1",
-          "p": 0.0882
+          "p": 0.0842
         },
         {
           "score": "2-0",
-          "p": 0.0794
+          "p": 0.0782
         },
         {
           "score": "3-1",
-          "p": 0.0731
+          "p": 0.0748
         },
         {
           "score": "1-0",
-          "p": 0.0654
+          "p": 0.0618
         }
       ],
       "expected_goals": {
-        "home": 2.28,
+        "home": 2.37,
         "away": 1.21
       },
       "derived": {
-        "p_over_2_5": 0.6775,
-        "p_btts": 0.6339
+        "p_over_2_5": 0.6936,
+        "p_btts": 0.6408
       },
       "ratings": {
-        "elo_home": 1736.0,
-        "elo_away": 1681.8,
-        "elo_diff": 54.3
+        "elo_home": 1734.0,
+        "elo_away": 1659.7,
+        "elo_diff": 74.3
       }
     },
     {
@@ -1440,45 +1440,45 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.4322,
-        "draw": 0.2353,
-        "away": 0.3324
+        "home": 0.459,
+        "draw": 0.226,
+        "away": 0.315
       },
       "market_probabilities": null,
       "scoreline_top": [
         {
           "score": "1-1",
-          "p": 0.1123
+          "p": 0.1117
         },
         {
           "score": "2-1",
-          "p": 0.0865
+          "p": 0.0876
         },
         {
           "score": "1-2",
-          "p": 0.0809
-        },
-        {
-          "score": "1-0",
-          "p": 0.0655
+          "p": 0.0794
         },
         {
           "score": "2-2",
-          "p": 0.0654
+          "p": 0.0656
+        },
+        {
+          "score": "1-0",
+          "p": 0.0653
         }
       ],
       "expected_goals": {
-        "home": 1.62,
-        "away": 1.51
+        "home": 1.65,
+        "away": 1.5
       },
       "derived": {
-        "p_over_2_5": 0.6049,
-        "p_btts": 0.6299
+        "p_over_2_5": 0.6094,
+        "p_btts": 0.633
       },
       "ratings": {
-        "elo_home": 1869.3,
-        "elo_away": 1836.1,
-        "elo_diff": 33.2
+        "elo_home": 1881.3,
+        "elo_away": 1839.0,
+        "elo_diff": 42.4
       }
     },
     {
@@ -1500,45 +1500,45 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.3472,
-        "draw": 0.3317,
-        "away": 0.3211
+        "home": 0.3328,
+        "draw": 0.3006,
+        "away": 0.3666
       },
       "market_probabilities": null,
       "scoreline_top": [
         {
-          "score": "0-1",
-          "p": 0.1292
+          "score": "1-1",
+          "p": 0.1285
         },
         {
-          "score": "1-1",
-          "p": 0.1267
+          "score": "0-1",
+          "p": 0.1257
         },
         {
           "score": "0-2",
-          "p": 0.104
+          "p": 0.1002
         },
         {
           "score": "0-0",
-          "p": 0.0938
+          "p": 0.0935
         },
         {
           "score": "1-2",
-          "p": 0.0929
+          "p": 0.0926
         }
       ],
       "expected_goals": {
-        "home": 0.89,
-        "away": 1.54
+        "home": 0.92,
+        "away": 1.52
       },
       "derived": {
-        "p_over_2_5": 0.4388,
-        "p_btts": 0.4699
+        "p_over_2_5": 0.441,
+        "p_btts": 0.4772
       },
       "ratings": {
-        "elo_home": 1755.4,
+        "elo_home": 1771.4,
         "elo_away": 1578.2,
-        "elo_diff": 177.3
+        "elo_diff": 193.3
       }
     },
     {
@@ -1560,45 +1560,45 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.8251,
-        "draw": 0.0935,
-        "away": 0.0814
+        "home": 0.8899,
+        "draw": 0.0599,
+        "away": 0.0502
       },
       "market_probabilities": null,
       "scoreline_top": [
         {
-          "score": "5-0",
-          "p": 0.1126
-        },
-        {
           "score": "4-0",
-          "p": 0.1121
+          "p": 0.1156
         },
         {
-          "score": "6-0",
-          "p": 0.0942
+          "score": "5-0",
+          "p": 0.1125
         },
         {
           "score": "3-0",
-          "p": 0.0892
+          "p": 0.0949
+        },
+        {
+          "score": "6-0",
+          "p": 0.0913
         },
         {
           "score": "7-0",
-          "p": 0.0676
+          "p": 0.0635
         }
       ],
       "expected_goals": {
-        "home": 5.02,
-        "away": 0.52
+        "home": 4.87,
+        "away": 0.5
       },
       "derived": {
-        "p_over_2_5": 0.9076,
-        "p_btts": 0.4008
+        "p_over_2_5": 0.8973,
+        "p_btts": 0.3935
       },
       "ratings": {
-        "elo_home": 1954.6,
+        "elo_home": 1946.9,
         "elo_away": 1469.5,
-        "elo_diff": 485.0
+        "elo_diff": 477.4
       }
     },
     {
@@ -1620,45 +1620,45 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.2588,
-        "draw": 0.2638,
-        "away": 0.4774
+        "home": 0.2227,
+        "draw": 0.2735,
+        "away": 0.5038
       },
       "market_probabilities": null,
       "scoreline_top": [
         {
           "score": "1-1",
-          "p": 0.1041
+          "p": 0.108
         },
         {
           "score": "1-2",
-          "p": 0.0965
+          "p": 0.0972
         },
         {
           "score": "0-2",
-          "p": 0.0759
+          "p": 0.0795
         },
         {
           "score": "0-1",
-          "p": 0.0732
+          "p": 0.0786
         },
         {
           "score": "2-1",
-          "p": 0.0631
+          "p": 0.0627
         }
       ],
       "expected_goals": {
-        "home": 1.27,
-        "away": 1.94
+        "home": 1.22,
+        "away": 1.89
       },
       "derived": {
-        "p_over_2_5": 0.623,
-        "p_btts": 0.6212
+        "p_over_2_5": 0.6023,
+        "p_btts": 0.6047
       },
       "ratings": {
-        "elo_home": 1605.9,
-        "elo_away": 1867.5,
-        "elo_diff": -261.6
+        "elo_home": 1599.8,
+        "elo_away": 1851.1,
+        "elo_diff": -251.3
       }
     },
     {
@@ -1680,49 +1680,49 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.5236,
-        "draw": 0.2479,
-        "away": 0.2285
+        "home": 0.5174,
+        "draw": 0.2097,
+        "away": 0.2729
       },
       "market_probabilities": {
-        "home": 0.535,
-        "draw": 0.2254,
+        "home": 0.5352,
+        "draw": 0.2251,
         "away": 0.2396
       },
       "scoreline_top": [
         {
           "score": "1-1",
-          "p": 0.0916
+          "p": 0.0902
         },
         {
           "score": "1-2",
-          "p": 0.083
+          "p": 0.0824
         },
         {
           "score": "2-1",
-          "p": 0.0753
+          "p": 0.0747
         },
         {
           "score": "2-2",
-          "p": 0.0716
+          "p": 0.0719
         },
         {
           "score": "1-3",
-          "p": 0.0526
+          "p": 0.0529
         }
       ],
       "expected_goals": {
-        "home": 1.73,
-        "away": 1.9
+        "home": 1.74,
+        "away": 1.92
       },
       "derived": {
-        "p_over_2_5": 0.7018,
-        "p_btts": 0.7034
+        "p_over_2_5": 0.7091,
+        "p_btts": 0.7092
       },
       "ratings": {
-        "elo_home": 1691.5,
+        "elo_home": 1687.4,
         "elo_away": 1542.1,
-        "elo_diff": 149.4
+        "elo_diff": 145.3
       }
     },
     {
@@ -1744,15 +1744,15 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.4618,
-        "draw": 0.2879,
-        "away": 0.2503
+        "home": 0.4441,
+        "draw": 0.307,
+        "away": 0.249
       },
       "market_probabilities": null,
       "scoreline_top": [
         {
           "score": "1-1",
-          "p": 0.1274
+          "p": 0.1282
         },
         {
           "score": "1-0",
@@ -1760,29 +1760,29 @@
         },
         {
           "score": "2-1",
-          "p": 0.0917
+          "p": 0.0914
         },
         {
           "score": "2-0",
-          "p": 0.0794
+          "p": 0.0793
         },
         {
           "score": "0-0",
-          "p": 0.0757
+          "p": 0.0768
         }
       ],
       "expected_goals": {
-        "home": 1.51,
+        "home": 1.5,
         "away": 1.15
       },
       "derived": {
-        "p_over_2_5": 0.4975,
-        "p_btts": 0.5394
+        "p_over_2_5": 0.4951,
+        "p_btts": 0.5382
       },
       "ratings": {
-        "elo_home": 1638.0,
-        "elo_away": 1750.6,
-        "elo_diff": -112.6
+        "elo_home": 1650.7,
+        "elo_away": 1761.0,
+        "elo_diff": -110.3
       }
     },
     {
@@ -1804,40 +1804,40 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.4405,
-        "draw": 0.3119,
-        "away": 0.2476
+        "home": 0.4111,
+        "draw": 0.3555,
+        "away": 0.2335
       },
       "market_probabilities": null,
       "scoreline_top": [
         {
           "score": "1-1",
-          "p": 0.1378
+          "p": 0.1384
         },
         {
           "score": "1-0",
-          "p": 0.1248
+          "p": 0.1245
         },
         {
           "score": "0-0",
-          "p": 0.1102
+          "p": 0.1112
         },
         {
           "score": "0-1",
-          "p": 0.0972
+          "p": 0.0973
         },
         {
           "score": "2-0",
-          "p": 0.0831
+          "p": 0.0829
         }
       ],
       "expected_goals": {
-        "home": 1.27,
+        "home": 1.26,
         "away": 1.0
       },
       "derived": {
-        "p_over_2_5": 0.395,
-        "p_btts": 0.4604
+        "p_over_2_5": 0.3936,
+        "p_btts": 0.4599
       },
       "ratings": {
         "elo_home": 1500.0,
@@ -1864,45 +1864,45 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.4164,
-        "draw": 0.3209,
-        "away": 0.2626
+        "home": 0.4036,
+        "draw": 0.3236,
+        "away": 0.2728
       },
       "market_probabilities": null,
       "scoreline_top": [
         {
           "score": "1-1",
-          "p": 0.1369
+          "p": 0.1366
         },
         {
           "score": "1-0",
-          "p": 0.1326
+          "p": 0.1195
         },
         {
           "score": "0-0",
-          "p": 0.1144
+          "p": 0.1027
         },
         {
           "score": "0-1",
-          "p": 0.0949
+          "p": 0.0917
         },
         {
-          "score": "2-0",
-          "p": 0.0895
+          "score": "2-1",
+          "p": 0.0855
         }
       ],
       "expected_goals": {
-        "home": 1.29,
-        "away": 0.94
+        "home": 1.32,
+        "away": 1.03
       },
       "derived": {
-        "p_over_2_5": 0.3843,
-        "p_btts": 0.4472
+        "p_over_2_5": 0.4158,
+        "p_btts": 0.4769
       },
       "ratings": {
-        "elo_home": 1578.6,
-        "elo_away": 1497.7,
-        "elo_diff": 80.9
+        "elo_home": 1583.5,
+        "elo_away": 1521.9,
+        "elo_diff": 61.7
       }
     },
     {
@@ -1924,45 +1924,45 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.4901,
-        "draw": 0.2225,
-        "away": 0.2874
+        "home": 0.4609,
+        "draw": 0.2183,
+        "away": 0.3208
       },
       "market_probabilities": null,
       "scoreline_top": [
         {
           "score": "1-1",
-          "p": 0.1084
+          "p": 0.1056
         },
         {
           "score": "2-1",
-          "p": 0.0942
-        },
-        {
-          "score": "1-0",
-          "p": 0.072
+          "p": 0.0941
         },
         {
           "score": "2-0",
-          "p": 0.0703
+          "p": 0.0691
+        },
+        {
+          "score": "1-0",
+          "p": 0.0684
         },
         {
           "score": "1-2",
-          "p": 0.0692
+          "p": 0.0683
         }
       ],
       "expected_goals": {
-        "home": 1.82,
-        "away": 1.34
+        "home": 1.87,
+        "away": 1.36
       },
       "derived": {
-        "p_over_2_5": 0.6126,
-        "p_btts": 0.6241
+        "p_over_2_5": 0.6276,
+        "p_btts": 0.6349
       },
       "ratings": {
-        "elo_home": 1746.0,
-        "elo_away": 1865.4,
-        "elo_diff": -119.4
+        "elo_home": 1754.1,
+        "elo_away": 1869.4,
+        "elo_diff": -115.3
       }
     },
     {
@@ -1984,40 +1984,40 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.4387,
-        "draw": 0.3142,
-        "away": 0.2471
+        "home": 0.4438,
+        "draw": 0.2788,
+        "away": 0.2774
       },
       "market_probabilities": null,
       "scoreline_top": [
         {
           "score": "1-1",
-          "p": 0.1378
+          "p": 0.1384
         },
         {
           "score": "1-0",
-          "p": 0.1248
+          "p": 0.1245
         },
         {
           "score": "0-0",
-          "p": 0.1102
+          "p": 0.1112
         },
         {
           "score": "0-1",
-          "p": 0.0972
+          "p": 0.0973
         },
         {
           "score": "2-0",
-          "p": 0.0831
+          "p": 0.0829
         }
       ],
       "expected_goals": {
-        "home": 1.27,
+        "home": 1.26,
         "away": 1.0
       },
       "derived": {
-        "p_over_2_5": 0.395,
-        "p_btts": 0.4604
+        "p_over_2_5": 0.3936,
+        "p_btts": 0.4599
       },
       "ratings": {
         "elo_home": 1500.0,
@@ -2044,49 +2044,49 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.5212,
-        "draw": 0.2265,
-        "away": 0.2523
+        "home": 0.5102,
+        "draw": 0.2038,
+        "away": 0.286
       },
       "market_probabilities": {
-        "home": 0.4217,
-        "draw": 0.2438,
-        "away": 0.3345
+        "home": 0.4136,
+        "draw": 0.2431,
+        "away": 0.3433
       },
       "scoreline_top": [
         {
           "score": "2-1",
-          "p": 0.088
+          "p": 0.0894
         },
         {
           "score": "1-1",
-          "p": 0.08
+          "p": 0.0835
         },
         {
           "score": "3-1",
-          "p": 0.0677
+          "p": 0.0672
         },
         {
           "score": "2-2",
-          "p": 0.0671
+          "p": 0.0669
         },
         {
-          "score": "1-2",
-          "p": 0.0581
+          "score": "2-0",
+          "p": 0.0597
         }
       ],
       "expected_goals": {
-        "home": 2.31,
-        "away": 1.53
+        "home": 2.25,
+        "away": 1.5
       },
       "derived": {
-        "p_over_2_5": 0.7363,
-        "p_btts": 0.7083
+        "p_over_2_5": 0.723,
+        "p_btts": 0.6989
       },
       "ratings": {
-        "elo_home": 1704.4,
+        "elo_home": 1689.7,
         "elo_away": 1565.6,
-        "elo_diff": 138.7
+        "elo_diff": 124.1
       }
     },
     {
@@ -2108,45 +2108,45 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.366,
-        "draw": 0.2598,
-        "away": 0.3742
+        "home": 0.3988,
+        "draw": 0.266,
+        "away": 0.3352
       },
       "market_probabilities": null,
       "scoreline_top": [
         {
           "score": "1-1",
-          "p": 0.1223
+          "p": 0.1239
         },
         {
           "score": "1-2",
-          "p": 0.0882
+          "p": 0.089
         },
         {
           "score": "0-1",
-          "p": 0.0804
+          "p": 0.0834
         },
         {
           "score": "2-1",
-          "p": 0.0788
+          "p": 0.0774
         },
         {
           "score": "1-0",
-          "p": 0.0712
+          "p": 0.0717
         }
       ],
       "expected_goals": {
-        "home": 1.35,
+        "home": 1.31,
         "away": 1.51
       },
       "derived": {
-        "p_over_2_5": 0.5462,
-        "p_btts": 0.584
+        "p_over_2_5": 0.5367,
+        "p_btts": 0.5763
       },
       "ratings": {
-        "elo_home": 1703.0,
-        "elo_away": 1728.4,
-        "elo_diff": -25.4
+        "elo_home": 1707.1,
+        "elo_away": 1735.8,
+        "elo_diff": -28.7
       }
     },
     {
@@ -2168,49 +2168,49 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.8071,
-        "draw": 0.1084,
-        "away": 0.0845
+        "home": 0.8522,
+        "draw": 0.0855,
+        "away": 0.0623
       },
       "market_probabilities": {
-        "home": 0.6386,
-        "draw": 0.2011,
-        "away": 0.1603
+        "home": 0.6394,
+        "draw": 0.2004,
+        "away": 0.1601
       },
       "scoreline_top": [
         {
           "score": "2-0",
-          "p": 0.123
+          "p": 0.1251
         },
         {
           "score": "3-0",
-          "p": 0.1156
+          "p": 0.1161
         },
         {
           "score": "1-0",
-          "p": 0.0845
-        },
-        {
-          "score": "4-0",
-          "p": 0.0814
+          "p": 0.0869
         },
         {
           "score": "2-1",
-          "p": 0.081
+          "p": 0.0816
+        },
+        {
+          "score": "4-0",
+          "p": 0.0807
         }
       ],
       "expected_goals": {
-        "home": 2.82,
-        "away": 0.66
+        "home": 2.78,
+        "away": 0.65
       },
       "derived": {
-        "p_over_2_5": 0.674,
-        "p_btts": 0.4564
+        "p_over_2_5": 0.666,
+        "p_btts": 0.4523
       },
       "ratings": {
-        "elo_home": 1669.7,
+        "elo_home": 1682.5,
         "elo_away": 1500.0,
-        "elo_diff": 169.7
+        "elo_diff": 182.5
       }
     },
     {
@@ -2232,45 +2232,45 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.4336,
-        "draw": 0.2706,
-        "away": 0.2958
+        "home": 0.4465,
+        "draw": 0.256,
+        "away": 0.2976
       },
       "market_probabilities": null,
       "scoreline_top": [
         {
           "score": "1-1",
-          "p": 0.0882
+          "p": 0.0875
         },
         {
           "score": "2-1",
-          "p": 0.0837
-        },
-        {
-          "score": "1-2",
-          "p": 0.0719
+          "p": 0.0845
         },
         {
           "score": "2-2",
-          "p": 0.0716
+          "p": 0.0713
+        },
+        {
+          "score": "1-2",
+          "p": 0.0702
         },
         {
           "score": "3-1",
-          "p": 0.0556
+          "p": 0.0572
         }
       ],
       "expected_goals": {
-        "home": 1.99,
-        "away": 1.71
+        "home": 2.03,
+        "away": 1.69
       },
       "derived": {
-        "p_over_2_5": 0.715,
-        "p_btts": 0.7117
+        "p_over_2_5": 0.7178,
+        "p_btts": 0.7126
       },
       "ratings": {
         "elo_home": 1528.3,
-        "elo_away": 1673.8,
-        "elo_diff": -145.5
+        "elo_away": 1649.7,
+        "elo_diff": -121.3
       }
     },
     {
@@ -2292,49 +2292,49 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.4478,
-        "draw": 0.255,
-        "away": 0.2971
+        "home": 0.4799,
+        "draw": 0.2552,
+        "away": 0.2648
       },
       "market_probabilities": {
-        "home": 0.4301,
-        "draw": 0.2424,
-        "away": 0.3275
+        "home": 0.4305,
+        "draw": 0.2425,
+        "away": 0.327
       },
       "scoreline_top": [
         {
           "score": "1-0",
-          "p": 0.1214
+          "p": 0.1258
         },
         {
           "score": "2-0",
-          "p": 0.114
+          "p": 0.1164
         },
         {
           "score": "1-1",
-          "p": 0.1136
+          "p": 0.1149
         },
         {
           "score": "2-1",
-          "p": 0.0974
+          "p": 0.0966
         },
         {
           "score": "0-0",
-          "p": 0.0758
+          "p": 0.0801
         }
       ],
       "expected_goals": {
-        "home": 1.8,
-        "away": 0.85
+        "home": 1.77,
+        "away": 0.83
       },
       "derived": {
-        "p_over_2_5": 0.4948,
-        "p_btts": 0.4847
+        "p_over_2_5": 0.4811,
+        "p_btts": 0.4734
       },
       "ratings": {
-        "elo_home": 1868.8,
-        "elo_away": 1799.3,
-        "elo_diff": 69.5
+        "elo_home": 1876.0,
+        "elo_away": 1786.6,
+        "elo_diff": 89.4
       }
     },
     {
@@ -2356,45 +2356,45 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.4569,
-        "draw": 0.295,
-        "away": 0.2481
+        "home": 0.4216,
+        "draw": 0.2964,
+        "away": 0.282
       },
       "market_probabilities": null,
       "scoreline_top": [
         {
-          "score": "1-0",
-          "p": 0.1303
-        },
-        {
           "score": "1-1",
-          "p": 0.1298
+          "p": 0.1401
         },
         {
-          "score": "2-0",
-          "p": 0.1005
+          "score": "1-0",
+          "p": 0.1218
         },
         {
           "score": "0-0",
-          "p": 0.0988
+          "p": 0.1154
+        },
+        {
+          "score": "0-1",
+          "p": 0.1051
         },
         {
           "score": "2-1",
-          "p": 0.091
+          "p": 0.0791
         }
       ],
       "expected_goals": {
-        "home": 1.47,
-        "away": 0.91
+        "home": 1.19,
+        "away": 1.03
       },
       "derived": {
-        "p_over_2_5": 0.4247,
-        "p_btts": 0.4654
+        "p_over_2_5": 0.3831,
+        "p_btts": 0.4549
       },
       "ratings": {
-        "elo_home": 1495.3,
-        "elo_away": 1537.6,
-        "elo_diff": -42.3
+        "elo_home": 1475.1,
+        "elo_away": 1545.3,
+        "elo_diff": -70.1
       }
     },
     {
@@ -2416,49 +2416,49 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.2835,
-        "draw": 0.3041,
-        "away": 0.4125
+        "home": 0.3062,
+        "draw": 0.2924,
+        "away": 0.4014
       },
       "market_probabilities": {
-        "home": 0.235,
+        "home": 0.2352,
         "draw": 0.2529,
-        "away": 0.5121
+        "away": 0.512
       },
       "scoreline_top": [
         {
           "score": "1-1",
-          "p": 0.1354
+          "p": 0.1361
         },
         {
           "score": "1-0",
-          "p": 0.0987
+          "p": 0.0985
         },
         {
           "score": "0-1",
-          "p": 0.0976
+          "p": 0.0983
         },
         {
           "score": "0-0",
-          "p": 0.091
+          "p": 0.0924
         },
         {
           "score": "2-1",
-          "p": 0.0801
+          "p": 0.0795
         }
       ],
       "expected_goals": {
-        "home": 1.24,
+        "home": 1.23,
         "away": 1.23
       },
       "derived": {
-        "p_over_2_5": 0.4484,
-        "p_btts": 0.5092
+        "p_over_2_5": 0.4454,
+        "p_btts": 0.5073
       },
       "ratings": {
-        "elo_home": 1540.9,
-        "elo_away": 1569.7,
-        "elo_diff": -28.8
+        "elo_home": 1531.7,
+        "elo_away": 1562.3,
+        "elo_diff": -30.6
       }
     },
     {
@@ -2480,9 +2480,9 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.3931,
-        "draw": 0.2523,
-        "away": 0.3546
+        "home": 0.4335,
+        "draw": 0.2062,
+        "away": 0.3602
       },
       "market_probabilities": {
         "home": 0.3346,
@@ -2492,37 +2492,37 @@
       "scoreline_top": [
         {
           "score": "1-1",
-          "p": 0.1233
+          "p": 0.1218
         },
         {
           "score": "1-0",
-          "p": 0.1113
+          "p": 0.1053
         },
         {
           "score": "2-1",
-          "p": 0.0958
+          "p": 0.0964
         },
         {
           "score": "2-0",
-          "p": 0.0954
+          "p": 0.0929
         },
         {
           "score": "0-0",
-          "p": 0.0776
+          "p": 0.0729
         }
       ],
       "expected_goals": {
-        "home": 1.63,
-        "away": 1.0
+        "home": 1.67,
+        "away": 1.04
       },
       "derived": {
-        "p_over_2_5": 0.4899,
-        "p_btts": 0.5151
+        "p_over_2_5": 0.5076,
+        "p_btts": 0.5301
       },
       "ratings": {
         "elo_home": 1629.2,
-        "elo_away": 1628.9,
-        "elo_diff": 0.2
+        "elo_away": 1636.3,
+        "elo_diff": -7.1
       }
     },
     {
@@ -2544,45 +2544,45 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.4476,
-        "draw": 0.3108,
-        "away": 0.2417
+        "home": 0.4387,
+        "draw": 0.3348,
+        "away": 0.2265
       },
       "market_probabilities": null,
       "scoreline_top": [
         {
           "score": "1-1",
-          "p": 0.1208
+          "p": 0.1224
         },
         {
           "score": "2-1",
-          "p": 0.0907
+          "p": 0.0905
         },
         {
           "score": "1-0",
-          "p": 0.082
+          "p": 0.0834
         },
         {
           "score": "1-2",
-          "p": 0.0756
+          "p": 0.0755
         },
         {
           "score": "2-0",
-          "p": 0.0691
+          "p": 0.0697
         }
       ],
       "expected_goals": {
-        "home": 1.58,
-        "away": 1.31
+        "home": 1.56,
+        "away": 1.3
       },
       "derived": {
-        "p_over_2_5": 0.5517,
-        "p_btts": 0.5856
+        "p_over_2_5": 0.5437,
+        "p_btts": 0.58
       },
       "ratings": {
         "elo_home": 1496.4,
-        "elo_away": 1513.6,
-        "elo_diff": -17.2
+        "elo_away": 1514.4,
+        "elo_diff": -18.0
       }
     },
     {
@@ -2604,9 +2604,9 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.378,
-        "draw": 0.2918,
-        "away": 0.3302
+        "home": 0.357,
+        "draw": 0.3173,
+        "away": 0.3257
       },
       "market_probabilities": {
         "home": 0.3696,
@@ -2616,37 +2616,37 @@
       "scoreline_top": [
         {
           "score": "1-1",
-          "p": 0.1243
+          "p": 0.1239
         },
         {
           "score": "2-1",
-          "p": 0.0891
+          "p": 0.0875
         },
         {
           "score": "1-0",
-          "p": 0.0854
+          "p": 0.0811
         },
         {
           "score": "1-2",
-          "p": 0.0769
+          "p": 0.0794
         },
         {
           "score": "0-1",
-          "p": 0.0729
+          "p": 0.073
         }
       ],
       "expected_goals": {
-        "home": 1.5,
-        "away": 1.3
+        "home": 1.49,
+        "away": 1.35
       },
       "derived": {
-        "p_over_2_5": 0.5312,
-        "p_btts": 0.5713
+        "p_over_2_5": 0.539,
+        "p_btts": 0.5792
       },
       "ratings": {
-        "elo_home": 1559.2,
-        "elo_away": 1539.4,
-        "elo_diff": 19.8
+        "elo_home": 1561.1,
+        "elo_away": 1552.1,
+        "elo_diff": 9.0
       }
     },
     {
@@ -2668,45 +2668,45 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.4202,
-        "draw": 0.3105,
-        "away": 0.2693
+        "home": 0.4216,
+        "draw": 0.3147,
+        "away": 0.2637
       },
       "market_probabilities": null,
       "scoreline_top": [
         {
           "score": "1-1",
-          "p": 0.133
+          "p": 0.1309
         },
         {
           "score": "1-0",
-          "p": 0.1072
-        },
-        {
-          "score": "0-0",
-          "p": 0.0882
+          "p": 0.1023
         },
         {
           "score": "2-1",
-          "p": 0.0877
+          "p": 0.0895
+        },
+        {
+          "score": "0-0",
+          "p": 0.0821
         },
         {
           "score": "0-1",
-          "p": 0.0853
+          "p": 0.0798
         }
       ],
       "expected_goals": {
-        "home": 1.38,
-        "away": 1.12
+        "home": 1.44,
+        "away": 1.14
       },
       "derived": {
-        "p_over_2_5": 0.4566,
-        "p_btts": 0.5106
+        "p_over_2_5": 0.4772,
+        "p_btts": 0.5262
       },
       "ratings": {
         "elo_home": 1497.9,
-        "elo_away": 1599.2,
-        "elo_diff": -101.3
+        "elo_away": 1591.8,
+        "elo_diff": -94.0
       }
     },
     {
@@ -2728,49 +2728,49 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.4026,
-        "draw": 0.3059,
-        "away": 0.2915
+        "home": 0.3882,
+        "draw": 0.3045,
+        "away": 0.3074
       },
       "market_probabilities": {
-        "home": 0.4331,
-        "draw": 0.248,
+        "home": 0.433,
+        "draw": 0.2481,
         "away": 0.3189
       },
       "scoreline_top": [
         {
           "score": "1-1",
-          "p": 0.1127
-        },
-        {
-          "score": "2-1",
-          "p": 0.0844
+          "p": 0.1093
         },
         {
           "score": "1-2",
-          "p": 0.0832
+          "p": 0.0841
+        },
+        {
+          "score": "2-1",
+          "p": 0.0827
         },
         {
           "score": "2-2",
-          "p": 0.0654
+          "p": 0.067
         },
         {
-          "score": "1-0",
-          "p": 0.064
+          "score": "0-1",
+          "p": 0.0598
         }
       ],
       "expected_goals": {
-        "home": 1.57,
-        "away": 1.55
+        "home": 1.59,
+        "away": 1.62
       },
       "derived": {
-        "p_over_2_5": 0.6034,
-        "p_btts": 0.6293
+        "p_over_2_5": 0.6227,
+        "p_btts": 0.6444
       },
       "ratings": {
-        "elo_home": 1564.7,
-        "elo_away": 1577.7,
-        "elo_diff": -13.0
+        "elo_home": 1552.7,
+        "elo_away": 1587.6,
+        "elo_diff": -34.9
       }
     },
     {
@@ -2792,45 +2792,45 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.7324,
-        "draw": 0.1622,
-        "away": 0.1054
+        "home": 0.7566,
+        "draw": 0.1401,
+        "away": 0.1033
       },
       "market_probabilities": null,
       "scoreline_top": [
         {
           "score": "2-0",
-          "p": 0.1092
+          "p": 0.1042
         },
         {
           "score": "2-1",
-          "p": 0.0963
-        },
-        {
-          "score": "1-0",
-          "p": 0.0892
+          "p": 0.0972
         },
         {
           "score": "1-1",
-          "p": 0.0863
+          "p": 0.0885
+        },
+        {
+          "score": "1-0",
+          "p": 0.0857
         },
         {
           "score": "3-0",
-          "p": 0.0853
+          "p": 0.0803
         }
       ],
       "expected_goals": {
-        "home": 2.34,
-        "away": 0.88
+        "home": 2.31,
+        "away": 0.93
       },
       "derived": {
-        "p_over_2_5": 0.6249,
-        "p_btts": 0.5336
+        "p_over_2_5": 0.6293,
+        "p_btts": 0.551
       },
       "ratings": {
-        "elo_home": 1746.0,
-        "elo_away": 1568.0,
-        "elo_diff": 178.0
+        "elo_home": 1754.1,
+        "elo_away": 1585.7,
+        "elo_diff": 168.5
       }
     },
     {
@@ -2852,45 +2852,45 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.6474,
-        "draw": 0.2062,
-        "away": 0.1463
+        "home": 0.6804,
+        "draw": 0.1624,
+        "away": 0.1572
       },
       "market_probabilities": null,
       "scoreline_top": [
         {
           "score": "2-1",
-          "p": 0.0933
+          "p": 0.0918
         },
         {
           "score": "2-0",
-          "p": 0.0886
+          "p": 0.0894
         },
         {
           "score": "3-1",
-          "p": 0.0794
-        },
-        {
-          "score": "1-1",
-          "p": 0.0767
+          "p": 0.0805
         },
         {
           "score": "3-0",
-          "p": 0.0754
+          "p": 0.0783
+        },
+        {
+          "score": "1-1",
+          "p": 0.0735
         }
       ],
       "expected_goals": {
-        "home": 2.55,
-        "away": 1.05
+        "home": 2.63,
+        "away": 1.03
       },
       "derived": {
-        "p_over_2_5": 0.698,
-        "p_btts": 0.6039
+        "p_over_2_5": 0.7068,
+        "p_btts": 0.5994
       },
       "ratings": {
-        "elo_home": 1703.0,
-        "elo_away": 1470.0,
-        "elo_diff": 233.0
+        "elo_home": 1707.1,
+        "elo_away": 1464.1,
+        "elo_diff": 243.0
       }
     },
     {
@@ -2912,9 +2912,9 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.249,
-        "draw": 0.264,
-        "away": 0.487
+        "home": 0.2164,
+        "draw": 0.258,
+        "away": 0.5256
       },
       "market_probabilities": {
         "home": 0.2601,
@@ -2924,37 +2924,37 @@
       "scoreline_top": [
         {
           "score": "1-1",
-          "p": 0.1027
+          "p": 0.1021
         },
         {
           "score": "1-2",
-          "p": 0.0948
+          "p": 0.0939
         },
         {
           "score": "0-2",
-          "p": 0.0706
-        },
-        {
-          "score": "0-1",
-          "p": 0.0681
+          "p": 0.068
         },
         {
           "score": "2-1",
-          "p": 0.0658
+          "p": 0.067
+        },
+        {
+          "score": "0-1",
+          "p": 0.0652
         }
       ],
       "expected_goals": {
-        "home": 1.34,
-        "away": 1.94
+        "home": 1.38,
+        "away": 1.93
       },
       "derived": {
-        "p_over_2_5": 0.6365,
-        "p_btts": 0.6372
+        "p_over_2_5": 0.6437,
+        "p_btts": 0.6456
       },
       "ratings": {
-        "elo_home": 1445.6,
-        "elo_away": 1681.8,
-        "elo_diff": -236.1
+        "elo_home": 1441.5,
+        "elo_away": 1659.7,
+        "elo_diff": -218.3
       }
     },
     {
@@ -2976,49 +2976,49 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.5196,
-        "draw": 0.2474,
-        "away": 0.233
+        "home": 0.5675,
+        "draw": 0.2454,
+        "away": 0.1871
       },
       "market_probabilities": {
-        "home": 0.5289,
-        "draw": 0.2473,
+        "home": 0.5291,
+        "draw": 0.247,
         "away": 0.2238
       },
       "scoreline_top": [
         {
           "score": "1-1",
-          "p": 0.111
+          "p": 0.1129
         },
         {
           "score": "2-1",
-          "p": 0.0986
+          "p": 0.0985
         },
         {
           "score": "1-0",
-          "p": 0.0908
+          "p": 0.0931
         },
         {
           "score": "2-0",
-          "p": 0.0894
+          "p": 0.0906
         },
         {
           "score": "3-1",
-          "p": 0.0613
+          "p": 0.0603
         }
       ],
       "expected_goals": {
-        "home": 1.86,
-        "away": 1.1
+        "home": 1.84,
+        "away": 1.09
       },
       "derived": {
-        "p_over_2_5": 0.5692,
-        "p_btts": 0.5696
+        "p_over_2_5": 0.5594,
+        "p_btts": 0.5628
       },
       "ratings": {
-        "elo_home": 1669.7,
-        "elo_away": 1646.3,
-        "elo_diff": 23.4
+        "elo_home": 1682.5,
+        "elo_away": 1648.0,
+        "elo_diff": 34.5
       }
     },
     {
@@ -3040,49 +3040,49 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.3479,
-        "draw": 0.2916,
-        "away": 0.3605
+        "home": 0.2688,
+        "draw": 0.3212,
+        "away": 0.4099
       },
       "market_probabilities": {
         "home": 0.3658,
-        "draw": 0.268,
+        "draw": 0.2681,
         "away": 0.3661
       },
       "scoreline_top": [
         {
           "score": "1-1",
-          "p": 0.1331
-        },
-        {
-          "score": "1-0",
-          "p": 0.0932
+          "p": 0.1316
         },
         {
           "score": "0-1",
-          "p": 0.0929
+          "p": 0.0895
         },
         {
-          "score": "0-0",
-          "p": 0.084
+          "score": "1-0",
+          "p": 0.0884
+        },
+        {
+          "score": "1-2",
+          "p": 0.0823
         },
         {
           "score": "2-1",
-          "p": 0.0811
+          "p": 0.0813
         }
       ],
       "expected_goals": {
-        "home": 1.28,
-        "away": 1.28
+        "home": 1.3,
+        "away": 1.32
       },
       "derived": {
-        "p_over_2_5": 0.47,
-        "p_btts": 0.5263
+        "p_over_2_5": 0.486,
+        "p_btts": 0.5393
       },
       "ratings": {
-        "elo_home": 1571.2,
-        "elo_away": 1632.5,
-        "elo_diff": -61.3
+        "elo_home": 1558.1,
+        "elo_away": 1628.8,
+        "elo_diff": -70.6
       }
     },
     {
@@ -3104,45 +3104,45 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.2583,
-        "draw": 0.2797,
-        "away": 0.462
+        "home": 0.2217,
+        "draw": 0.2508,
+        "away": 0.5276
       },
       "market_probabilities": null,
       "scoreline_top": [
         {
           "score": "1-1",
-          "p": 0.1008
+          "p": 0.1017
         },
         {
           "score": "1-2",
-          "p": 0.0955
+          "p": 0.0958
         },
         {
           "score": "0-2",
-          "p": 0.0724
+          "p": 0.0735
         },
         {
           "score": "0-1",
-          "p": 0.0681
+          "p": 0.069
         },
         {
-          "score": "2-1",
+          "score": "1-3",
           "p": 0.0634
         }
       ],
       "expected_goals": {
-        "home": 1.32,
-        "away": 1.99
+        "home": 1.3,
+        "away": 1.98
       },
       "derived": {
-        "p_over_2_5": 0.6418,
-        "p_btts": 0.6369
+        "p_over_2_5": 0.638,
+        "p_btts": 0.6333
       },
       "ratings": {
-        "elo_home": 1554.6,
+        "elo_home": 1541.8,
         "elo_away": 1633.0,
-        "elo_diff": -78.4
+        "elo_diff": -91.2
       }
     },
     {
@@ -3164,9 +3164,9 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.509,
-        "draw": 0.2658,
-        "away": 0.2251
+        "home": 0.5224,
+        "draw": 0.2555,
+        "away": 0.2221
       },
       "market_probabilities": {
         "home": 0.5773,
@@ -3176,37 +3176,37 @@
       "scoreline_top": [
         {
           "score": "1-1",
-          "p": 0.1195
+          "p": 0.1149
         },
         {
           "score": "1-0",
-          "p": 0.1127
-        },
-        {
-          "score": "2-0",
-          "p": 0.1009
+          "p": 0.099
         },
         {
           "score": "2-1",
-          "p": 0.0971
+          "p": 0.0985
+        },
+        {
+          "score": "2-0",
+          "p": 0.0944
         },
         {
           "score": "0-0",
-          "p": 0.075
+          "p": 0.0638
         }
       ],
       "expected_goals": {
-        "home": 1.71,
-        "away": 0.96
+        "home": 1.8,
+        "away": 1.04
       },
       "derived": {
-        "p_over_2_5": 0.4985,
-        "p_btts": 0.5115
+        "p_over_2_5": 0.5415,
+        "p_btts": 0.5466
       },
       "ratings": {
-        "elo_home": 1633.4,
-        "elo_away": 1578.6,
-        "elo_diff": 54.7
+        "elo_home": 1619.7,
+        "elo_away": 1583.5,
+        "elo_diff": 36.2
       }
     },
     {
@@ -3228,45 +3228,45 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.7817,
-        "draw": 0.1267,
-        "away": 0.0917
+        "home": 0.8576,
+        "draw": 0.0859,
+        "away": 0.0565
       },
       "market_probabilities": null,
       "scoreline_top": [
         {
           "score": "2-0",
-          "p": 0.1124
+          "p": 0.1085
         },
         {
           "score": "2-1",
-          "p": 0.0932
+          "p": 0.0943
         },
         {
           "score": "3-0",
-          "p": 0.093
+          "p": 0.089
         },
         {
           "score": "1-0",
-          "p": 0.0868
+          "p": 0.0841
         },
         {
           "score": "1-1",
-          "p": 0.0788
+          "p": 0.0806
         }
       ],
       "expected_goals": {
-        "home": 2.48,
-        "away": 0.83
+        "home": 2.46,
+        "away": 0.87
       },
       "derived": {
-        "p_over_2_5": 0.6428,
-        "p_btts": 0.5204
+        "p_over_2_5": 0.6465,
+        "p_btts": 0.5351
       },
       "ratings": {
-        "elo_home": 1867.5,
-        "elo_away": 1638.3,
-        "elo_diff": 229.1
+        "elo_home": 1851.1,
+        "elo_away": 1649.2,
+        "elo_diff": 201.9
       }
     },
     {
@@ -3288,49 +3288,49 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.3106,
-        "draw": 0.2961,
-        "away": 0.3933
+        "home": 0.2855,
+        "draw": 0.3289,
+        "away": 0.3857
       },
       "market_probabilities": {
-        "home": 0.3573,
-        "draw": 0.2702,
+        "home": 0.3572,
+        "draw": 0.2703,
         "away": 0.3725
       },
       "scoreline_top": [
         {
           "score": "1-1",
-          "p": 0.1408
+          "p": 0.1398
         },
         {
           "score": "0-1",
-          "p": 0.1367
+          "p": 0.1373
         },
         {
           "score": "0-0",
-          "p": 0.1345
+          "p": 0.1287
         },
         {
           "score": "1-0",
-          "p": 0.1131
+          "p": 0.1051
         },
         {
           "score": "0-2",
-          "p": 0.0802
+          "p": 0.0855
         }
       ],
       "expected_goals": {
-        "home": 0.94,
-        "away": 1.12
+        "home": 0.92,
+        "away": 1.19
       },
       "derived": {
-        "p_over_2_5": 0.3386,
-        "p_btts": 0.4162
+        "p_over_2_5": 0.3521,
+        "p_btts": 0.4249
       },
       "ratings": {
-        "elo_home": 1494.0,
-        "elo_away": 1584.6,
-        "elo_diff": -90.5
+        "elo_home": 1484.0,
+        "elo_away": 1585.9,
+        "elo_diff": -101.9
       }
     },
     {
@@ -3352,45 +3352,45 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.172,
-        "draw": 0.2144,
-        "away": 0.6135
+        "home": 0.1041,
+        "draw": 0.2012,
+        "away": 0.6947
       },
       "market_probabilities": null,
       "scoreline_top": [
         {
           "score": "0-2",
-          "p": 0.095
+          "p": 0.097
         },
         {
           "score": "1-2",
-          "p": 0.0889
+          "p": 0.089
         },
         {
           "score": "0-3",
-          "p": 0.0871
+          "p": 0.0885
         },
         {
           "score": "1-3",
-          "p": 0.0815
+          "p": 0.0813
         },
         {
           "score": "1-1",
-          "p": 0.0678
+          "p": 0.0684
         }
       ],
       "expected_goals": {
-        "home": 0.94,
-        "away": 2.75
+        "home": 0.92,
+        "away": 2.74
       },
       "derived": {
-        "p_over_2_5": 0.7115,
-        "p_btts": 0.5719
+        "p_over_2_5": 0.7068,
+        "p_btts": 0.5654
       },
       "ratings": {
-        "elo_home": 1562.0,
-        "elo_away": 1869.3,
-        "elo_diff": -307.3
+        "elo_home": 1560.1,
+        "elo_away": 1881.3,
+        "elo_diff": -321.3
       }
     },
     {
@@ -3412,45 +3412,45 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.6461,
-        "draw": 0.161,
-        "away": 0.1929
+        "home": 0.661,
+        "draw": 0.1742,
+        "away": 0.1648
       },
       "market_probabilities": null,
       "scoreline_top": [
         {
-          "score": "2-1",
-          "p": 0.0957
+          "score": "2-0",
+          "p": 0.0974
         },
         {
-          "score": "2-0",
-          "p": 0.0954
+          "score": "2-1",
+          "p": 0.0965
         },
         {
           "score": "1-1",
-          "p": 0.0827
+          "p": 0.0854
         },
         {
-          "score": "3-1",
-          "p": 0.0775
+          "score": "1-0",
+          "p": 0.0777
         },
         {
           "score": "3-0",
-          "p": 0.0773
+          "p": 0.0772
         }
       ],
       "expected_goals": {
-        "home": 2.43,
-        "away": 1.0
+        "home": 2.38,
+        "away": 0.99
       },
       "derived": {
-        "p_over_2_5": 0.666,
-        "p_btts": 0.5813
+        "p_over_2_5": 0.654,
+        "p_btts": 0.5747
       },
       "ratings": {
-        "elo_home": 1836.1,
-        "elo_away": 1584.9,
-        "elo_diff": 251.2
+        "elo_home": 1839.0,
+        "elo_away": 1582.6,
+        "elo_diff": 256.4
       }
     },
     {
@@ -3472,45 +3472,45 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.3851,
-        "draw": 0.2959,
-        "away": 0.319
+        "home": 0.3861,
+        "draw": 0.2974,
+        "away": 0.3165
       },
       "market_probabilities": null,
       "scoreline_top": [
         {
           "score": "1-1",
-          "p": 0.1129
+          "p": 0.1078
         },
         {
           "score": "2-1",
-          "p": 0.087
+          "p": 0.0875
         },
         {
           "score": "1-2",
-          "p": 0.0805
-        },
-        {
-          "score": "1-0",
-          "p": 0.0667
+          "p": 0.0786
         },
         {
           "score": "2-2",
-          "p": 0.065
+          "p": 0.0671
+        },
+        {
+          "score": "1-0",
+          "p": 0.0613
         }
       ],
       "expected_goals": {
-        "home": 1.62,
-        "away": 1.49
+        "home": 1.71,
+        "away": 1.53
       },
       "derived": {
-        "p_over_2_5": 0.6013,
-        "p_btts": 0.627
+        "p_over_2_5": 0.6289,
+        "p_btts": 0.6477
       },
       "ratings": {
-        "elo_home": 1510.0,
-        "elo_away": 1507.4,
-        "elo_diff": 2.5
+        "elo_home": 1500.0,
+        "elo_away": 1489.7,
+        "elo_diff": 10.3
       }
     },
     {
@@ -3532,45 +3532,45 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.5759,
-        "draw": 0.2624,
-        "away": 0.1617
+        "home": 0.5867,
+        "draw": 0.2697,
+        "away": 0.1436
       },
       "market_probabilities": null,
       "scoreline_top": [
         {
           "score": "1-0",
-          "p": 0.1287
+          "p": 0.1257
         },
         {
           "score": "2-0",
-          "p": 0.1223
+          "p": 0.1235
         },
         {
           "score": "1-1",
-          "p": 0.1105
+          "p": 0.1078
         },
         {
           "score": "2-1",
-          "p": 0.0962
+          "p": 0.0965
         },
         {
-          "score": "0-0",
-          "p": 0.0785
+          "score": "3-0",
+          "p": 0.0775
         }
       ],
       "expected_goals": {
-        "home": 1.83,
-        "away": 0.79
+        "home": 1.88,
+        "away": 0.78
       },
       "derived": {
-        "p_over_2_5": 0.4849,
-        "p_btts": 0.462
+        "p_over_2_5": 0.4977,
+        "p_btts": 0.4652
       },
       "ratings": {
-        "elo_home": 1750.6,
-        "elo_away": 1571.8,
-        "elo_diff": 178.8
+        "elo_home": 1761.0,
+        "elo_away": 1565.0,
+        "elo_diff": 196.1
       }
     },
     {
@@ -3592,49 +3592,49 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.2924,
-        "draw": 0.2963,
-        "away": 0.4113
+        "home": 0.2415,
+        "draw": 0.3453,
+        "away": 0.4132
       },
       "market_probabilities": {
         "home": 0.395,
-        "draw": 0.2624,
-        "away": 0.3425
+        "draw": 0.2623,
+        "away": 0.3427
       },
       "scoreline_top": [
         {
           "score": "1-1",
-          "p": 0.109
+          "p": 0.1127
         },
         {
           "score": "1-2",
-          "p": 0.0991
-        },
-        {
-          "score": "0-2",
-          "p": 0.0916
+          "p": 0.0988
         },
         {
           "score": "0-1",
-          "p": 0.0909
+          "p": 0.0952
+        },
+        {
+          "score": "0-2",
+          "p": 0.0931
         },
         {
           "score": "1-3",
-          "p": 0.063
+          "p": 0.0608
         }
       ],
       "expected_goals": {
-        "home": 1.08,
-        "away": 1.91
+        "home": 1.06,
+        "away": 1.85
       },
       "derived": {
-        "p_over_2_5": 0.5741,
-        "p_btts": 0.5678
+        "p_over_2_5": 0.5556,
+        "p_btts": 0.5563
       },
       "ratings": {
-        "elo_home": 1486.4,
-        "elo_away": 1704.4,
-        "elo_diff": -218.0
+        "elo_home": 1486.7,
+        "elo_away": 1689.7,
+        "elo_diff": -203.0
       }
     },
     {
@@ -3656,45 +3656,45 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.4006,
-        "draw": 0.3446,
-        "away": 0.2548
+        "home": 0.3847,
+        "draw": 0.3478,
+        "away": 0.2675
       },
       "market_probabilities": null,
       "scoreline_top": [
         {
           "score": "1-1",
-          "p": 0.1394
+          "p": 0.14
         },
         {
           "score": "1-0",
-          "p": 0.1365
+          "p": 0.1384
         },
         {
           "score": "0-0",
-          "p": 0.1267
+          "p": 0.1308
         },
         {
           "score": "0-1",
-          "p": 0.1051
+          "p": 0.1063
         },
         {
           "score": "2-0",
-          "p": 0.0851
+          "p": 0.0853
         }
       ],
       "expected_goals": {
-        "home": 1.19,
-        "away": 0.93
+        "home": 1.17,
+        "away": 0.92
       },
       "derived": {
-        "p_over_2_5": 0.3554,
-        "p_btts": 0.4275
+        "p_over_2_5": 0.3474,
+        "p_btts": 0.4212
       },
       "ratings": {
-        "elo_home": 1490.1,
-        "elo_away": 1564.8,
-        "elo_diff": -74.7
+        "elo_home": 1478.8,
+        "elo_away": 1564.4,
+        "elo_diff": -85.6
       }
     },
     {
@@ -3716,49 +3716,49 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.5281,
-        "draw": 0.2739,
-        "away": 0.198
+        "home": 0.5825,
+        "draw": 0.1902,
+        "away": 0.2273
       },
       "market_probabilities": {
-        "home": 0.5161,
+        "home": 0.516,
         "draw": 0.2551,
-        "away": 0.2288
+        "away": 0.2289
       },
       "scoreline_top": [
         {
           "score": "1-1",
-          "p": 0.1267
-        },
-        {
-          "score": "1-0",
-          "p": 0.1031
+          "p": 0.1093
         },
         {
           "score": "2-1",
-          "p": 0.093
+          "p": 0.0988
         },
         {
           "score": "2-0",
-          "p": 0.084
+          "p": 0.0891
         },
         {
-          "score": "0-0",
-          "p": 0.0767
+          "score": "1-0",
+          "p": 0.0881
+        },
+        {
+          "score": "3-1",
+          "p": 0.0627
         }
       ],
       "expected_goals": {
-        "home": 1.54,
+        "home": 1.9,
         "away": 1.11
       },
       "derived": {
-        "p_over_2_5": 0.4937,
-        "p_btts": 0.5322
+        "p_over_2_5": 0.5796,
+        "p_btts": 0.5758
       },
       "ratings": {
-        "elo_home": 1512.1,
-        "elo_away": 1576.2,
-        "elo_diff": -64.1
+        "elo_home": 1523.4,
+        "elo_away": 1556.9,
+        "elo_diff": -33.5
       }
     },
     {
@@ -3780,45 +3780,45 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.267,
-        "draw": 0.3138,
-        "away": 0.4192
+        "home": 0.1899,
+        "draw": 0.3183,
+        "away": 0.4918
       },
       "market_probabilities": null,
       "scoreline_top": [
         {
           "score": "1-1",
-          "p": 0.1293
+          "p": 0.1245
         },
         {
           "score": "0-1",
-          "p": 0.1135
+          "p": 0.1072
         },
         {
           "score": "1-2",
-          "p": 0.0922
+          "p": 0.0952
         },
         {
           "score": "0-2",
-          "p": 0.0895
+          "p": 0.0913
         },
         {
           "score": "0-0",
-          "p": 0.086
+          "p": 0.0767
         }
       ],
       "expected_goals": {
-        "home": 1.03,
-        "away": 1.5
+        "home": 1.04,
+        "away": 1.61
       },
       "derived": {
-        "p_over_2_5": 0.4631,
-        "p_btts": 0.5052
+        "p_over_2_5": 0.4948,
+        "p_btts": 0.5244
       },
       "ratings": {
-        "elo_home": 1458.9,
-        "elo_away": 1628.3,
-        "elo_diff": -169.4
+        "elo_home": 1453.5,
+        "elo_away": 1647.6,
+        "elo_diff": -194.1
       }
     },
     {
@@ -3840,45 +3840,45 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.723,
-        "draw": 0.1744,
-        "away": 0.1026
+        "home": 0.6997,
+        "draw": 0.1715,
+        "away": 0.1289
       },
       "market_probabilities": null,
       "scoreline_top": [
         {
           "score": "2-1",
-          "p": 0.0907
+          "p": 0.0904
         },
         {
           "score": "3-1",
-          "p": 0.0771
+          "p": 0.0776
         },
         {
           "score": "1-1",
-          "p": 0.0746
+          "p": 0.0739
         },
         {
           "score": "2-0",
-          "p": 0.0715
+          "p": 0.0718
         },
         {
           "score": "3-0",
-          "p": 0.0608
+          "p": 0.0617
         }
       ],
       "expected_goals": {
-        "home": 2.55,
-        "away": 1.27
+        "home": 2.58,
+        "away": 1.26
       },
       "derived": {
-        "p_over_2_5": 0.7337,
-        "p_btts": 0.6661
+        "p_over_2_5": 0.7362,
+        "p_btts": 0.665
       },
       "ratings": {
-        "elo_home": 1638.0,
-        "elo_away": 1581.0,
-        "elo_diff": 57.0
+        "elo_home": 1650.7,
+        "elo_away": 1572.7,
+        "elo_diff": 78.0
       }
     },
     {
@@ -3900,45 +3900,45 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.319,
-        "draw": 0.2832,
-        "away": 0.3978
+        "home": 0.2769,
+        "draw": 0.2872,
+        "away": 0.4359
       },
       "market_probabilities": null,
       "scoreline_top": [
         {
           "score": "1-1",
-          "p": 0.1378
+          "p": 0.1368
         },
         {
           "score": "0-1",
-          "p": 0.1317
+          "p": 0.1331
         },
         {
           "score": "0-0",
-          "p": 0.1163
+          "p": 0.1143
         },
         {
           "score": "1-0",
-          "p": 0.0979
+          "p": 0.093
         },
         {
           "score": "0-2",
-          "p": 0.087
+          "p": 0.0911
         }
       ],
       "expected_goals": {
-        "home": 0.95,
-        "away": 1.26
+        "home": 0.93,
+        "away": 1.3
       },
       "derived": {
-        "p_over_2_5": 0.3797,
-        "p_btts": 0.4456
+        "p_over_2_5": 0.3855,
+        "p_btts": 0.4472
       },
       "ratings": {
         "elo_home": 1634.1,
-        "elo_away": 1755.4,
-        "elo_diff": -121.4
+        "elo_away": 1771.4,
+        "elo_diff": -137.4
       }
     },
     {
@@ -3960,45 +3960,45 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.6202,
-        "draw": 0.2568,
-        "away": 0.123
+        "home": 0.6811,
+        "draw": 0.2014,
+        "away": 0.1175
       },
       "market_probabilities": null,
       "scoreline_top": [
         {
           "score": "2-0",
-          "p": 0.1157
+          "p": 0.1145
         },
         {
           "score": "1-0",
-          "p": 0.1098
+          "p": 0.1061
         },
         {
           "score": "1-1",
-          "p": 0.1022
+          "p": 0.1005
         },
         {
           "score": "2-1",
-          "p": 0.0983
+          "p": 0.0984
         },
         {
           "score": "3-0",
-          "p": 0.0779
+          "p": 0.0787
         }
       ],
       "expected_goals": {
-        "home": 2.02,
-        "away": 0.85
+        "home": 2.06,
+        "away": 0.86
       },
       "derived": {
-        "p_over_2_5": 0.5469,
-        "p_btts": 0.5014
+        "p_over_2_5": 0.5588,
+        "p_btts": 0.5082
       },
       "ratings": {
-        "elo_home": 1673.8,
-        "elo_away": 1555.6,
-        "elo_diff": 118.2
+        "elo_home": 1649.7,
+        "elo_away": 1547.0,
+        "elo_diff": 102.7
       }
     },
     {
@@ -4020,49 +4020,49 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.374,
-        "draw": 0.2567,
-        "away": 0.3693
+        "home": 0.3436,
+        "draw": 0.2591,
+        "away": 0.3974
       },
       "market_probabilities": {
-        "home": 0.2921,
-        "draw": 0.2971,
-        "away": 0.4109
+        "home": 0.2923,
+        "draw": 0.297,
+        "away": 0.4108
       },
       "scoreline_top": [
         {
           "score": "1-1",
-          "p": 0.1359
+          "p": 0.1387
         },
         {
           "score": "0-1",
-          "p": 0.1117
+          "p": 0.1188
         },
         {
           "score": "0-0",
-          "p": 0.0967
+          "p": 0.108
         },
         {
           "score": "1-0",
-          "p": 0.0928
+          "p": 0.099
         },
         {
           "score": "1-2",
-          "p": 0.0846
+          "p": 0.082
         }
       ],
       "expected_goals": {
-        "home": 1.1,
-        "away": 1.31
+        "home": 1.05,
+        "away": 1.24
       },
       "derived": {
-        "p_over_2_5": 0.4313,
-        "p_btts": 0.4923
+        "p_over_2_5": 0.4019,
+        "p_btts": 0.4691
       },
       "ratings": {
-        "elo_home": 1592.8,
-        "elo_away": 1728.4,
-        "elo_diff": -135.5
+        "elo_home": 1607.5,
+        "elo_away": 1735.8,
+        "elo_diff": -128.2
       }
     },
     {
@@ -4084,45 +4084,45 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.792,
-        "draw": 0.1217,
-        "away": 0.0863
+        "home": 0.8727,
+        "draw": 0.0716,
+        "away": 0.0558
       },
       "market_probabilities": null,
       "scoreline_top": [
         {
           "score": "3-0",
-          "p": 0.1045
+          "p": 0.1016
         },
         {
           "score": "2-0",
-          "p": 0.0972
+          "p": 0.0951
         },
         {
           "score": "4-0",
-          "p": 0.0842
+          "p": 0.0814
         },
         {
           "score": "3-1",
-          "p": 0.0795
+          "p": 0.0802
         },
         {
           "score": "2-1",
-          "p": 0.074
+          "p": 0.0751
         }
       ],
       "expected_goals": {
-        "home": 3.22,
-        "away": 0.76
+        "home": 3.21,
+        "away": 0.79
       },
       "derived": {
-        "p_over_2_5": 0.7583,
-        "p_btts": 0.5138
+        "p_over_2_5": 0.7598,
+        "p_btts": 0.5262
       },
       "ratings": {
-        "elo_home": 1865.4,
-        "elo_away": 1528.8,
-        "elo_diff": 336.6
+        "elo_home": 1869.4,
+        "elo_away": 1541.6,
+        "elo_diff": 327.8
       }
     },
     {
@@ -4144,19 +4144,19 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.4443,
-        "draw": 0.3072,
-        "away": 0.2486
+        "home": 0.4392,
+        "draw": 0.3254,
+        "away": 0.2354
       },
       "market_probabilities": null,
       "scoreline_top": [
         {
           "score": "1-1",
-          "p": 0.126
+          "p": 0.1263
         },
         {
           "score": "1-0",
-          "p": 0.1109
+          "p": 0.1086
         },
         {
           "score": "2-1",
@@ -4164,25 +4164,25 @@
         },
         {
           "score": "2-0",
-          "p": 0.0916
+          "p": 0.0903
         },
         {
           "score": "0-0",
-          "p": 0.0803
+          "p": 0.0794
         }
       ],
       "expected_goals": {
         "home": 1.57,
-        "away": 1.03
+        "away": 1.04
       },
       "derived": {
-        "p_over_2_5": 0.4811,
-        "p_btts": 0.5147
+        "p_over_2_5": 0.4856,
+        "p_btts": 0.5197
       },
       "ratings": {
-        "elo_home": 1640.1,
-        "elo_away": 1600.1,
-        "elo_diff": 40.0
+        "elo_home": 1638.4,
+        "elo_away": 1602.1,
+        "elo_diff": 36.3
       }
     },
     {
@@ -4204,49 +4204,49 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.6216,
-        "draw": 0.2443,
-        "away": 0.1341
+        "home": 0.6722,
+        "draw": 0.2185,
+        "away": 0.1093
       },
       "market_probabilities": {
-        "home": 0.5985,
-        "draw": 0.2257,
-        "away": 0.1759
+        "home": 0.5981,
+        "draw": 0.2259,
+        "away": 0.176
       },
       "scoreline_top": [
         {
           "score": "2-0",
-          "p": 0.1284
+          "p": 0.1288
         },
         {
           "score": "1-0",
-          "p": 0.1242
+          "p": 0.1247
         },
         {
           "score": "1-1",
-          "p": 0.101
+          "p": 0.1014
         },
         {
           "score": "2-1",
-          "p": 0.0958
+          "p": 0.0957
         },
         {
           "score": "3-0",
-          "p": 0.0852
+          "p": 0.0853
         }
       ],
       "expected_goals": {
         "home": 1.99,
-        "away": 0.75
+        "away": 0.74
       },
       "derived": {
-        "p_over_2_5": 0.5152,
-        "p_btts": 0.4587
+        "p_over_2_5": 0.5133,
+        "p_btts": 0.4573
       },
       "ratings": {
-        "elo_home": 1868.8,
-        "elo_away": 1697.3,
-        "elo_diff": 171.5
+        "elo_home": 1876.0,
+        "elo_away": 1697.4,
+        "elo_diff": 178.6
       }
     },
     {
@@ -4268,45 +4268,45 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.3186,
-        "draw": 0.2798,
-        "away": 0.4016
+        "home": 0.345,
+        "draw": 0.2636,
+        "away": 0.3913
       },
       "market_probabilities": null,
       "scoreline_top": [
         {
           "score": "1-1",
-          "p": 0.1405
-        },
-        {
-          "score": "0-1",
-          "p": 0.1281
+          "p": 0.1416
         },
         {
           "score": "0-0",
-          "p": 0.1235
+          "p": 0.1302
+        },
+        {
+          "score": "0-1",
+          "p": 0.1299
         },
         {
           "score": "1-0",
-          "p": 0.1096
+          "p": 0.1138
         },
         {
           "score": "0-2",
-          "p": 0.0776
+          "p": 0.0762
         }
       ],
       "expected_goals": {
-        "home": 0.99,
-        "away": 1.15
+        "home": 0.98,
+        "away": 1.11
       },
       "derived": {
-        "p_over_2_5": 0.3629,
-        "p_btts": 0.4376
+        "p_over_2_5": 0.3489,
+        "p_btts": 0.4269
       },
       "ratings": {
-        "elo_home": 1562.2,
-        "elo_away": 1633.0,
-        "elo_diff": -70.8
+        "elo_home": 1565.9,
+        "elo_away": 1628.0,
+        "elo_diff": -62.1
       }
     },
     {
@@ -4328,45 +4328,45 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.4104,
-        "draw": 0.3198,
-        "away": 0.2698
+        "home": 0.4033,
+        "draw": 0.332,
+        "away": 0.2646
       },
       "market_probabilities": null,
       "scoreline_top": [
         {
           "score": "1-1",
-          "p": 0.1251
-        },
-        {
-          "score": "1-0",
-          "p": 0.0911
+          "p": 0.1239
         },
         {
           "score": "2-1",
-          "p": 0.0911
+          "p": 0.0932
+        },
+        {
+          "score": "1-0",
+          "p": 0.0927
         },
         {
           "score": "2-0",
-          "p": 0.0741
+          "p": 0.0783
         },
         {
           "score": "1-2",
-          "p": 0.0733
+          "p": 0.07
         }
       ],
       "expected_goals": {
-        "home": 1.53,
-        "away": 1.23
+        "home": 1.58,
+        "away": 1.19
       },
       "derived": {
-        "p_over_2_5": 0.5203,
-        "p_btts": 0.5599
+        "p_over_2_5": 0.5241,
+        "p_btts": 0.5591
       },
       "ratings": {
-        "elo_home": 1556.5,
-        "elo_away": 1560.4,
-        "elo_diff": -3.8
+        "elo_home": 1576.7,
+        "elo_away": 1572.3,
+        "elo_diff": 4.4
       }
     },
     {
@@ -4388,45 +4388,45 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.4084,
-        "draw": 0.3043,
-        "away": 0.2873
+        "home": 0.4676,
+        "draw": 0.2783,
+        "away": 0.2542
       },
       "market_probabilities": null,
       "scoreline_top": [
         {
           "score": "1-1",
-          "p": 0.1347
+          "p": 0.1334
         },
         {
           "score": "1-0",
-          "p": 0.1019
+          "p": 0.098
         },
         {
           "score": "0-1",
-          "p": 0.0926
+          "p": 0.0881
         },
         {
           "score": "0-0",
-          "p": 0.0897
+          "p": 0.085
         },
         {
           "score": "2-1",
-          "p": 0.0834
+          "p": 0.0847
         }
       ],
       "expected_goals": {
-        "home": 1.3,
-        "away": 1.19
+        "home": 1.34,
+        "away": 1.21
       },
       "derived": {
-        "p_over_2_5": 0.4522,
-        "p_btts": 0.5113
+        "p_over_2_5": 0.4682,
+        "p_btts": 0.5242
       },
       "ratings": {
-        "elo_home": 1565.7,
-        "elo_away": 1497.7,
-        "elo_diff": 68.0
+        "elo_home": 1579.4,
+        "elo_away": 1521.9,
+        "elo_diff": 57.5
       }
     },
     {
@@ -4448,45 +4448,45 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.4849,
-        "draw": 0.272,
-        "away": 0.2432
+        "home": 0.4821,
+        "draw": 0.246,
+        "away": 0.2719
       },
       "market_probabilities": null,
       "scoreline_top": [
         {
           "score": "1-1",
-          "p": 0.0906
+          "p": 0.0924
         },
         {
           "score": "2-1",
-          "p": 0.0874
-        },
-        {
-          "score": "2-2",
-          "p": 0.07
+          "p": 0.0869
         },
         {
           "score": "1-2",
-          "p": 0.0691
+          "p": 0.0709
+        },
+        {
+          "score": "2-2",
+          "p": 0.0702
         },
         {
           "score": "3-1",
-          "p": 0.059
+          "p": 0.0574
         }
       ],
       "expected_goals": {
-        "home": 2.02,
-        "away": 1.6
+        "home": 1.98,
+        "away": 1.62
       },
       "derived": {
-        "p_over_2_5": 0.7019,
-        "p_btts": 0.6973
+        "p_over_2_5": 0.6965,
+        "p_btts": 0.6953
       },
       "ratings": {
-        "elo_home": 1699.0,
-        "elo_away": 1670.2,
-        "elo_diff": 28.9
+        "elo_home": 1704.4,
+        "elo_away": 1686.6,
+        "elo_diff": 17.8
       }
     },
     {
@@ -4508,49 +4508,49 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.3209,
-        "draw": 0.2433,
-        "away": 0.4358
+        "home": 0.3155,
+        "draw": 0.2767,
+        "away": 0.4079
       },
       "market_probabilities": {
-        "home": 0.2644,
-        "draw": 0.2499,
+        "home": 0.2645,
+        "draw": 0.2498,
         "away": 0.4857
       },
       "scoreline_top": [
         {
           "score": "1-1",
-          "p": 0.1174
+          "p": 0.126
         },
         {
           "score": "1-2",
-          "p": 0.092
+          "p": 0.089
         },
         {
           "score": "0-1",
-          "p": 0.0791
+          "p": 0.0875
         },
         {
           "score": "2-1",
-          "p": 0.074
+          "p": 0.0764
         },
         {
-          "score": "0-2",
-          "p": 0.0696
+          "score": "1-0",
+          "p": 0.0742
         }
       ],
       "expected_goals": {
-        "home": 1.32,
-        "away": 1.65
+        "home": 1.28,
+        "away": 1.49
       },
       "derived": {
-        "p_over_2_5": 0.5696,
-        "p_btts": 0.5975
+        "p_over_2_5": 0.5218,
+        "p_btts": 0.5643
       },
       "ratings": {
-        "elo_home": 1589.0,
-        "elo_away": 1605.9,
-        "elo_diff": -16.9
+        "elo_home": 1586.1,
+        "elo_away": 1599.8,
+        "elo_diff": -13.6
       }
     },
     {
@@ -4572,27 +4572,27 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.1798,
-        "draw": 0.2235,
-        "away": 0.5967
+        "home": 0.1237,
+        "draw": 0.2067,
+        "away": 0.6696
       },
       "market_probabilities": null,
       "scoreline_top": [
         {
           "score": "1-3",
-          "p": 0.0756
+          "p": 0.0762
         },
         {
           "score": "1-2",
-          "p": 0.0725
+          "p": 0.0736
         },
         {
           "score": "1-4",
-          "p": 0.0591
+          "p": 0.0592
         },
         {
           "score": "2-3",
-          "p": 0.056
+          "p": 0.0556
         },
         {
           "score": "2-2",
@@ -4600,17 +4600,17 @@
         }
       ],
       "expected_goals": {
-        "home": 1.48,
-        "away": 3.13
+        "home": 1.46,
+        "away": 3.11
       },
       "derived": {
-        "p_over_2_5": 0.8378,
-        "p_btts": 0.7413
+        "p_over_2_5": 0.833,
+        "p_btts": 0.7355
       },
       "ratings": {
-        "elo_home": 1615.8,
-        "elo_away": 1954.6,
-        "elo_diff": -338.8
+        "elo_home": 1607.6,
+        "elo_away": 1946.9,
+        "elo_diff": -339.3
       }
     },
     {
@@ -4632,49 +4632,49 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.271,
-        "draw": 0.2904,
-        "away": 0.4385
+        "home": 0.2543,
+        "draw": 0.2609,
+        "away": 0.4849
       },
       "market_probabilities": {
-        "home": 0.2019,
+        "home": 0.2021,
         "draw": 0.2343,
-        "away": 0.5637
+        "away": 0.5635
       },
       "scoreline_top": [
         {
           "score": "0-0",
-          "p": 0.1465
+          "p": 0.1491
         },
         {
           "score": "1-1",
-          "p": 0.1419
+          "p": 0.1423
         },
         {
           "score": "1-0",
-          "p": 0.1329
+          "p": 0.1344
         },
         {
           "score": "0-1",
-          "p": 0.1289
+          "p": 0.1285
         },
         {
           "score": "2-0",
-          "p": 0.0696
+          "p": 0.0705
         }
       ],
       "expected_goals": {
         "home": 1.0,
-        "away": 0.97
+        "away": 0.96
       },
       "derived": {
-        "p_over_2_5": 0.3145,
-        "p_btts": 0.3986
+        "p_over_2_5": 0.3104,
+        "p_btts": 0.3954
       },
       "ratings": {
-        "elo_home": 1515.7,
-        "elo_away": 1563.2,
-        "elo_diff": -47.4
+        "elo_home": 1514.5,
+        "elo_away": 1550.4,
+        "elo_diff": -35.9
       }
     },
     {
@@ -4696,9 +4696,9 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.479,
-        "draw": 0.2797,
-        "away": 0.2413
+        "home": 0.5354,
+        "draw": 0.247,
+        "away": 0.2177
       },
       "market_probabilities": {
         "home": 0.5946,
@@ -4708,37 +4708,37 @@
       "scoreline_top": [
         {
           "score": "1-0",
-          "p": 0.1463
-        },
-        {
-          "score": "1-1",
-          "p": 0.137
+          "p": 0.1527
         },
         {
           "score": "0-0",
-          "p": 0.1299
+          "p": 0.1402
+        },
+        {
+          "score": "1-1",
+          "p": 0.1374
         },
         {
           "score": "0-1",
-          "p": 0.0991
+          "p": 0.1022
         },
         {
           "score": "2-0",
-          "p": 0.0945
+          "p": 0.0955
         }
       ],
       "expected_goals": {
-        "home": 1.24,
-        "away": 0.85
+        "home": 1.2,
+        "away": 0.82
       },
       "derived": {
-        "p_over_2_5": 0.3482,
-        "p_btts": 0.4143
+        "p_over_2_5": 0.3274,
+        "p_btts": 0.3968
       },
       "ratings": {
-        "elo_home": 1539.8,
-        "elo_away": 1555.9,
-        "elo_diff": -16.1
+        "elo_home": 1538.0,
+        "elo_away": 1546.4,
+        "elo_diff": -8.4
       }
     },
     {
@@ -4760,45 +4760,45 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.2138,
-        "draw": 0.2594,
-        "away": 0.5268
+        "home": 0.1584,
+        "draw": 0.2932,
+        "away": 0.5484
       },
       "market_probabilities": null,
       "scoreline_top": [
         {
           "score": "1-1",
-          "p": 0.1062
-        },
-        {
-          "score": "0-2",
-          "p": 0.1015
+          "p": 0.1076
         },
         {
           "score": "1-2",
-          "p": 0.0996
+          "p": 0.0994
+        },
+        {
+          "score": "0-2",
+          "p": 0.0942
         },
         {
           "score": "0-1",
-          "p": 0.0982
+          "p": 0.0915
         },
         {
-          "score": "0-3",
-          "p": 0.0666
+          "score": "1-3",
+          "p": 0.0644
         }
       ],
       "expected_goals": {
-        "home": 0.98,
-        "away": 1.97
+        "home": 1.06,
+        "away": 1.94
       },
       "derived": {
-        "p_over_2_5": 0.5651,
-        "p_btts": 0.5426
+        "p_over_2_5": 0.5765,
+        "p_btts": 0.5639
       },
       "ratings": {
-        "elo_home": 1440.7,
-        "elo_away": 1673.1,
-        "elo_diff": -232.4
+        "elo_home": 1462.7,
+        "elo_away": 1679.0,
+        "elo_diff": -216.3
       }
     },
     {
@@ -4820,45 +4820,45 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.2725,
-        "draw": 0.3022,
-        "away": 0.4253
+        "home": 0.2921,
+        "draw": 0.3038,
+        "away": 0.4041
       },
       "market_probabilities": null,
       "scoreline_top": [
         {
           "score": "1-1",
-          "p": 0.1224
+          "p": 0.1191
         },
         {
           "score": "1-2",
-          "p": 0.093
+          "p": 0.0926
         },
         {
           "score": "0-1",
-          "p": 0.09
-        },
-        {
-          "score": "0-2",
-          "p": 0.0763
+          "p": 0.0819
         },
         {
           "score": "2-1",
-          "p": 0.0711
+          "p": 0.0729
+        },
+        {
+          "score": "0-2",
+          "p": 0.0719
         }
       ],
       "expected_goals": {
-        "home": 1.22,
-        "away": 1.59
+        "home": 1.29,
+        "away": 1.64
       },
       "derived": {
-        "p_over_2_5": 0.5336,
-        "p_btts": 0.5671
+        "p_over_2_5": 0.5597,
+        "p_btts": 0.5891
       },
       "ratings": {
-        "elo_home": 1525.8,
-        "elo_away": 1736.0,
-        "elo_diff": -210.2
+        "elo_home": 1538.9,
+        "elo_away": 1734.0,
+        "elo_diff": -195.1
       }
     },
     {
@@ -4880,45 +4880,45 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.4565,
-        "draw": 0.2871,
-        "away": 0.2564
+        "home": 0.5032,
+        "draw": 0.2518,
+        "away": 0.245
       },
       "market_probabilities": null,
       "scoreline_top": [
         {
           "score": "1-1",
-          "p": 0.136
+          "p": 0.1366
         },
         {
           "score": "1-0",
-          "p": 0.1248
+          "p": 0.1223
         },
         {
           "score": "0-0",
-          "p": 0.1054
+          "p": 0.1049
         },
         {
           "score": "0-1",
-          "p": 0.0915
+          "p": 0.0918
         },
         {
-          "score": "2-0",
-          "p": 0.0868
+          "score": "2-1",
+          "p": 0.0855
         }
       ],
       "expected_goals": {
         "home": 1.32,
-        "away": 0.99
+        "away": 1.01
       },
       "derived": {
-        "p_over_2_5": 0.4071,
-        "p_btts": 0.4671
+        "p_over_2_5": 0.4099,
+        "p_btts": 0.471
       },
       "ratings": {
-        "elo_home": 1691.5,
-        "elo_away": 1670.7,
-        "elo_diff": 20.7
+        "elo_home": 1687.4,
+        "elo_away": 1674.3,
+        "elo_diff": 13.1
       }
     },
     {
@@ -4940,45 +4940,45 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.4589,
-        "draw": 0.2729,
-        "away": 0.2683
+        "home": 0.5146,
+        "draw": 0.2258,
+        "away": 0.2596
       },
       "market_probabilities": null,
       "scoreline_top": [
         {
           "score": "1-1",
-          "p": 0.1162
+          "p": 0.1101
         },
         {
           "score": "2-1",
-          "p": 0.0948
+          "p": 0.096
         },
         {
           "score": "1-0",
-          "p": 0.0834
+          "p": 0.0773
         },
         {
           "score": "2-0",
-          "p": 0.0761
+          "p": 0.0759
         },
         {
           "score": "1-2",
-          "p": 0.069
+          "p": 0.0661
         }
       ],
       "expected_goals": {
-        "home": 1.71,
-        "away": 1.25
+        "home": 1.83,
+        "away": 1.26
       },
       "derived": {
-        "p_over_2_5": 0.5673,
-        "p_btts": 0.5893
+        "p_over_2_5": 0.5985,
+        "p_btts": 0.6084
       },
       "ratings": {
-        "elo_home": 1619.5,
-        "elo_away": 1604.4,
-        "elo_diff": 15.1
+        "elo_home": 1628.7,
+        "elo_away": 1593.6,
+        "elo_diff": 35.1
       }
     },
     {
@@ -5000,45 +5000,45 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.7719,
-        "draw": 0.1347,
-        "away": 0.0934
+        "home": 0.8331,
+        "draw": 0.0912,
+        "away": 0.0757
       },
       "market_probabilities": null,
       "scoreline_top": [
         {
           "score": "2-0",
-          "p": 0.1237
+          "p": 0.121
         },
         {
           "score": "1-0",
-          "p": 0.103
+          "p": 0.0975
         },
         {
           "score": "3-0",
-          "p": 0.0954
+          "p": 0.096
         },
         {
           "score": "2-1",
-          "p": 0.0942
+          "p": 0.0936
         },
         {
           "score": "1-1",
-          "p": 0.0854
+          "p": 0.0828
         }
       ],
       "expected_goals": {
-        "home": 2.31,
-        "away": 0.76
+        "home": 2.38,
+        "away": 0.77
       },
       "derived": {
-        "p_over_2_5": 0.593,
-        "p_btts": 0.4842
+        "p_over_2_5": 0.6101,
+        "p_btts": 0.493
       },
       "ratings": {
-        "elo_home": 1799.3,
-        "elo_away": 1508.5,
-        "elo_diff": 290.8
+        "elo_home": 1786.6,
+        "elo_away": 1505.3,
+        "elo_diff": 281.4
       }
     },
     {
@@ -5060,45 +5060,45 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.554,
-        "draw": 0.3138,
-        "away": 0.1322
+        "home": 0.5682,
+        "draw": 0.2885,
+        "away": 0.1433
       },
       "market_probabilities": null,
       "scoreline_top": [
         {
           "score": "1-0",
-          "p": 0.1391
+          "p": 0.1367
         },
         {
           "score": "2-0",
-          "p": 0.1259
+          "p": 0.1273
         },
         {
           "score": "1-1",
-          "p": 0.1133
+          "p": 0.1112
         },
         {
           "score": "2-1",
-          "p": 0.0941
+          "p": 0.0945
         },
         {
           "score": "0-0",
-          "p": 0.0881
+          "p": 0.0851
         }
       ],
       "expected_goals": {
-        "home": 1.74,
-        "away": 0.75
+        "home": 1.79,
+        "away": 0.74
       },
       "derived": {
-        "p_over_2_5": 0.4539,
-        "p_btts": 0.4398
+        "p_over_2_5": 0.4643,
+        "p_btts": 0.4421
       },
       "ratings": {
-        "elo_home": 1676.4,
-        "elo_away": 1517.9,
-        "elo_diff": 158.5
+        "elo_home": 1675.9,
+        "elo_away": 1507.5,
+        "elo_diff": 168.4
       }
     },
     {
@@ -5120,49 +5120,49 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.7224,
-        "draw": 0.1988,
-        "away": 0.0788
+        "home": 0.8025,
+        "draw": 0.141,
+        "away": 0.0565
       },
       "market_probabilities": {
         "home": 0.6751,
-        "draw": 0.1939,
-        "away": 0.131
+        "draw": 0.1937,
+        "away": 0.1312
       },
       "scoreline_top": [
         {
           "score": "2-0",
-          "p": 0.1394
-        },
-        {
-          "score": "3-0",
-          "p": 0.1129
+          "p": 0.1401
         },
         {
           "score": "1-0",
-          "p": 0.1112
+          "p": 0.1142
+        },
+        {
+          "score": "3-0",
+          "p": 0.1108
         },
         {
           "score": "2-1",
-          "p": 0.087
+          "p": 0.088
         },
         {
           "score": "1-1",
-          "p": 0.0751
+          "p": 0.0781
         }
       ],
       "expected_goals": {
-        "home": 2.43,
-        "away": 0.62
+        "home": 2.37,
+        "away": 0.63
       },
       "derived": {
-        "p_over_2_5": 0.5884,
+        "p_over_2_5": 0.5765,
         "p_btts": 0.4269
       },
       "ratings": {
-        "elo_home": 1736.5,
-        "elo_away": 1539.0,
-        "elo_diff": 197.6
+        "elo_home": 1732.9,
+        "elo_away": 1540.2,
+        "elo_diff": 192.8
       }
     },
     {
@@ -5184,45 +5184,45 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.3483,
-        "draw": 0.3328,
-        "away": 0.3189
+        "home": 0.3265,
+        "draw": 0.3091,
+        "away": 0.3644
       },
       "market_probabilities": null,
       "scoreline_top": [
         {
           "score": "1-1",
-          "p": 0.1341
+          "p": 0.1367
         },
         {
           "score": "0-1",
-          "p": 0.0969
+          "p": 0.1023
         },
         {
           "score": "1-0",
-          "p": 0.0938
+          "p": 0.0978
         },
         {
           "score": "0-0",
-          "p": 0.0871
+          "p": 0.0947
         },
         {
           "score": "1-2",
-          "p": 0.0816
+          "p": 0.0806
         }
       ],
       "expected_goals": {
-        "home": 1.24,
-        "away": 1.28
+        "home": 1.19,
+        "away": 1.24
       },
       "derived": {
-        "p_over_2_5": 0.4603,
-        "p_btts": 0.5185
+        "p_over_2_5": 0.4386,
+        "p_btts": 0.5016
       },
       "ratings": {
-        "elo_home": 1478.8,
-        "elo_away": 1540.9,
-        "elo_diff": -62.1
+        "elo_home": 1478.0,
+        "elo_away": 1542.8,
+        "elo_diff": -64.8
       }
     },
     {
@@ -5244,45 +5244,45 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.2569,
-        "draw": 0.2996,
-        "away": 0.4435
+        "home": 0.2624,
+        "draw": 0.3267,
+        "away": 0.4109
       },
       "market_probabilities": null,
       "scoreline_top": [
         {
           "score": "1-1",
-          "p": 0.1212
-        },
-        {
-          "score": "1-2",
-          "p": 0.0951
+          "p": 0.1272
         },
         {
           "score": "0-1",
-          "p": 0.0944
+          "p": 0.1024
+        },
+        {
+          "score": "1-2",
+          "p": 0.093
         },
         {
           "score": "0-2",
-          "p": 0.0824
+          "p": 0.0837
         },
         {
-          "score": "2-1",
-          "p": 0.0667
+          "score": "0-0",
+          "p": 0.0771
         }
       ],
       "expected_goals": {
-        "home": 1.15,
-        "away": 1.65
+        "home": 1.11,
+        "away": 1.54
       },
       "derived": {
-        "p_over_2_5": 0.5304,
-        "p_btts": 0.5582
+        "p_over_2_5": 0.4939,
+        "p_btts": 0.533
       },
       "ratings": {
-        "elo_home": 1491.3,
-        "elo_away": 1507.9,
-        "elo_diff": -16.6
+        "elo_home": 1492.6,
+        "elo_away": 1512.9,
+        "elo_diff": -20.3
       }
     },
     {
@@ -5304,45 +5304,45 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.3476,
-        "draw": 0.2909,
-        "away": 0.3615
+        "home": 0.3351,
+        "draw": 0.2878,
+        "away": 0.3771
       },
       "market_probabilities": null,
       "scoreline_top": [
         {
           "score": "1-1",
-          "p": 0.1397
+          "p": 0.139
         },
         {
           "score": "0-1",
-          "p": 0.1171
+          "p": 0.1119
         },
         {
           "score": "0-0",
-          "p": 0.1118
+          "p": 0.1056
         },
         {
           "score": "1-0",
-          "p": 0.1067
+          "p": 0.1027
         },
         {
           "score": "1-2",
-          "p": 0.0782
+          "p": 0.0796
         }
       ],
       "expected_goals": {
-        "home": 1.08,
-        "away": 1.18
+        "home": 1.11,
+        "away": 1.2
       },
       "derived": {
-        "p_over_2_5": 0.391,
-        "p_btts": 0.4621
+        "p_over_2_5": 0.4082,
+        "p_btts": 0.4767
       },
       "ratings": {
-        "elo_home": 1628.9,
+        "elo_home": 1636.3,
         "elo_away": 1634.1,
-        "elo_diff": -5.2
+        "elo_diff": 2.2
       }
     },
     {
@@ -5364,45 +5364,45 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.8141,
-        "draw": 0.1021,
-        "away": 0.0839
+        "home": 0.876,
+        "draw": 0.0682,
+        "away": 0.0558
       },
       "market_probabilities": null,
       "scoreline_top": [
         {
           "score": "4-0",
-          "p": 0.1019
+          "p": 0.0969
         },
         {
           "score": "3-0",
-          "p": 0.0937
+          "p": 0.0939
         },
         {
           "score": "5-0",
-          "p": 0.0888
+          "p": 0.0801
         },
         {
           "score": "4-1",
-          "p": 0.0683
+          "p": 0.0702
         },
         {
           "score": "2-0",
-          "p": 0.0646
+          "p": 0.0682
         }
       ],
       "expected_goals": {
-        "home": 4.35,
-        "away": 0.67
+        "home": 4.13,
+        "away": 0.72
       },
       "derived": {
-        "p_over_2_5": 0.873,
-        "p_btts": 0.4828
+        "p_over_2_5": 0.859,
+        "p_btts": 0.5082
       },
       "ratings": {
-        "elo_home": 1954.6,
-        "elo_away": 1440.7,
-        "elo_diff": 513.9
+        "elo_home": 1946.9,
+        "elo_away": 1462.7,
+        "elo_diff": 484.2
       }
     },
     {
@@ -5424,45 +5424,45 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.1244,
-        "draw": 0.2203,
-        "away": 0.6553
+        "home": 0.0666,
+        "draw": 0.2039,
+        "away": 0.7295
       },
       "market_probabilities": null,
       "scoreline_top": [
         {
           "score": "0-2",
-          "p": 0.1432
+          "p": 0.1428
         },
         {
           "score": "0-1",
-          "p": 0.135
+          "p": 0.128
         },
         {
           "score": "0-3",
-          "p": 0.0982
-        },
-        {
-          "score": "1-1",
-          "p": 0.093
+          "p": 0.1026
         },
         {
           "score": "1-2",
-          "p": 0.0911
+          "p": 0.0905
+        },
+        {
+          "score": "1-1",
+          "p": 0.0884
         }
       ],
       "expected_goals": {
-        "home": 0.64,
-        "away": 2.06
+        "home": 0.63,
+        "away": 2.16
       },
       "derived": {
-        "p_over_2_5": 0.5043,
-        "p_btts": 0.4147
+        "p_over_2_5": 0.528,
+        "p_btts": 0.4196
       },
       "ratings": {
-        "elo_home": 1494.0,
-        "elo_away": 1865.4,
-        "elo_diff": -371.4
+        "elo_home": 1484.0,
+        "elo_away": 1869.4,
+        "elo_diff": -385.5
       }
     },
     {
@@ -5484,9 +5484,9 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.4496,
-        "draw": 0.2914,
-        "away": 0.259
+        "home": 0.4364,
+        "draw": 0.3048,
+        "away": 0.2588
       },
       "market_probabilities": null,
       "scoreline_top": [
@@ -5496,33 +5496,33 @@
         },
         {
           "score": "2-1",
-          "p": 0.0932
+          "p": 0.0927
         },
         {
           "score": "1-0",
-          "p": 0.0767
+          "p": 0.075
         },
         {
           "score": "1-2",
-          "p": 0.0721
+          "p": 0.0728
         },
         {
           "score": "2-0",
-          "p": 0.0703
+          "p": 0.0691
         }
       ],
       "expected_goals": {
         "home": 1.71,
-        "away": 1.33
+        "away": 1.34
       },
       "derived": {
-        "p_over_2_5": 0.5855,
-        "p_btts": 0.6073
+        "p_over_2_5": 0.5889,
+        "p_btts": 0.6112
       },
       "ratings": {
-        "elo_home": 1632.5,
+        "elo_home": 1628.8,
         "elo_away": 1633.0,
-        "elo_diff": -0.5
+        "elo_diff": -4.2
       }
     },
     {
@@ -5544,27 +5544,27 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.5035,
-        "draw": 0.2433,
-        "away": 0.2532
+        "home": 0.5146,
+        "draw": 0.2153,
+        "away": 0.2702
       },
       "market_probabilities": null,
       "scoreline_top": [
         {
           "score": "2-1",
-          "p": 0.0906
+          "p": 0.0898
         },
         {
           "score": "1-1",
-          "p": 0.0906
+          "p": 0.0892
         },
         {
           "score": "2-2",
-          "p": 0.0676
+          "p": 0.0681
         },
         {
           "score": "1-2",
-          "p": 0.0644
+          "p": 0.0643
         },
         {
           "score": "3-1",
@@ -5572,17 +5572,17 @@
         }
       ],
       "expected_goals": {
-        "home": 2.1,
-        "away": 1.49
+        "home": 2.12,
+        "away": 1.52
       },
       "derived": {
-        "p_over_2_5": 0.6958,
-        "p_btts": 0.6845
+        "p_over_2_5": 0.7035,
+        "p_btts": 0.6914
       },
       "ratings": {
-        "elo_home": 1513.6,
-        "elo_away": 1581.0,
-        "elo_diff": -67.5
+        "elo_home": 1514.4,
+        "elo_away": 1572.7,
+        "elo_diff": -58.3
       }
     },
     {
@@ -5604,45 +5604,45 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.4649,
-        "draw": 0.2523,
-        "away": 0.2828
+        "home": 0.4764,
+        "draw": 0.2454,
+        "away": 0.2782
       },
       "market_probabilities": null,
       "scoreline_top": [
         {
           "score": "1-0",
-          "p": 0.1533
+          "p": 0.152
         },
         {
           "score": "1-1",
-          "p": 0.13
+          "p": 0.1298
         },
         {
           "score": "0-0",
-          "p": 0.1213
+          "p": 0.1195
         },
         {
           "score": "2-0",
-          "p": 0.1104
+          "p": 0.1111
         },
         {
           "score": "2-1",
-          "p": 0.0858
+          "p": 0.0865
         }
       ],
       "expected_goals": {
-        "home": 1.38,
+        "home": 1.4,
         "away": 0.78
       },
       "derived": {
-        "p_over_2_5": 0.3669,
-        "p_btts": 0.411
+        "p_over_2_5": 0.372,
+        "p_btts": 0.4142
       },
       "ratings": {
-        "elo_home": 1584.6,
-        "elo_away": 1515.7,
-        "elo_diff": 68.8
+        "elo_home": 1585.9,
+        "elo_away": 1514.5,
+        "elo_diff": 71.4
       }
     },
     {
@@ -5664,45 +5664,45 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.6396,
-        "draw": 0.2045,
-        "away": 0.1559
+        "home": 0.684,
+        "draw": 0.1692,
+        "away": 0.1468
       },
       "market_probabilities": null,
       "scoreline_top": [
         {
           "score": "2-1",
-          "p": 0.09
+          "p": 0.0887
         },
         {
           "score": "3-1",
-          "p": 0.077
-        },
-        {
-          "score": "1-1",
-          "p": 0.0737
+          "p": 0.0789
         },
         {
           "score": "2-0",
-          "p": 0.07
+          "p": 0.0713
+        },
+        {
+          "score": "1-1",
+          "p": 0.0699
         },
         {
           "score": "3-0",
-          "p": 0.0599
+          "p": 0.0635
         }
       ],
       "expected_goals": {
-        "home": 2.57,
-        "away": 1.29
+        "home": 2.67,
+        "away": 1.24
       },
       "derived": {
-        "p_over_2_5": 0.739,
-        "p_btts": 0.6714
+        "p_over_2_5": 0.7486,
+        "p_btts": 0.6658
       },
       "ratings": {
-        "elo_home": 1673.1,
-        "elo_away": 1507.4,
-        "elo_diff": 165.7
+        "elo_home": 1679.0,
+        "elo_away": 1489.7,
+        "elo_diff": 189.3
       }
     },
     {
@@ -5724,45 +5724,45 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.4341,
-        "draw": 0.2889,
-        "away": 0.277
+        "home": 0.4757,
+        "draw": 0.2621,
+        "away": 0.2621
       },
       "market_probabilities": null,
       "scoreline_top": [
         {
           "score": "1-1",
-          "p": 0.119
+          "p": 0.1127
         },
         {
           "score": "2-1",
-          "p": 0.0964
+          "p": 0.0984
         },
         {
           "score": "1-0",
-          "p": 0.0951
+          "p": 0.0912
         },
         {
           "score": "2-0",
-          "p": 0.0856
+          "p": 0.089
         },
         {
-          "score": "0-0",
-          "p": 0.0648
+          "score": "3-1",
+          "p": 0.0603
         }
       ],
       "expected_goals": {
-        "home": 1.7,
-        "away": 1.13
+        "home": 1.84,
+        "away": 1.11
       },
       "derived": {
-        "p_over_2_5": 0.537,
-        "p_btts": 0.5581
+        "p_over_2_5": 0.5639,
+        "p_btts": 0.5681
       },
       "ratings": {
-        "elo_home": 1556.5,
-        "elo_away": 1445.6,
-        "elo_diff": 110.9
+        "elo_home": 1576.7,
+        "elo_away": 1441.5,
+        "elo_diff": 135.2
       }
     },
     {
@@ -5784,45 +5784,45 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.4447,
-        "draw": 0.2887,
-        "away": 0.2666
+        "home": 0.5481,
+        "draw": 0.2357,
+        "away": 0.2162
       },
       "market_probabilities": null,
       "scoreline_top": [
         {
           "score": "1-1",
-          "p": 0.125
-        },
-        {
-          "score": "1-0",
-          "p": 0.0971
+          "p": 0.1067
         },
         {
           "score": "2-1",
-          "p": 0.0931
+          "p": 0.099
         },
         {
           "score": "2-0",
-          "p": 0.0805
+          "p": 0.089
         },
         {
-          "score": "0-0",
-          "p": 0.0717
+          "score": "1-0",
+          "p": 0.0858
+        },
+        {
+          "score": "3-1",
+          "p": 0.0644
         }
       ],
       "expected_goals": {
-        "home": 1.56,
-        "away": 1.16
+        "home": 1.95,
+        "away": 1.11
       },
       "derived": {
-        "p_over_2_5": 0.5113,
-        "p_btts": 0.5478
+        "p_over_2_5": 0.5909,
+        "p_btts": 0.5812
       },
       "ratings": {
-        "elo_home": 1577.7,
-        "elo_away": 1495.3,
-        "elo_diff": 82.3
+        "elo_home": 1587.6,
+        "elo_away": 1475.1,
+        "elo_diff": 112.5
       }
     },
     {
@@ -5844,15 +5844,15 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.538,
-        "draw": 0.2597,
-        "away": 0.2023
+        "home": 0.5245,
+        "draw": 0.2623,
+        "away": 0.2132
       },
       "market_probabilities": null,
       "scoreline_top": [
         {
           "score": "1-1",
-          "p": 0.1105
+          "p": 0.1127
         },
         {
           "score": "2-1",
@@ -5860,29 +5860,29 @@
         },
         {
           "score": "1-0",
-          "p": 0.0881
+          "p": 0.0912
         },
         {
           "score": "2-0",
-          "p": 0.0872
+          "p": 0.089
         },
         {
           "score": "3-1",
-          "p": 0.0613
+          "p": 0.0603
         }
       ],
       "expected_goals": {
-        "home": 1.87,
-        "away": 1.13
+        "home": 1.84,
+        "away": 1.11
       },
       "derived": {
-        "p_over_2_5": 0.576,
-        "p_btts": 0.5772
+        "p_over_2_5": 0.564,
+        "p_btts": 0.5681
       },
       "ratings": {
-        "elo_home": 1568.0,
-        "elo_away": 1564.7,
-        "elo_diff": 3.3
+        "elo_home": 1585.7,
+        "elo_away": 1552.7,
+        "elo_diff": 33.0
       }
     },
     {
@@ -5904,49 +5904,49 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.5187,
-        "draw": 0.2483,
-        "away": 0.233
+        "home": 0.5212,
+        "draw": 0.2613,
+        "away": 0.2175
       },
       "market_probabilities": {
-        "home": 0.529,
-        "draw": 0.2578,
-        "away": 0.2133
+        "home": 0.5286,
+        "draw": 0.2579,
+        "away": 0.2135
       },
       "scoreline_top": [
         {
           "score": "1-1",
-          "p": 0.1321
+          "p": 0.1302
         },
         {
           "score": "1-0",
-          "p": 0.1188
-        },
-        {
-          "score": "0-0",
-          "p": 0.0935
+          "p": 0.1155
         },
         {
           "score": "2-1",
-          "p": 0.0901
+          "p": 0.0919
         },
         {
           "score": "2-0",
-          "p": 0.0894
+          "p": 0.0906
+        },
+        {
+          "score": "0-0",
+          "p": 0.0887
         }
       ],
       "expected_goals": {
-        "home": 1.43,
+        "home": 1.49,
         "away": 1.01
       },
       "derived": {
-        "p_over_2_5": 0.4402,
-        "p_btts": 0.4891
+        "p_over_2_5": 0.456,
+        "p_btts": 0.4995
       },
       "ratings": {
-        "elo_home": 1646.3,
-        "elo_away": 1571.2,
-        "elo_diff": 75.1
+        "elo_home": 1648.0,
+        "elo_away": 1558.1,
+        "elo_diff": 89.9
       }
     },
     {
@@ -5968,49 +5968,49 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.6809,
-        "draw": 0.2057,
-        "away": 0.1134
+        "home": 0.6805,
+        "draw": 0.2225,
+        "away": 0.097
       },
       "market_probabilities": {
-        "home": 0.6136,
-        "draw": 0.2214,
-        "away": 0.165
+        "home": 0.6134,
+        "draw": 0.2213,
+        "away": 0.1653
       },
       "scoreline_top": [
         {
           "score": "2-0",
-          "p": 0.1011
-        },
-        {
-          "score": "2-1",
-          "p": 0.0987
+          "p": 0.1015
         },
         {
           "score": "1-1",
-          "p": 0.0943
+          "p": 0.1002
+        },
+        {
+          "score": "2-1",
+          "p": 0.0994
         },
         {
           "score": "1-0",
-          "p": 0.0876
+          "p": 0.0922
         },
         {
           "score": "3-0",
-          "p": 0.074
+          "p": 0.0706
         }
       ],
       "expected_goals": {
-        "home": 2.2,
+        "home": 2.09,
         "away": 0.98
       },
       "derived": {
-        "p_over_2_5": 0.6144,
-        "p_btts": 0.5585
+        "p_over_2_5": 0.5917,
+        "p_btts": 0.5522
       },
       "ratings": {
-        "elo_home": 1697.3,
-        "elo_away": 1589.0,
-        "elo_diff": 108.3
+        "elo_home": 1697.4,
+        "elo_away": 1586.1,
+        "elo_diff": 111.2
       }
     },
     {
@@ -6032,45 +6032,45 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.8423,
-        "draw": 0.0879,
-        "away": 0.0698
+        "home": 0.8962,
+        "draw": 0.0589,
+        "away": 0.045
       },
       "market_probabilities": null,
       "scoreline_top": [
         {
           "score": "3-0",
-          "p": 0.1271
+          "p": 0.1304
         },
         {
           "score": "2-0",
-          "p": 0.1173
+          "p": 0.1294
         },
         {
           "score": "4-0",
-          "p": 0.1034
-        },
-        {
-          "score": "3-1",
-          "p": 0.0716
+          "p": 0.0986
         },
         {
           "score": "1-0",
-          "p": 0.0701
+          "p": 0.0831
+        },
+        {
+          "score": "3-1",
+          "p": 0.0711
         }
       ],
       "expected_goals": {
-        "home": 3.25,
-        "away": 0.56
+        "home": 3.02,
+        "away": 0.55
       },
       "derived": {
-        "p_over_2_5": 0.7318,
-        "p_btts": 0.4156
+        "p_over_2_5": 0.6904,
+        "p_btts": 0.4021
       },
       "ratings": {
-        "elo_home": 1836.1,
-        "elo_away": 1491.3,
-        "elo_diff": 344.8
+        "elo_home": 1839.0,
+        "elo_away": 1492.6,
+        "elo_diff": 346.4
       }
     },
     {
@@ -6092,45 +6092,45 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.4272,
-        "draw": 0.2812,
-        "away": 0.2916
+        "home": 0.4364,
+        "draw": 0.2544,
+        "away": 0.3092
       },
       "market_probabilities": null,
       "scoreline_top": [
         {
           "score": "1-1",
-          "p": 0.1356
+          "p": 0.1369
         },
         {
           "score": "1-0",
-          "p": 0.1211
+          "p": 0.1172
         },
         {
           "score": "0-0",
-          "p": 0.1019
+          "p": 0.102
         },
         {
           "score": "0-1",
-          "p": 0.0905
+          "p": 0.093
         },
         {
           "score": "2-1",
-          "p": 0.0863
+          "p": 0.0848
         }
       ],
       "expected_goals": {
-        "home": 1.33,
-        "away": 1.01
+        "home": 1.3,
+        "away": 1.05
       },
       "derived": {
-        "p_over_2_5": 0.4168,
-        "p_btts": 0.4758
+        "p_over_2_5": 0.4178,
+        "p_btts": 0.4801
       },
       "ratings": {
-        "elo_home": 1555.6,
-        "elo_away": 1478.8,
-        "elo_diff": 76.7
+        "elo_home": 1547.0,
+        "elo_away": 1478.0,
+        "elo_diff": 69.0
       }
     },
     {
@@ -6152,45 +6152,45 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.3839,
-        "draw": 0.2976,
-        "away": 0.3185
+        "home": 0.3829,
+        "draw": 0.2865,
+        "away": 0.3306
       },
       "market_probabilities": null,
       "scoreline_top": [
         {
           "score": "1-1",
-          "p": 0.1395
+          "p": 0.1396
         },
         {
           "score": "0-1",
-          "p": 0.1117
+          "p": 0.1111
         },
         {
           "score": "0-0",
-          "p": 0.1091
+          "p": 0.1076
         },
         {
           "score": "1-0",
-          "p": 0.1088
+          "p": 0.1061
         },
         {
           "score": "1-2",
-          "p": 0.0766
+          "p": 0.0778
         }
       ],
       "expected_goals": {
         "home": 1.12,
-        "away": 1.15
+        "away": 1.17
       },
       "derived": {
-        "p_over_2_5": 0.398,
-        "p_btts": 0.4686
+        "p_over_2_5": 0.4029,
+        "p_btts": 0.4729
       },
       "ratings": {
-        "elo_home": 1670.7,
-        "elo_away": 1750.6,
-        "elo_diff": -79.8
+        "elo_home": 1674.3,
+        "elo_away": 1761.0,
+        "elo_diff": -86.7
       }
     },
     {
@@ -6212,45 +6212,45 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.5843,
-        "draw": 0.2125,
-        "away": 0.2033
+        "home": 0.5988,
+        "draw": 0.192,
+        "away": 0.2092
       },
       "market_probabilities": null,
       "scoreline_top": [
         {
           "score": "2-1",
-          "p": 0.0978
-        },
-        {
-          "score": "1-1",
-          "p": 0.0907
+          "p": 0.0986
         },
         {
           "score": "2-0",
-          "p": 0.0907
+          "p": 0.0944
+        },
+        {
+          "score": "1-1",
+          "p": 0.0941
         },
         {
           "score": "1-0",
-          "p": 0.0759
+          "p": 0.0809
         },
         {
           "score": "3-1",
-          "p": 0.0737
+          "p": 0.0724
         }
       ],
       "expected_goals": {
-        "home": 2.26,
-        "away": 1.08
+        "home": 2.21,
+        "away": 1.04
       },
       "derived": {
-        "p_over_2_5": 0.6485,
-        "p_btts": 0.5954
+        "p_over_2_5": 0.63,
+        "p_btts": 0.5811
       },
       "ratings": {
-        "elo_home": 1669.7,
-        "elo_away": 1507.9,
-        "elo_diff": 161.8
+        "elo_home": 1682.5,
+        "elo_away": 1512.9,
+        "elo_diff": 169.6
       }
     },
     {
@@ -6272,45 +6272,45 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.3912,
-        "draw": 0.2584,
-        "away": 0.3505
+        "home": 0.337,
+        "draw": 0.2995,
+        "away": 0.3636
       },
       "market_probabilities": null,
       "scoreline_top": [
         {
           "score": "1-1",
-          "p": 0.1125
+          "p": 0.1107
         },
         {
           "score": "1-2",
-          "p": 0.0842
+          "p": 0.0859
         },
         {
           "score": "2-1",
-          "p": 0.0834
+          "p": 0.0811
         },
         {
           "score": "2-2",
-          "p": 0.0655
+          "p": 0.0663
         },
         {
           "score": "0-1",
-          "p": 0.0636
+          "p": 0.0627
         }
       ],
       "expected_goals": {
-        "home": 1.56,
-        "away": 1.57
+        "home": 1.54,
+        "away": 1.63
       },
       "derived": {
-        "p_over_2_5": 0.6046,
-        "p_btts": 0.6303
+        "p_over_2_5": 0.6151,
+        "p_btts": 0.6382
       },
       "ratings": {
-        "elo_home": 1681.8,
-        "elo_away": 1746.0,
-        "elo_diff": -64.2
+        "elo_home": 1659.7,
+        "elo_away": 1754.1,
+        "elo_diff": -94.4
       }
     },
     {
@@ -6332,45 +6332,45 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.2904,
-        "draw": 0.318,
-        "away": 0.3917
+        "home": 0.2842,
+        "draw": 0.3269,
+        "away": 0.3889
       },
       "market_probabilities": null,
       "scoreline_top": [
         {
           "score": "1-1",
-          "p": 0.1238
+          "p": 0.1191
         },
         {
           "score": "1-2",
-          "p": 0.0878
-        },
-        {
-          "score": "0-1",
-          "p": 0.0824
+          "p": 0.0884
         },
         {
           "score": "2-1",
-          "p": 0.0788
+          "p": 0.0791
+        },
+        {
+          "score": "0-1",
+          "p": 0.075
         },
         {
           "score": "1-0",
-          "p": 0.0734
+          "p": 0.0665
         }
       ],
       "expected_goals": {
-        "home": 1.34,
-        "away": 1.49
+        "home": 1.4,
+        "away": 1.56
       },
       "derived": {
-        "p_over_2_5": 0.5367,
-        "p_btts": 0.5768
+        "p_over_2_5": 0.5676,
+        "p_btts": 0.6008
       },
       "ratings": {
-        "elo_home": 1508.5,
-        "elo_away": 1633.4,
-        "elo_diff": -124.9
+        "elo_home": 1505.3,
+        "elo_away": 1619.7,
+        "elo_diff": -114.5
       }
     },
     {
@@ -6392,45 +6392,45 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.466,
-        "draw": 0.2775,
-        "away": 0.2565
+        "home": 0.4625,
+        "draw": 0.2781,
+        "away": 0.2594
       },
       "market_probabilities": null,
       "scoreline_top": [
         {
           "score": "1-1",
-          "p": 0.1361
+          "p": 0.1353
         },
         {
           "score": "1-0",
-          "p": 0.1154
+          "p": 0.1168
         },
         {
           "score": "0-0",
-          "p": 0.0993
+          "p": 0.0981
         },
         {
           "score": "0-1",
-          "p": 0.0926
+          "p": 0.0882
         },
         {
           "score": "2-1",
-          "p": 0.085
+          "p": 0.087
         }
       ],
       "expected_goals": {
-        "home": 1.31,
-        "away": 1.07
+        "home": 1.35,
+        "away": 1.04
       },
       "derived": {
-        "p_over_2_5": 0.424,
-        "p_btts": 0.4851
+        "p_over_2_5": 0.4285,
+        "p_btts": 0.4862
       },
       "ratings": {
-        "elo_home": 1755.4,
-        "elo_away": 1736.5,
-        "elo_diff": 18.9
+        "elo_home": 1771.4,
+        "elo_away": 1732.9,
+        "elo_diff": 38.5
       }
     },
     {
@@ -6452,45 +6452,45 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.8261,
-        "draw": 0.0967,
-        "away": 0.0772
+        "home": 0.8747,
+        "draw": 0.0606,
+        "away": 0.0647
       },
       "market_probabilities": null,
       "scoreline_top": [
         {
           "score": "3-0",
-          "p": 0.0885
+          "p": 0.0895
         },
         {
           "score": "2-0",
-          "p": 0.0838
+          "p": 0.0833
         },
         {
           "score": "3-1",
-          "p": 0.0823
+          "p": 0.082
         },
         {
           "score": "2-1",
-          "p": 0.0778
+          "p": 0.0763
         },
         {
           "score": "4-0",
-          "p": 0.0702
+          "p": 0.0721
         }
       ],
       "expected_goals": {
-        "home": 3.17,
-        "away": 0.93
+        "home": 3.22,
+        "away": 0.92
       },
       "derived": {
-        "p_over_2_5": 0.7749,
-        "p_btts": 0.582
+        "p_over_2_5": 0.7804,
+        "p_btts": 0.5783
       },
       "ratings": {
-        "elo_home": 1869.3,
-        "elo_away": 1539.8,
-        "elo_diff": 329.5
+        "elo_home": 1881.3,
+        "elo_away": 1538.0,
+        "elo_diff": 343.3
       }
     }
   ]
