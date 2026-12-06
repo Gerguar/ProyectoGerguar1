@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at_utc": "2026-12-06T06:57:05.991841+00:00",
+  "generated_at_utc": "2026-12-06T19:54:08.962679+00:00",
   "model": {
     "trained_at": "2026-12-06T06:57:03.228290+00:00",
     "method": "DixonColes+Elo+XGBoost(isotonic)",
@@ -13,926 +13,6 @@
     }
   },
   "matches": [
-    {
-      "match_id": "fd-558499",
-      "kickoff_ts_utc": "2026-12-06T11:30:00+00:00",
-      "competition": {
-        "code": "SA",
-        "name": "Serie A"
-      },
-      "home": {
-        "id": "genoa",
-        "name": "Genoa"
-      },
-      "away": {
-        "id": "torino",
-        "name": "Torino"
-      },
-      "venue": null,
-      "is_neutral": false,
-      "snapshot": "24h",
-      "probabilities": {
-        "home": 0.4151,
-        "draw": 0.3143,
-        "away": 0.2705
-      },
-      "market_probabilities": {
-        "home": 0.416,
-        "draw": 0.3044,
-        "away": 0.2795
-      },
-      "scoreline_top": [
-        {
-          "score": "1-1",
-          "p": 0.1293
-        },
-        {
-          "score": "1-0",
-          "p": 0.1015
-        },
-        {
-          "score": "2-1",
-          "p": 0.0909
-        },
-        {
-          "score": "2-0",
-          "p": 0.0799
-        },
-        {
-          "score": "0-0",
-          "p": 0.0794
-        }
-      ],
-      "expected_goals": {
-        "home": 1.48,
-        "away": 1.14
-      },
-      "derived": {
-        "p_over_2_5": 0.486,
-        "p_btts": 0.5312
-      },
-      "ratings": {
-        "elo_home": 1507.5,
-        "elo_away": 1541.6,
-        "elo_diff": -34.2
-      }
-    },
-    {
-      "match_id": "fd-564768",
-      "kickoff_ts_utc": "2026-12-06T13:00:00+00:00",
-      "competition": {
-        "code": "LL",
-        "name": "La Liga"
-      },
-      "home": {
-        "id": "osasuna",
-        "name": "Osasuna"
-      },
-      "away": {
-        "id": "elche",
-        "name": "Elche"
-      },
-      "venue": null,
-      "is_neutral": false,
-      "snapshot": "24h",
-      "probabilities": {
-        "home": 0.4769,
-        "draw": 0.3199,
-        "away": 0.2032
-      },
-      "market_probabilities": null,
-      "scoreline_top": [
-        {
-          "score": "1-1",
-          "p": 0.1247
-        },
-        {
-          "score": "1-0",
-          "p": 0.1002
-        },
-        {
-          "score": "2-1",
-          "p": 0.0943
-        },
-        {
-          "score": "2-0",
-          "p": 0.0848
-        },
-        {
-          "score": "0-0",
-          "p": 0.0731
-        }
-      ],
-      "expected_goals": {
-        "home": 1.59,
-        "away": 1.11
-      },
-      "derived": {
-        "p_over_2_5": 0.5078,
-        "p_btts": 0.5411
-      },
-      "ratings": {
-        "elo_home": 1505.3,
-        "elo_away": 1496.4,
-        "elo_diff": 8.9
-      }
-    },
-    {
-      "match_id": "fd-560681",
-      "kickoff_ts_utc": "2026-12-06T14:00:00+00:00",
-      "competition": {
-        "code": "EPL",
-        "name": "Premier League"
-      },
-      "home": {
-        "id": "everton",
-        "name": "Everton"
-      },
-      "away": {
-        "id": "fulham",
-        "name": "Fulham"
-      },
-      "venue": null,
-      "is_neutral": false,
-      "snapshot": "24h",
-      "probabilities": {
-        "home": 0.44,
-        "draw": 0.289,
-        "away": 0.2709
-      },
-      "market_probabilities": {
-        "home": 0.4048,
-        "draw": 0.2884,
-        "away": 0.3068
-      },
-      "scoreline_top": [
-        {
-          "score": "1-1",
-          "p": 0.1309
-        },
-        {
-          "score": "1-0",
-          "p": 0.1175
-        },
-        {
-          "score": "2-1",
-          "p": 0.0914
-        },
-        {
-          "score": "2-0",
-          "p": 0.0912
-        },
-        {
-          "score": "0-0",
-          "p": 0.091
-        }
-      ],
-      "expected_goals": {
-        "home": 1.47,
-        "away": 1.0
-      },
-      "derived": {
-        "p_over_2_5": 0.4489,
-        "p_btts": 0.4939
-      },
-      "ratings": {
-        "elo_home": 1602.1,
-        "elo_away": 1558.1,
-        "elo_diff": 44.0
-      }
-    },
-    {
-      "match_id": "fd-558504",
-      "kickoff_ts_utc": "2026-12-06T14:00:00+00:00",
-      "competition": {
-        "code": "SA",
-        "name": "Serie A"
-      },
-      "home": {
-        "id": "lazio",
-        "name": "Lazio"
-      },
-      "away": {
-        "id": "atalanta",
-        "name": "Atalanta"
-      },
-      "venue": null,
-      "is_neutral": false,
-      "snapshot": "24h",
-      "probabilities": {
-        "home": 0.3564,
-        "draw": 0.277,
-        "away": 0.3667
-      },
-      "market_probabilities": null,
-      "scoreline_top": [
-        {
-          "score": "1-1",
-          "p": 0.1415
-        },
-        {
-          "score": "0-0",
-          "p": 0.1249
-        },
-        {
-          "score": "0-1",
-          "p": 0.1244
-        },
-        {
-          "score": "1-0",
-          "p": 0.1135
-        },
-        {
-          "score": "1-2",
-          "p": 0.075
-        }
-      ],
-      "expected_goals": {
-        "home": 1.02,
-        "away": 1.12
-      },
-      "derived": {
-        "p_over_2_5": 0.3608,
-        "p_btts": 0.4377
-      },
-      "ratings": {
-        "elo_home": 1634.1,
-        "elo_away": 1675.9,
-        "elo_diff": -41.8
-      }
-    },
-    {
-      "match_id": "fd-559603",
-      "kickoff_ts_utc": "2026-12-06T14:00:00+00:00",
-      "competition": {
-        "code": "L1",
-        "name": "Ligue 1"
-      },
-      "home": {
-        "id": "troyes",
-        "name": "Troyes"
-      },
-      "away": {
-        "id": "olympique_lyon",
-        "name": "Olympique Lyon"
-      },
-      "venue": null,
-      "is_neutral": false,
-      "snapshot": "24h",
-      "probabilities": {
-        "home": 0.1584,
-        "draw": 0.3117,
-        "away": 0.53
-      },
-      "market_probabilities": null,
-      "scoreline_top": [
-        {
-          "score": "1-1",
-          "p": 0.1143
-        },
-        {
-          "score": "0-1",
-          "p": 0.1017
-        },
-        {
-          "score": "1-2",
-          "p": 0.0987
-        },
-        {
-          "score": "0-2",
-          "p": 0.0976
-        },
-        {
-          "score": "0-0",
-          "p": 0.0648
-        }
-      ],
-      "expected_goals": {
-        "home": 1.01,
-        "away": 1.82
-      },
-      "derived": {
-        "p_over_2_5": 0.5374,
-        "p_btts": 0.5387
-      },
-      "ratings": {
-        "elo_home": 1556.9,
-        "elo_away": 1628.7,
-        "elo_diff": -71.8
-      }
-    },
-    {
-      "match_id": "fd-560675",
-      "kickoff_ts_utc": "2026-12-06T14:00:00+00:00",
-      "competition": {
-        "code": "EPL",
-        "name": "Premier League"
-      },
-      "home": {
-        "id": "newcastle",
-        "name": "Newcastle"
-      },
-      "away": {
-        "id": "sunderland",
-        "name": "Sunderland"
-      },
-      "venue": null,
-      "is_neutral": false,
-      "snapshot": "24h",
-      "probabilities": {
-        "home": 0.4554,
-        "draw": 0.2739,
-        "away": 0.2707
-      },
-      "market_probabilities": null,
-      "scoreline_top": [
-        {
-          "score": "1-0",
-          "p": 0.1209
-        },
-        {
-          "score": "1-1",
-          "p": 0.1201
-        },
-        {
-          "score": "2-0",
-          "p": 0.1073
-        },
-        {
-          "score": "2-1",
-          "p": 0.0964
-        },
-        {
-          "score": "0-0",
-          "p": 0.081
-        }
-      ],
-      "expected_goals": {
-        "home": 1.69,
-        "away": 0.9
-      },
-      "derived": {
-        "p_over_2_5": 0.479,
-        "p_btts": 0.4897
-      },
-      "ratings": {
-        "elo_home": 1633.0,
-        "elo_away": 1565.9,
-        "elo_diff": 67.1
-      }
-    },
-    {
-      "match_id": "fd-565876",
-      "kickoff_ts_utc": "2026-12-06T14:30:00+00:00",
-      "competition": {
-        "code": "BL",
-        "name": "Bundesliga"
-      },
-      "home": {
-        "id": "schalke",
-        "name": "Schalke"
-      },
-      "away": {
-        "id": "dortmund",
-        "name": "Dortmund"
-      },
-      "venue": null,
-      "is_neutral": false,
-      "snapshot": "24h",
-      "probabilities": {
-        "home": 0.1235,
-        "draw": 0.2922,
-        "away": 0.5843
-      },
-      "market_probabilities": null,
-      "scoreline_top": [
-        {
-          "score": "0-1",
-          "p": 0.1199
-        },
-        {
-          "score": "1-1",
-          "p": 0.1155
-        },
-        {
-          "score": "0-2",
-          "p": 0.1114
-        },
-        {
-          "score": "1-2",
-          "p": 0.0974
-        },
-        {
-          "score": "0-0",
-          "p": 0.0766
-        }
-      ],
-      "expected_goals": {
-        "home": 0.87,
-        "away": 1.77
-      },
-      "derived": {
-        "p_over_2_5": 0.4934,
-        "p_btts": 0.4895
-      },
-      "ratings": {
-        "elo_home": 1545.3,
-        "elo_away": 1754.1,
-        "elo_diff": -208.9
-      }
-    },
-    {
-      "match_id": "fd-564775",
-      "kickoff_ts_utc": "2026-12-06T15:15:00+00:00",
-      "competition": {
-        "code": "LL",
-        "name": "La Liga"
-      },
-      "home": {
-        "id": "athletic_bilbao",
-        "name": "Athletic"
-      },
-      "away": {
-        "id": "real_madrid",
-        "name": "Real Madrid"
-      },
-      "venue": null,
-      "is_neutral": false,
-      "snapshot": "24h",
-      "probabilities": {
-        "home": 0.1397,
-        "draw": 0.2327,
-        "away": 0.6277
-      },
-      "market_probabilities": null,
-      "scoreline_top": [
-        {
-          "score": "1-1",
-          "p": 0.1097
-        },
-        {
-          "score": "0-2",
-          "p": 0.0998
-        },
-        {
-          "score": "1-2",
-          "p": 0.0994
-        },
-        {
-          "score": "0-1",
-          "p": 0.0992
-        },
-        {
-          "score": "0-3",
-          "p": 0.0634
-        }
-      ],
-      "expected_goals": {
-        "home": 1.0,
-        "away": 1.91
-      },
-      "derived": {
-        "p_over_2_5": 0.5545,
-        "p_btts": 0.5423
-      },
-      "ratings": {
-        "elo_home": 1521.9,
-        "elo_away": 1786.6,
-        "elo_diff": -264.8
-      }
-    },
-    {
-      "match_id": "fd-559608",
-      "kickoff_ts_utc": "2026-12-06T16:15:00+00:00",
-      "competition": {
-        "code": "L1",
-        "name": "Ligue 1"
-      },
-      "home": {
-        "id": "rennes",
-        "name": "Stade Rennais"
-      },
-      "away": {
-        "id": "brest",
-        "name": "Brest"
-      },
-      "venue": null,
-      "is_neutral": false,
-      "snapshot": "24h",
-      "probabilities": {
-        "home": 0.6116,
-        "draw": 0.2081,
-        "away": 0.1803
-      },
-      "market_probabilities": null,
-      "scoreline_top": [
-        {
-          "score": "2-1",
-          "p": 0.0945
-        },
-        {
-          "score": "1-1",
-          "p": 0.0852
-        },
-        {
-          "score": "2-0",
-          "p": 0.0755
-        },
-        {
-          "score": "3-1",
-          "p": 0.0736
-        },
-        {
-          "score": "1-0",
-          "p": 0.0604
-        }
-      ],
-      "expected_goals": {
-        "home": 2.34,
-        "away": 1.25
-      },
-      "derived": {
-        "p_over_2_5": 0.6949,
-        "p_btts": 0.6492
-      },
-      "ratings": {
-        "elo_home": 1704.4,
-        "elo_away": 1523.4,
-        "elo_diff": 181.0
-      }
-    },
-    {
-      "match_id": "fd-565880",
-      "kickoff_ts_utc": "2026-12-06T16:30:00+00:00",
-      "competition": {
-        "code": "BL",
-        "name": "Bundesliga"
-      },
-      "home": {
-        "id": "elversberg",
-        "name": "Elversberg"
-      },
-      "away": {
-        "id": "stuttgart",
-        "name": "Stuttgart"
-      },
-      "venue": null,
-      "is_neutral": false,
-      "snapshot": "24h",
-      "probabilities": {
-        "home": 0.2543,
-        "draw": 0.337,
-        "away": 0.4088
-      },
-      "market_probabilities": null,
-      "scoreline_top": [
-        {
-          "score": "1-2",
-          "p": 0.085
-        },
-        {
-          "score": "1-1",
-          "p": 0.0821
-        },
-        {
-          "score": "2-2",
-          "p": 0.0703
-        },
-        {
-          "score": "2-1",
-          "p": 0.0645
-        },
-        {
-          "score": "1-3",
-          "p": 0.0618
-        }
-      ],
-      "expected_goals": {
-        "home": 1.65,
-        "away": 2.18
-      },
-      "derived": {
-        "p_over_2_5": 0.7364,
-        "p_btts": 0.7213
-      },
-      "ratings": {
-        "elo_home": 1587.6,
-        "elo_away": 1707.1,
-        "elo_diff": -119.5
-      }
-    },
-    {
-      "match_id": "fd-560672",
-      "kickoff_ts_utc": "2026-12-06T16:30:00+00:00",
-      "competition": {
-        "code": "EPL",
-        "name": "Premier League"
-      },
-      "home": {
-        "id": "tottenham",
-        "name": "Tottenham"
-      },
-      "away": {
-        "id": "arsenal",
-        "name": "Arsenal"
-      },
-      "venue": null,
-      "is_neutral": false,
-      "snapshot": "24h",
-      "probabilities": {
-        "home": 0.1035,
-        "draw": 0.2621,
-        "away": 0.6344
-      },
-      "market_probabilities": null,
-      "scoreline_top": [
-        {
-          "score": "0-1",
-          "p": 0.131
-        },
-        {
-          "score": "0-2",
-          "p": 0.125
-        },
-        {
-          "score": "1-1",
-          "p": 0.11
-        },
-        {
-          "score": "1-2",
-          "p": 0.0957
-        },
-        {
-          "score": "0-0",
-          "p": 0.08
-        }
-      ],
-      "expected_goals": {
-        "home": 0.77,
-        "away": 1.83
-      },
-      "derived": {
-        "p_over_2_5": 0.4806,
-        "p_btts": 0.4547
-      },
-      "ratings": {
-        "elo_home": 1512.9,
-        "elo_away": 1876.0,
-        "elo_diff": -363.1
-      }
-    },
-    {
-      "match_id": "fd-558500",
-      "kickoff_ts_utc": "2026-12-06T17:00:00+00:00",
-      "competition": {
-        "code": "SA",
-        "name": "Serie A"
-      },
-      "home": {
-        "id": "juventus",
-        "name": "Juventus"
-      },
-      "away": {
-        "id": "udinese",
-        "name": "Udinese"
-      },
-      "venue": null,
-      "is_neutral": false,
-      "snapshot": "24h",
-      "probabilities": {
-        "home": 0.5306,
-        "draw": 0.3387,
-        "away": 0.1307
-      },
-      "market_probabilities": {
-        "home": 0.6483,
-        "draw": 0.2209,
-        "away": 0.1308
-      },
-      "scoreline_top": [
-        {
-          "score": "1-0",
-          "p": 0.1303
-        },
-        {
-          "score": "2-0",
-          "p": 0.1229
-        },
-        {
-          "score": "1-1",
-          "p": 0.1115
-        },
-        {
-          "score": "2-1",
-          "p": 0.0959
-        },
-        {
-          "score": "0-0",
-          "p": 0.0806
-        }
-      ],
-      "expected_goals": {
-        "home": 1.81,
-        "away": 0.78
-      },
-      "derived": {
-        "p_over_2_5": 0.4789,
-        "p_btts": 0.4584
-      },
-      "ratings": {
-        "elo_home": 1732.9,
-        "elo_away": 1629.2,
-        "elo_diff": 103.8
-      }
-    },
-    {
-      "match_id": "fd-564774",
-      "kickoff_ts_utc": "2026-12-06T17:30:00+00:00",
-      "competition": {
-        "code": "LL",
-        "name": "La Liga"
-      },
-      "home": {
-        "id": "getafe",
-        "name": "Getafe"
-      },
-      "away": {
-        "id": "valencia",
-        "name": "Valencia"
-      },
-      "venue": null,
-      "is_neutral": false,
-      "snapshot": "24h",
-      "probabilities": {
-        "home": 0.3985,
-        "draw": 0.2671,
-        "away": 0.3344
-      },
-      "market_probabilities": {
-        "home": 0.358,
-        "draw": 0.3282,
-        "away": 0.3138
-      },
-      "scoreline_top": [
-        {
-          "score": "0-0",
-          "p": 0.191
-        },
-        {
-          "score": "1-0",
-          "p": 0.1717
-        },
-        {
-          "score": "1-1",
-          "p": 0.1358
-        },
-        {
-          "score": "0-1",
-          "p": 0.1264
-        },
-        {
-          "score": "2-0",
-          "p": 0.0864
-        }
-      ],
-      "expected_goals": {
-        "home": 0.97,
-        "away": 0.72
-      },
-      "derived": {
-        "p_over_2_5": 0.2405,
-        "p_btts": 0.3261
-      },
-      "ratings": {
-        "elo_home": 1546.4,
-        "elo_away": 1547.0,
-        "elo_diff": -0.6
-      }
-    },
-    {
-      "match_id": "fd-558505",
-      "kickoff_ts_utc": "2026-12-06T19:45:00+00:00",
-      "competition": {
-        "code": "SA",
-        "name": "Serie A"
-      },
-      "home": {
-        "id": "ac_milan",
-        "name": "Milan"
-      },
-      "away": {
-        "id": "parma",
-        "name": "Parma"
-      },
-      "venue": null,
-      "is_neutral": false,
-      "snapshot": "24h",
-      "probabilities": {
-        "home": 0.5447,
-        "draw": 0.2988,
-        "away": 0.1564
-      },
-      "market_probabilities": null,
-      "scoreline_top": [
-        {
-          "score": "1-0",
-          "p": 0.1821
-        },
-        {
-          "score": "2-0",
-          "p": 0.1468
-        },
-        {
-          "score": "0-0",
-          "p": 0.1253
-        },
-        {
-          "score": "1-1",
-          "p": 0.1099
-        },
-        {
-          "score": "2-1",
-          "p": 0.0817
-        }
-      ],
-      "expected_goals": {
-        "home": 1.57,
-        "away": 0.56
-      },
-      "derived": {
-        "p_over_2_5": 0.3562,
-        "p_btts": 0.3431
-      },
-      "ratings": {
-        "elo_home": 1674.3,
-        "elo_away": 1514.5,
-        "elo_diff": 159.8
-      }
-    },
-    {
-      "match_id": "fd-559607",
-      "kickoff_ts_utc": "2026-12-06T19:45:00+00:00",
-      "competition": {
-        "code": "L1",
-        "name": "Ligue 1"
-      },
-      "home": {
-        "id": "marseille",
-        "name": "Marseille"
-      },
-      "away": {
-        "id": "nice",
-        "name": "Nice"
-      },
-      "venue": null,
-      "is_neutral": false,
-      "snapshot": "24h",
-      "probabilities": {
-        "home": 0.5196,
-        "draw": 0.253,
-        "away": 0.2275
-      },
-      "market_probabilities": {
-        "home": 0.4747,
-        "draw": 0.2561,
-        "away": 0.2692
-      },
-      "scoreline_top": [
-        {
-          "score": "2-1",
-          "p": 0.099
-        },
-        {
-          "score": "2-0",
-          "p": 0.0983
-        },
-        {
-          "score": "1-1",
-          "p": 0.0962
-        },
-        {
-          "score": "1-0",
-          "p": 0.086
-        },
-        {
-          "score": "3-1",
-          "p": 0.0714
-        }
-      ],
-      "expected_goals": {
-        "home": 2.17,
-        "away": 1.01
-      },
-      "derived": {
-        "p_over_2_5": 0.6141,
-        "p_btts": 0.5665
-      },
-      "ratings": {
-        "elo_home": 1593.6,
-        "elo_away": 1486.7,
-        "elo_diff": 106.8
-      }
-    },
     {
       "match_id": "fd-564771",
       "kickoff_ts_utc": "2026-12-06T20:00:00+00:00",
@@ -952,9 +32,9 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.4661,
-        "draw": 0.2344,
-        "away": 0.2995
+        "home": 0.4776,
+        "draw": 0.2218,
+        "away": 0.3006
       },
       "market_probabilities": null,
       "scoreline_top": [
@@ -1012,9 +92,9 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.3852,
-        "draw": 0.3155,
-        "away": 0.2993
+        "home": 0.3983,
+        "draw": 0.3146,
+        "away": 0.2871
       },
       "market_probabilities": null,
       "scoreline_top": [
@@ -1072,14 +152,14 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.5133,
-        "draw": 0.236,
-        "away": 0.2507
+        "home": 0.5099,
+        "draw": 0.2521,
+        "away": 0.238
       },
       "market_probabilities": {
-        "home": 0.5668,
-        "draw": 0.2388,
-        "away": 0.1944
+        "home": 0.5624,
+        "draw": 0.2416,
+        "away": 0.196
       },
       "scoreline_top": [
         {
@@ -1136,9 +216,9 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.4726,
-        "draw": 0.2822,
-        "away": 0.2451
+        "home": 0.4671,
+        "draw": 0.2887,
+        "away": 0.2441
       },
       "market_probabilities": null,
       "scoreline_top": [
@@ -1196,9 +276,9 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.432,
-        "draw": 0.2932,
-        "away": 0.2748
+        "home": 0.4388,
+        "draw": 0.3037,
+        "away": 0.2575
       },
       "market_probabilities": null,
       "scoreline_top": [
@@ -1256,14 +336,14 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.7488,
-        "draw": 0.1697,
-        "away": 0.0815
+        "home": 0.7419,
+        "draw": 0.1753,
+        "away": 0.0828
       },
       "market_probabilities": {
-        "home": 0.8105,
-        "draw": 0.1148,
-        "away": 0.0747
+        "home": 0.8132,
+        "draw": 0.1136,
+        "away": 0.0732
       },
       "scoreline_top": [
         {
@@ -1320,9 +400,9 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.1974,
-        "draw": 0.3196,
-        "away": 0.483
+        "home": 0.1962,
+        "draw": 0.3092,
+        "away": 0.4946
       },
       "market_probabilities": null,
       "scoreline_top": [
@@ -1362,126 +442,6 @@
       }
     },
     {
-      "match_id": "fd-575420",
-      "kickoff_ts_utc": "2026-12-08T20:00:00+00:00",
-      "competition": {
-        "code": "UCL",
-        "name": "UEFA Champions League"
-      },
-      "home": {
-        "id": "man_united",
-        "name": "Man United"
-      },
-      "away": {
-        "id": "leipzig",
-        "name": "RB Leipzig"
-      },
-      "venue": null,
-      "is_neutral": false,
-      "snapshot": "24h",
-      "probabilities": {
-        "home": 0.6513,
-        "draw": 0.174,
-        "away": 0.1747
-      },
-      "market_probabilities": null,
-      "scoreline_top": [
-        {
-          "score": "2-1",
-          "p": 0.0948
-        },
-        {
-          "score": "1-1",
-          "p": 0.0842
-        },
-        {
-          "score": "2-0",
-          "p": 0.0782
-        },
-        {
-          "score": "3-1",
-          "p": 0.0748
-        },
-        {
-          "score": "1-0",
-          "p": 0.0618
-        }
-      ],
-      "expected_goals": {
-        "home": 2.37,
-        "away": 1.21
-      },
-      "derived": {
-        "p_over_2_5": 0.6936,
-        "p_btts": 0.6408
-      },
-      "ratings": {
-        "elo_home": 1734.0,
-        "elo_away": 1659.7,
-        "elo_diff": 74.3
-      }
-    },
-    {
-      "match_id": "fd-575415",
-      "kickoff_ts_utc": "2026-12-08T20:00:00+00:00",
-      "competition": {
-        "code": "UCL",
-        "name": "UEFA Champions League"
-      },
-      "home": {
-        "id": "barcelona",
-        "name": "Bar\u00e7a"
-      },
-      "away": {
-        "id": "man_city",
-        "name": "Man City"
-      },
-      "venue": null,
-      "is_neutral": false,
-      "snapshot": "24h",
-      "probabilities": {
-        "home": 0.459,
-        "draw": 0.226,
-        "away": 0.315
-      },
-      "market_probabilities": null,
-      "scoreline_top": [
-        {
-          "score": "1-1",
-          "p": 0.1117
-        },
-        {
-          "score": "2-1",
-          "p": 0.0876
-        },
-        {
-          "score": "1-2",
-          "p": 0.0794
-        },
-        {
-          "score": "2-2",
-          "p": 0.0656
-        },
-        {
-          "score": "1-0",
-          "p": 0.0653
-        }
-      ],
-      "expected_goals": {
-        "home": 1.65,
-        "away": 1.5
-      },
-      "derived": {
-        "p_over_2_5": 0.6094,
-        "p_btts": 0.633
-      },
-      "ratings": {
-        "elo_home": 1881.3,
-        "elo_away": 1839.0,
-        "elo_diff": 42.4
-      }
-    },
-    {
       "match_id": "fd-575419",
       "kickoff_ts_utc": "2026-12-08T20:00:00+00:00",
       "competition": {
@@ -1500,9 +460,9 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.3328,
-        "draw": 0.3006,
-        "away": 0.3666
+        "home": 0.3434,
+        "draw": 0.2983,
+        "away": 0.3583
       },
       "market_probabilities": null,
       "scoreline_top": [
@@ -1542,6 +502,126 @@
       }
     },
     {
+      "match_id": "fd-575415",
+      "kickoff_ts_utc": "2026-12-08T20:00:00+00:00",
+      "competition": {
+        "code": "UCL",
+        "name": "UEFA Champions League"
+      },
+      "home": {
+        "id": "barcelona",
+        "name": "Bar\u00e7a"
+      },
+      "away": {
+        "id": "man_city",
+        "name": "Man City"
+      },
+      "venue": null,
+      "is_neutral": false,
+      "snapshot": "24h",
+      "probabilities": {
+        "home": 0.4656,
+        "draw": 0.2244,
+        "away": 0.31
+      },
+      "market_probabilities": null,
+      "scoreline_top": [
+        {
+          "score": "1-1",
+          "p": 0.1117
+        },
+        {
+          "score": "2-1",
+          "p": 0.0876
+        },
+        {
+          "score": "1-2",
+          "p": 0.0794
+        },
+        {
+          "score": "2-2",
+          "p": 0.0656
+        },
+        {
+          "score": "1-0",
+          "p": 0.0653
+        }
+      ],
+      "expected_goals": {
+        "home": 1.65,
+        "away": 1.5
+      },
+      "derived": {
+        "p_over_2_5": 0.6094,
+        "p_btts": 0.633
+      },
+      "ratings": {
+        "elo_home": 1881.3,
+        "elo_away": 1839.0,
+        "elo_diff": 42.4
+      }
+    },
+    {
+      "match_id": "fd-575420",
+      "kickoff_ts_utc": "2026-12-08T20:00:00+00:00",
+      "competition": {
+        "code": "UCL",
+        "name": "UEFA Champions League"
+      },
+      "home": {
+        "id": "man_united",
+        "name": "Man United"
+      },
+      "away": {
+        "id": "leipzig",
+        "name": "RB Leipzig"
+      },
+      "venue": null,
+      "is_neutral": false,
+      "snapshot": "24h",
+      "probabilities": {
+        "home": 0.6673,
+        "draw": 0.1765,
+        "away": 0.1562
+      },
+      "market_probabilities": null,
+      "scoreline_top": [
+        {
+          "score": "2-1",
+          "p": 0.0948
+        },
+        {
+          "score": "1-1",
+          "p": 0.0842
+        },
+        {
+          "score": "2-0",
+          "p": 0.0782
+        },
+        {
+          "score": "3-1",
+          "p": 0.0748
+        },
+        {
+          "score": "1-0",
+          "p": 0.0618
+        }
+      ],
+      "expected_goals": {
+        "home": 2.37,
+        "away": 1.21
+      },
+      "derived": {
+        "p_over_2_5": 0.6936,
+        "p_btts": 0.6408
+      },
+      "ratings": {
+        "elo_home": 1734.0,
+        "elo_away": 1659.7,
+        "elo_diff": 74.3
+      }
+    },
+    {
       "match_id": "fd-575417",
       "kickoff_ts_utc": "2026-12-08T20:00:00+00:00",
       "competition": {
@@ -1560,9 +640,9 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.8899,
-        "draw": 0.0599,
-        "away": 0.0502
+        "home": 0.8872,
+        "draw": 0.0633,
+        "away": 0.0496
       },
       "market_probabilities": null,
       "scoreline_top": [
@@ -1620,9 +700,9 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.2227,
-        "draw": 0.2735,
-        "away": 0.5038
+        "home": 0.2384,
+        "draw": 0.2574,
+        "away": 0.5042
       },
       "market_probabilities": null,
       "scoreline_top": [
@@ -1680,14 +760,14 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.5174,
-        "draw": 0.2097,
-        "away": 0.2729
+        "home": 0.5205,
+        "draw": 0.2038,
+        "away": 0.2757
       },
       "market_probabilities": {
-        "home": 0.5352,
-        "draw": 0.2251,
-        "away": 0.2396
+        "home": 0.5395,
+        "draw": 0.2236,
+        "away": 0.2369
       },
       "scoreline_top": [
         {
@@ -1744,9 +824,9 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.4441,
-        "draw": 0.307,
-        "away": 0.249
+        "home": 0.4358,
+        "draw": 0.314,
+        "away": 0.2502
       },
       "market_probabilities": null,
       "scoreline_top": [
@@ -1804,9 +884,9 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.4111,
-        "draw": 0.3555,
-        "away": 0.2335
+        "home": 0.4406,
+        "draw": 0.3172,
+        "away": 0.2422
       },
       "market_probabilities": null,
       "scoreline_top": [
@@ -1864,9 +944,9 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.4036,
-        "draw": 0.3236,
-        "away": 0.2728
+        "home": 0.4156,
+        "draw": 0.3389,
+        "away": 0.2455
       },
       "market_probabilities": null,
       "scoreline_top": [
@@ -1906,63 +986,67 @@
       }
     },
     {
-      "match_id": "fd-575286",
+      "match_id": "fd-575280",
       "kickoff_ts_utc": "2026-12-09T20:00:00+00:00",
       "competition": {
         "code": "UCL",
         "name": "UEFA Champions League"
       },
       "home": {
-        "id": "dortmund",
-        "name": "Dortmund"
+        "id": "arsenal",
+        "name": "Arsenal"
       },
       "away": {
-        "id": "inter_milan",
-        "name": "Inter"
+        "id": "real_madrid",
+        "name": "Real Madrid"
       },
       "venue": null,
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.4609,
-        "draw": 0.2183,
-        "away": 0.3208
+        "home": 0.4898,
+        "draw": 0.2697,
+        "away": 0.2405
       },
-      "market_probabilities": null,
+      "market_probabilities": {
+        "home": 0.4301,
+        "draw": 0.2433,
+        "away": 0.3266
+      },
       "scoreline_top": [
         {
-          "score": "1-1",
-          "p": 0.1056
-        },
-        {
-          "score": "2-1",
-          "p": 0.0941
+          "score": "1-0",
+          "p": 0.1258
         },
         {
           "score": "2-0",
-          "p": 0.0691
+          "p": 0.1164
         },
         {
-          "score": "1-0",
-          "p": 0.0684
+          "score": "1-1",
+          "p": 0.1149
         },
         {
-          "score": "1-2",
-          "p": 0.0683
+          "score": "2-1",
+          "p": 0.0966
+        },
+        {
+          "score": "0-0",
+          "p": 0.0801
         }
       ],
       "expected_goals": {
-        "home": 1.87,
-        "away": 1.36
+        "home": 1.77,
+        "away": 0.83
       },
       "derived": {
-        "p_over_2_5": 0.6276,
-        "p_btts": 0.6349
+        "p_over_2_5": 0.4811,
+        "p_btts": 0.4734
       },
       "ratings": {
-        "elo_home": 1754.1,
-        "elo_away": 1869.4,
-        "elo_diff": -115.3
+        "elo_home": 1876.0,
+        "elo_away": 1786.6,
+        "elo_diff": 89.4
       }
     },
     {
@@ -1984,9 +1068,9 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.4438,
-        "draw": 0.2788,
-        "away": 0.2774
+        "home": 0.4454,
+        "draw": 0.2829,
+        "away": 0.2718
       },
       "market_probabilities": null,
       "scoreline_top": [
@@ -2044,14 +1128,14 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.5102,
-        "draw": 0.2038,
-        "away": 0.286
+        "home": 0.5063,
+        "draw": 0.1999,
+        "away": 0.2938
       },
       "market_probabilities": {
-        "home": 0.4136,
-        "draw": 0.2431,
-        "away": 0.3433
+        "home": 0.4102,
+        "draw": 0.2438,
+        "away": 0.346
       },
       "scoreline_top": [
         {
@@ -2108,9 +1192,9 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.3988,
-        "draw": 0.266,
-        "away": 0.3352
+        "home": 0.3418,
+        "draw": 0.2801,
+        "away": 0.378
       },
       "market_probabilities": null,
       "scoreline_top": [
@@ -2168,14 +1252,14 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.8522,
-        "draw": 0.0855,
-        "away": 0.0623
+        "home": 0.8675,
+        "draw": 0.0718,
+        "away": 0.0607
       },
       "market_probabilities": {
-        "home": 0.6394,
-        "draw": 0.2004,
-        "away": 0.1601
+        "home": 0.6386,
+        "draw": 0.2009,
+        "away": 0.1605
       },
       "scoreline_top": [
         {
@@ -2232,9 +1316,9 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.4465,
-        "draw": 0.256,
-        "away": 0.2976
+        "home": 0.4499,
+        "draw": 0.2473,
+        "away": 0.3028
       },
       "market_probabilities": null,
       "scoreline_top": [
@@ -2274,67 +1358,63 @@
       }
     },
     {
-      "match_id": "fd-575280",
+      "match_id": "fd-575286",
       "kickoff_ts_utc": "2026-12-09T20:00:00+00:00",
       "competition": {
         "code": "UCL",
         "name": "UEFA Champions League"
       },
       "home": {
-        "id": "arsenal",
-        "name": "Arsenal"
+        "id": "dortmund",
+        "name": "Dortmund"
       },
       "away": {
-        "id": "real_madrid",
-        "name": "Real Madrid"
+        "id": "inter_milan",
+        "name": "Inter"
       },
       "venue": null,
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.4799,
-        "draw": 0.2552,
-        "away": 0.2648
+        "home": 0.4612,
+        "draw": 0.214,
+        "away": 0.3248
       },
-      "market_probabilities": {
-        "home": 0.4305,
-        "draw": 0.2425,
-        "away": 0.327
-      },
+      "market_probabilities": null,
       "scoreline_top": [
         {
-          "score": "1-0",
-          "p": 0.1258
-        },
-        {
-          "score": "2-0",
-          "p": 0.1164
-        },
-        {
           "score": "1-1",
-          "p": 0.1149
+          "p": 0.1056
         },
         {
           "score": "2-1",
-          "p": 0.0966
+          "p": 0.0941
         },
         {
-          "score": "0-0",
-          "p": 0.0801
+          "score": "2-0",
+          "p": 0.0691
+        },
+        {
+          "score": "1-0",
+          "p": 0.0684
+        },
+        {
+          "score": "1-2",
+          "p": 0.0683
         }
       ],
       "expected_goals": {
-        "home": 1.77,
-        "away": 0.83
+        "home": 1.87,
+        "away": 1.36
       },
       "derived": {
-        "p_over_2_5": 0.4811,
-        "p_btts": 0.4734
+        "p_over_2_5": 0.6276,
+        "p_btts": 0.6349
       },
       "ratings": {
-        "elo_home": 1876.0,
-        "elo_away": 1786.6,
-        "elo_diff": 89.4
+        "elo_home": 1754.1,
+        "elo_away": 1869.4,
+        "elo_diff": -115.3
       }
     },
     {
@@ -2356,9 +1436,9 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.4216,
-        "draw": 0.2964,
-        "away": 0.282
+        "home": 0.4222,
+        "draw": 0.2834,
+        "away": 0.2944
       },
       "market_probabilities": null,
       "scoreline_top": [
@@ -2398,70 +1478,6 @@
       }
     },
     {
-      "match_id": "fd-559602",
-      "kickoff_ts_utc": "2026-12-11T19:45:00+00:00",
-      "competition": {
-        "code": "L1",
-        "name": "Ligue 1"
-      },
-      "home": {
-        "id": "auxerre",
-        "name": "Auxerre"
-      },
-      "away": {
-        "id": "toulouse",
-        "name": "Toulouse"
-      },
-      "venue": null,
-      "is_neutral": false,
-      "snapshot": "24h",
-      "probabilities": {
-        "home": 0.3062,
-        "draw": 0.2924,
-        "away": 0.4014
-      },
-      "market_probabilities": {
-        "home": 0.2352,
-        "draw": 0.2529,
-        "away": 0.512
-      },
-      "scoreline_top": [
-        {
-          "score": "1-1",
-          "p": 0.1361
-        },
-        {
-          "score": "1-0",
-          "p": 0.0985
-        },
-        {
-          "score": "0-1",
-          "p": 0.0983
-        },
-        {
-          "score": "0-0",
-          "p": 0.0924
-        },
-        {
-          "score": "2-1",
-          "p": 0.0795
-        }
-      ],
-      "expected_goals": {
-        "home": 1.23,
-        "away": 1.23
-      },
-      "derived": {
-        "p_over_2_5": 0.4454,
-        "p_btts": 0.5073
-      },
-      "ratings": {
-        "elo_home": 1531.7,
-        "elo_away": 1562.3,
-        "elo_diff": -30.6
-      }
-    },
-    {
       "match_id": "fd-558491",
       "kickoff_ts_utc": "2026-12-11T19:45:00+00:00",
       "competition": {
@@ -2480,14 +1496,14 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.4335,
-        "draw": 0.2062,
-        "away": 0.3602
+        "home": 0.3877,
+        "draw": 0.2363,
+        "away": 0.376
       },
       "market_probabilities": {
-        "home": 0.3346,
-        "draw": 0.2487,
-        "away": 0.4166
+        "home": 0.3278,
+        "draw": 0.2489,
+        "away": 0.4233
       },
       "scoreline_top": [
         {
@@ -2526,6 +1542,70 @@
       }
     },
     {
+      "match_id": "fd-559602",
+      "kickoff_ts_utc": "2026-12-11T19:45:00+00:00",
+      "competition": {
+        "code": "L1",
+        "name": "Ligue 1"
+      },
+      "home": {
+        "id": "auxerre",
+        "name": "Auxerre"
+      },
+      "away": {
+        "id": "toulouse",
+        "name": "Toulouse"
+      },
+      "venue": null,
+      "is_neutral": false,
+      "snapshot": "24h",
+      "probabilities": {
+        "home": 0.3114,
+        "draw": 0.2922,
+        "away": 0.3965
+      },
+      "market_probabilities": {
+        "home": 0.2357,
+        "draw": 0.2534,
+        "away": 0.511
+      },
+      "scoreline_top": [
+        {
+          "score": "1-1",
+          "p": 0.1361
+        },
+        {
+          "score": "1-0",
+          "p": 0.0985
+        },
+        {
+          "score": "0-1",
+          "p": 0.0983
+        },
+        {
+          "score": "0-0",
+          "p": 0.0924
+        },
+        {
+          "score": "2-1",
+          "p": 0.0795
+        }
+      ],
+      "expected_goals": {
+        "home": 1.23,
+        "away": 1.23
+      },
+      "derived": {
+        "p_over_2_5": 0.4454,
+        "p_btts": 0.5073
+      },
+      "ratings": {
+        "elo_home": 1531.7,
+        "elo_away": 1562.3,
+        "elo_diff": -30.6
+      }
+    },
+    {
       "match_id": "fd-564783",
       "kickoff_ts_utc": "2026-12-11T20:00:00+00:00",
       "competition": {
@@ -2544,9 +1624,9 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.4387,
-        "draw": 0.3348,
-        "away": 0.2265
+        "home": 0.3952,
+        "draw": 0.3364,
+        "away": 0.2684
       },
       "market_probabilities": null,
       "scoreline_top": [
@@ -2604,14 +1684,14 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.357,
-        "draw": 0.3173,
-        "away": 0.3257
+        "home": 0.3635,
+        "draw": 0.3188,
+        "away": 0.3177
       },
       "market_probabilities": {
-        "home": 0.3696,
-        "draw": 0.2814,
-        "away": 0.3491
+        "home": 0.3712,
+        "draw": 0.2809,
+        "away": 0.348
       },
       "scoreline_top": [
         {
@@ -2668,9 +1748,9 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.4216,
-        "draw": 0.3147,
-        "away": 0.2637
+        "home": 0.4189,
+        "draw": 0.3125,
+        "away": 0.2687
       },
       "market_probabilities": null,
       "scoreline_top": [
@@ -2728,14 +1808,14 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.3882,
-        "draw": 0.3045,
-        "away": 0.3074
+        "home": 0.353,
+        "draw": 0.2947,
+        "away": 0.3523
       },
       "market_probabilities": {
-        "home": 0.433,
-        "draw": 0.2481,
-        "away": 0.3189
+        "home": 0.4248,
+        "draw": 0.2496,
+        "away": 0.3256
       },
       "scoreline_top": [
         {
@@ -2792,9 +1872,9 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.7566,
-        "draw": 0.1401,
-        "away": 0.1033
+        "home": 0.7524,
+        "draw": 0.1415,
+        "away": 0.1061
       },
       "market_probabilities": null,
       "scoreline_top": [
@@ -2852,9 +1932,9 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.6804,
-        "draw": 0.1624,
-        "away": 0.1572
+        "home": 0.6739,
+        "draw": 0.1628,
+        "away": 0.1632
       },
       "market_probabilities": null,
       "scoreline_top": [
@@ -2912,13 +1992,13 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.2164,
-        "draw": 0.258,
-        "away": 0.5256
+        "home": 0.2261,
+        "draw": 0.2497,
+        "away": 0.5242
       },
       "market_probabilities": {
-        "home": 0.2601,
-        "draw": 0.225,
+        "home": 0.259,
+        "draw": 0.2261,
         "away": 0.5149
       },
       "scoreline_top": [
@@ -2958,6 +2038,66 @@
       }
     },
     {
+      "match_id": "fd-560686",
+      "kickoff_ts_utc": "2026-12-12T15:00:00+00:00",
+      "competition": {
+        "code": "EPL",
+        "name": "Premier League"
+      },
+      "home": {
+        "id": "ipswich",
+        "name": "Ipswich Town"
+      },
+      "away": {
+        "id": "newcastle",
+        "name": "Newcastle"
+      },
+      "venue": null,
+      "is_neutral": false,
+      "snapshot": "24h",
+      "probabilities": {
+        "home": 0.2212,
+        "draw": 0.2456,
+        "away": 0.5332
+      },
+      "market_probabilities": null,
+      "scoreline_top": [
+        {
+          "score": "1-1",
+          "p": 0.1017
+        },
+        {
+          "score": "1-2",
+          "p": 0.0958
+        },
+        {
+          "score": "0-2",
+          "p": 0.0735
+        },
+        {
+          "score": "0-1",
+          "p": 0.069
+        },
+        {
+          "score": "1-3",
+          "p": 0.0634
+        }
+      ],
+      "expected_goals": {
+        "home": 1.3,
+        "away": 1.98
+      },
+      "derived": {
+        "p_over_2_5": 0.638,
+        "p_btts": 0.6333
+      },
+      "ratings": {
+        "elo_home": 1541.8,
+        "elo_away": 1633.0,
+        "elo_diff": -91.2
+      }
+    },
+    {
       "match_id": "fd-560690",
       "kickoff_ts_utc": "2026-12-12T15:00:00+00:00",
       "competition": {
@@ -2976,14 +2116,14 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.5675,
-        "draw": 0.2454,
-        "away": 0.1871
+        "home": 0.5731,
+        "draw": 0.2386,
+        "away": 0.1883
       },
       "market_probabilities": {
-        "home": 0.5291,
-        "draw": 0.247,
-        "away": 0.2238
+        "home": 0.5251,
+        "draw": 0.2489,
+        "away": 0.226
       },
       "scoreline_top": [
         {
@@ -3040,14 +2180,14 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.2688,
-        "draw": 0.3212,
-        "away": 0.4099
+        "home": 0.2961,
+        "draw": 0.2926,
+        "away": 0.4113
       },
       "market_probabilities": {
-        "home": 0.3658,
-        "draw": 0.2681,
-        "away": 0.3661
+        "home": 0.3444,
+        "draw": 0.2701,
+        "away": 0.3855
       },
       "scoreline_top": [
         {
@@ -3086,66 +2226,6 @@
       }
     },
     {
-      "match_id": "fd-560686",
-      "kickoff_ts_utc": "2026-12-12T15:00:00+00:00",
-      "competition": {
-        "code": "EPL",
-        "name": "Premier League"
-      },
-      "home": {
-        "id": "ipswich",
-        "name": "Ipswich Town"
-      },
-      "away": {
-        "id": "newcastle",
-        "name": "Newcastle"
-      },
-      "venue": null,
-      "is_neutral": false,
-      "snapshot": "24h",
-      "probabilities": {
-        "home": 0.2217,
-        "draw": 0.2508,
-        "away": 0.5276
-      },
-      "market_probabilities": null,
-      "scoreline_top": [
-        {
-          "score": "1-1",
-          "p": 0.1017
-        },
-        {
-          "score": "1-2",
-          "p": 0.0958
-        },
-        {
-          "score": "0-2",
-          "p": 0.0735
-        },
-        {
-          "score": "0-1",
-          "p": 0.069
-        },
-        {
-          "score": "1-3",
-          "p": 0.0634
-        }
-      ],
-      "expected_goals": {
-        "home": 1.3,
-        "away": 1.98
-      },
-      "derived": {
-        "p_over_2_5": 0.638,
-        "p_btts": 0.6333
-      },
-      "ratings": {
-        "elo_home": 1541.8,
-        "elo_away": 1633.0,
-        "elo_diff": -91.2
-      }
-    },
-    {
       "match_id": "fd-564784",
       "kickoff_ts_utc": "2026-12-12T15:15:00+00:00",
       "competition": {
@@ -3164,14 +2244,14 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.5224,
-        "draw": 0.2555,
-        "away": 0.2221
+        "home": 0.5143,
+        "draw": 0.2564,
+        "away": 0.2293
       },
       "market_probabilities": {
-        "home": 0.5773,
-        "draw": 0.2252,
-        "away": 0.1975
+        "home": 0.5764,
+        "draw": 0.2253,
+        "away": 0.1983
       },
       "scoreline_top": [
         {
@@ -3228,9 +2308,9 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.8576,
-        "draw": 0.0859,
-        "away": 0.0565
+        "home": 0.8372,
+        "draw": 0.0917,
+        "away": 0.0712
       },
       "market_probabilities": null,
       "scoreline_top": [
@@ -3288,14 +2368,14 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.2855,
-        "draw": 0.3289,
-        "away": 0.3857
+        "home": 0.2847,
+        "draw": 0.3271,
+        "away": 0.3882
       },
       "market_probabilities": {
-        "home": 0.3572,
-        "draw": 0.2703,
-        "away": 0.3725
+        "home": 0.3649,
+        "draw": 0.2686,
+        "away": 0.3665
       },
       "scoreline_top": [
         {
@@ -3352,9 +2432,9 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.1041,
-        "draw": 0.2012,
-        "away": 0.6947
+        "home": 0.1014,
+        "draw": 0.2024,
+        "away": 0.6961
       },
       "market_probabilities": null,
       "scoreline_top": [
@@ -3412,9 +2492,9 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.661,
-        "draw": 0.1742,
-        "away": 0.1648
+        "home": 0.6437,
+        "draw": 0.1697,
+        "away": 0.1865
       },
       "market_probabilities": null,
       "scoreline_top": [
@@ -3472,9 +2552,9 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.3861,
-        "draw": 0.2974,
-        "away": 0.3165
+        "home": 0.3886,
+        "draw": 0.2933,
+        "away": 0.3181
       },
       "market_probabilities": null,
       "scoreline_top": [
@@ -3532,9 +2612,9 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.5867,
-        "draw": 0.2697,
-        "away": 0.1436
+        "home": 0.6027,
+        "draw": 0.2633,
+        "away": 0.134
       },
       "market_probabilities": null,
       "scoreline_top": [
@@ -3592,14 +2672,14 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.2415,
-        "draw": 0.3453,
-        "away": 0.4132
+        "home": 0.2757,
+        "draw": 0.3137,
+        "away": 0.4106
       },
       "market_probabilities": {
-        "home": 0.395,
-        "draw": 0.2623,
-        "away": 0.3427
+        "home": 0.3942,
+        "draw": 0.2641,
+        "away": 0.3417
       },
       "scoreline_top": [
         {
@@ -3656,9 +2736,9 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.3847,
-        "draw": 0.3478,
-        "away": 0.2675
+        "home": 0.3888,
+        "draw": 0.3356,
+        "away": 0.2756
       },
       "market_probabilities": null,
       "scoreline_top": [
@@ -3716,14 +2796,14 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.5825,
-        "draw": 0.1902,
-        "away": 0.2273
+        "home": 0.5422,
+        "draw": 0.2186,
+        "away": 0.2392
       },
       "market_probabilities": {
-        "home": 0.516,
-        "draw": 0.2551,
-        "away": 0.2289
+        "home": 0.532,
+        "draw": 0.2508,
+        "away": 0.2172
       },
       "scoreline_top": [
         {
@@ -3780,9 +2860,9 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.1899,
-        "draw": 0.3183,
-        "away": 0.4918
+        "home": 0.1932,
+        "draw": 0.3113,
+        "away": 0.4955
       },
       "market_probabilities": null,
       "scoreline_top": [
@@ -3840,9 +2920,9 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.6997,
-        "draw": 0.1715,
-        "away": 0.1289
+        "home": 0.6946,
+        "draw": 0.1746,
+        "away": 0.1308
       },
       "market_probabilities": null,
       "scoreline_top": [
@@ -3900,9 +2980,9 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.2769,
-        "draw": 0.2872,
-        "away": 0.4359
+        "home": 0.2826,
+        "draw": 0.2928,
+        "away": 0.4246
       },
       "market_probabilities": null,
       "scoreline_top": [
@@ -3960,9 +3040,9 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.6811,
-        "draw": 0.2014,
-        "away": 0.1175
+        "home": 0.6923,
+        "draw": 0.1917,
+        "away": 0.116
       },
       "market_probabilities": null,
       "scoreline_top": [
@@ -4020,14 +3100,14 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.3436,
-        "draw": 0.2591,
-        "away": 0.3974
+        "home": 0.3336,
+        "draw": 0.2594,
+        "away": 0.407
       },
       "market_probabilities": {
-        "home": 0.2923,
-        "draw": 0.297,
-        "away": 0.4108
+        "home": 0.2924,
+        "draw": 0.2983,
+        "away": 0.4093
       },
       "scoreline_top": [
         {
@@ -4066,6 +3146,66 @@
       }
     },
     {
+      "match_id": "fd-560682",
+      "kickoff_ts_utc": "2026-12-13T14:00:00+00:00",
+      "competition": {
+        "code": "EPL",
+        "name": "Premier League"
+      },
+      "home": {
+        "id": "sunderland",
+        "name": "Sunderland"
+      },
+      "away": {
+        "id": "nottingham_forest",
+        "name": "Nottingham"
+      },
+      "venue": null,
+      "is_neutral": false,
+      "snapshot": "24h",
+      "probabilities": {
+        "home": 0.3399,
+        "draw": 0.2746,
+        "away": 0.3856
+      },
+      "market_probabilities": null,
+      "scoreline_top": [
+        {
+          "score": "1-1",
+          "p": 0.1416
+        },
+        {
+          "score": "0-0",
+          "p": 0.1302
+        },
+        {
+          "score": "0-1",
+          "p": 0.1299
+        },
+        {
+          "score": "1-0",
+          "p": 0.1138
+        },
+        {
+          "score": "0-2",
+          "p": 0.0762
+        }
+      ],
+      "expected_goals": {
+        "home": 0.98,
+        "away": 1.11
+      },
+      "derived": {
+        "p_over_2_5": 0.3489,
+        "p_btts": 0.4269
+      },
+      "ratings": {
+        "elo_home": 1565.9,
+        "elo_away": 1628.0,
+        "elo_diff": -62.1
+      }
+    },
+    {
       "match_id": "fd-558495",
       "kickoff_ts_utc": "2026-12-13T14:00:00+00:00",
       "competition": {
@@ -4084,9 +3224,9 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.8727,
-        "draw": 0.0716,
-        "away": 0.0558
+        "home": 0.8649,
+        "draw": 0.075,
+        "away": 0.0602
       },
       "market_probabilities": null,
       "scoreline_top": [
@@ -4144,9 +3284,9 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.4392,
-        "draw": 0.3254,
-        "away": 0.2354
+        "home": 0.429,
+        "draw": 0.3258,
+        "away": 0.2452
       },
       "market_probabilities": null,
       "scoreline_top": [
@@ -4204,14 +3344,14 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.6722,
-        "draw": 0.2185,
-        "away": 0.1093
+        "home": 0.6708,
+        "draw": 0.2208,
+        "away": 0.1084
       },
       "market_probabilities": {
-        "home": 0.5981,
-        "draw": 0.2259,
-        "away": 0.176
+        "home": 0.5988,
+        "draw": 0.2277,
+        "away": 0.1735
       },
       "scoreline_top": [
         {
@@ -4250,66 +3390,6 @@
       }
     },
     {
-      "match_id": "fd-560682",
-      "kickoff_ts_utc": "2026-12-13T14:00:00+00:00",
-      "competition": {
-        "code": "EPL",
-        "name": "Premier League"
-      },
-      "home": {
-        "id": "sunderland",
-        "name": "Sunderland"
-      },
-      "away": {
-        "id": "nottingham_forest",
-        "name": "Nottingham"
-      },
-      "venue": null,
-      "is_neutral": false,
-      "snapshot": "24h",
-      "probabilities": {
-        "home": 0.345,
-        "draw": 0.2636,
-        "away": 0.3913
-      },
-      "market_probabilities": null,
-      "scoreline_top": [
-        {
-          "score": "1-1",
-          "p": 0.1416
-        },
-        {
-          "score": "0-0",
-          "p": 0.1302
-        },
-        {
-          "score": "0-1",
-          "p": 0.1299
-        },
-        {
-          "score": "1-0",
-          "p": 0.1138
-        },
-        {
-          "score": "0-2",
-          "p": 0.0762
-        }
-      ],
-      "expected_goals": {
-        "home": 0.98,
-        "away": 1.11
-      },
-      "derived": {
-        "p_over_2_5": 0.3489,
-        "p_btts": 0.4269
-      },
-      "ratings": {
-        "elo_home": 1565.9,
-        "elo_away": 1628.0,
-        "elo_diff": -62.1
-      }
-    },
-    {
       "match_id": "fd-565889",
       "kickoff_ts_utc": "2026-12-13T14:30:00+00:00",
       "competition": {
@@ -4328,9 +3408,9 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.4033,
-        "draw": 0.332,
-        "away": 0.2646
+        "home": 0.4718,
+        "draw": 0.3026,
+        "away": 0.2256
       },
       "market_probabilities": null,
       "scoreline_top": [
@@ -4388,9 +3468,9 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.4676,
-        "draw": 0.2783,
-        "away": 0.2542
+        "home": 0.3959,
+        "draw": 0.2797,
+        "away": 0.3244
       },
       "market_probabilities": null,
       "scoreline_top": [
@@ -4448,9 +3528,9 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.4821,
-        "draw": 0.246,
-        "away": 0.2719
+        "home": 0.4853,
+        "draw": 0.2556,
+        "away": 0.2592
       },
       "market_probabilities": null,
       "scoreline_top": [
@@ -4508,14 +3588,14 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.3155,
-        "draw": 0.2767,
-        "away": 0.4079
+        "home": 0.278,
+        "draw": 0.2788,
+        "away": 0.4432
       },
       "market_probabilities": {
-        "home": 0.2645,
-        "draw": 0.2498,
-        "away": 0.4857
+        "home": 0.2603,
+        "draw": 0.2504,
+        "away": 0.4894
       },
       "scoreline_top": [
         {
@@ -4572,9 +3652,9 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.1237,
-        "draw": 0.2067,
-        "away": 0.6696
+        "home": 0.1258,
+        "draw": 0.2176,
+        "away": 0.6566
       },
       "market_probabilities": null,
       "scoreline_top": [
@@ -4632,14 +3712,14 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.2543,
-        "draw": 0.2609,
-        "away": 0.4849
+        "home": 0.2367,
+        "draw": 0.2647,
+        "away": 0.4985
       },
       "market_probabilities": {
-        "home": 0.2021,
-        "draw": 0.2343,
-        "away": 0.5635
+        "home": 0.2002,
+        "draw": 0.2368,
+        "away": 0.563
       },
       "scoreline_top": [
         {
@@ -4696,14 +3776,14 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.5354,
-        "draw": 0.247,
-        "away": 0.2177
+        "home": 0.5265,
+        "draw": 0.2315,
+        "away": 0.242
       },
       "market_probabilities": {
-        "home": 0.5946,
-        "draw": 0.2331,
-        "away": 0.1723
+        "home": 0.5977,
+        "draw": 0.2304,
+        "away": 0.1719
       },
       "scoreline_top": [
         {
@@ -4760,9 +3840,9 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.1584,
-        "draw": 0.2932,
-        "away": 0.5484
+        "home": 0.1606,
+        "draw": 0.2791,
+        "away": 0.5602
       },
       "market_probabilities": null,
       "scoreline_top": [
@@ -4820,9 +3900,9 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.2921,
-        "draw": 0.3038,
-        "away": 0.4041
+        "home": 0.2878,
+        "draw": 0.3211,
+        "away": 0.3911
       },
       "market_probabilities": null,
       "scoreline_top": [
@@ -4880,9 +3960,9 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.5032,
-        "draw": 0.2518,
-        "away": 0.245
+        "home": 0.4547,
+        "draw": 0.2719,
+        "away": 0.2734
       },
       "market_probabilities": null,
       "scoreline_top": [
@@ -4940,9 +4020,9 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.5146,
-        "draw": 0.2258,
-        "away": 0.2596
+        "home": 0.5246,
+        "draw": 0.2216,
+        "away": 0.2538
       },
       "market_probabilities": null,
       "scoreline_top": [
@@ -5000,9 +4080,9 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.8331,
-        "draw": 0.0912,
-        "away": 0.0757
+        "home": 0.8355,
+        "draw": 0.0947,
+        "away": 0.0698
       },
       "market_probabilities": null,
       "scoreline_top": [
@@ -5060,9 +4140,9 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.5682,
-        "draw": 0.2885,
-        "away": 0.1433
+        "home": 0.6112,
+        "draw": 0.2728,
+        "away": 0.116
       },
       "market_probabilities": null,
       "scoreline_top": [
@@ -5120,14 +4200,14 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.8025,
-        "draw": 0.141,
-        "away": 0.0565
+        "home": 0.8059,
+        "draw": 0.1388,
+        "away": 0.0553
       },
       "market_probabilities": {
-        "home": 0.6751,
-        "draw": 0.1937,
-        "away": 0.1312
+        "home": 0.6758,
+        "draw": 0.1938,
+        "away": 0.1304
       },
       "scoreline_top": [
         {
@@ -5185,8 +4265,8 @@
       "snapshot": "24h",
       "probabilities": {
         "home": 0.3265,
-        "draw": 0.3091,
-        "away": 0.3644
+        "draw": 0.2984,
+        "away": 0.3751
       },
       "market_probabilities": null,
       "scoreline_top": [
@@ -5244,9 +4324,9 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.2624,
-        "draw": 0.3267,
-        "away": 0.4109
+        "home": 0.2553,
+        "draw": 0.294,
+        "away": 0.4506
       },
       "market_probabilities": null,
       "scoreline_top": [
@@ -5304,9 +4384,9 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.3351,
-        "draw": 0.2878,
-        "away": 0.3771
+        "home": 0.3402,
+        "draw": 0.28,
+        "away": 0.3798
       },
       "market_probabilities": null,
       "scoreline_top": [
@@ -5364,9 +4444,9 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.876,
-        "draw": 0.0682,
-        "away": 0.0558
+        "home": 0.8808,
+        "draw": 0.0643,
+        "away": 0.0549
       },
       "market_probabilities": null,
       "scoreline_top": [
@@ -5424,9 +4504,9 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.0666,
-        "draw": 0.2039,
-        "away": 0.7295
+        "home": 0.0659,
+        "draw": 0.1974,
+        "away": 0.7366
       },
       "market_probabilities": null,
       "scoreline_top": [
@@ -5484,9 +4564,9 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.4364,
-        "draw": 0.3048,
-        "away": 0.2588
+        "home": 0.4322,
+        "draw": 0.3075,
+        "away": 0.2603
       },
       "market_probabilities": null,
       "scoreline_top": [
@@ -5544,9 +4624,9 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.5146,
-        "draw": 0.2153,
-        "away": 0.2702
+        "home": 0.5247,
+        "draw": 0.208,
+        "away": 0.2673
       },
       "market_probabilities": null,
       "scoreline_top": [
@@ -5604,9 +4684,9 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.4764,
-        "draw": 0.2454,
-        "away": 0.2782
+        "home": 0.4891,
+        "draw": 0.2481,
+        "away": 0.2629
       },
       "market_probabilities": null,
       "scoreline_top": [
@@ -5664,9 +4744,9 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.684,
-        "draw": 0.1692,
-        "away": 0.1468
+        "home": 0.6692,
+        "draw": 0.1739,
+        "away": 0.1568
       },
       "market_probabilities": null,
       "scoreline_top": [
@@ -5724,9 +4804,9 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.4757,
-        "draw": 0.2621,
-        "away": 0.2621
+        "home": 0.5236,
+        "draw": 0.252,
+        "away": 0.2245
       },
       "market_probabilities": null,
       "scoreline_top": [
@@ -5784,9 +4864,9 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.5481,
-        "draw": 0.2357,
-        "away": 0.2162
+        "home": 0.5316,
+        "draw": 0.2371,
+        "away": 0.2313
       },
       "market_probabilities": null,
       "scoreline_top": [
@@ -5844,9 +4924,9 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.5245,
-        "draw": 0.2623,
-        "away": 0.2132
+        "home": 0.5581,
+        "draw": 0.2612,
+        "away": 0.1807
       },
       "market_probabilities": null,
       "scoreline_top": [
@@ -5904,14 +4984,14 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.5212,
-        "draw": 0.2613,
-        "away": 0.2175
+        "home": 0.5074,
+        "draw": 0.2532,
+        "away": 0.2394
       },
       "market_probabilities": {
-        "home": 0.5286,
-        "draw": 0.2579,
-        "away": 0.2135
+        "home": 0.5349,
+        "draw": 0.2613,
+        "away": 0.2038
       },
       "scoreline_top": [
         {
@@ -5968,14 +5048,14 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.6805,
-        "draw": 0.2225,
-        "away": 0.097
+        "home": 0.6746,
+        "draw": 0.2226,
+        "away": 0.1028
       },
       "market_probabilities": {
-        "home": 0.6134,
-        "draw": 0.2213,
-        "away": 0.1653
+        "home": 0.6209,
+        "draw": 0.2218,
+        "away": 0.1573
       },
       "scoreline_top": [
         {
@@ -6032,9 +5112,9 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.8962,
-        "draw": 0.0589,
-        "away": 0.045
+        "home": 0.9006,
+        "draw": 0.0536,
+        "away": 0.0458
       },
       "market_probabilities": null,
       "scoreline_top": [
@@ -6092,9 +5172,9 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.4364,
-        "draw": 0.2544,
-        "away": 0.3092
+        "home": 0.4305,
+        "draw": 0.2663,
+        "away": 0.3032
       },
       "market_probabilities": null,
       "scoreline_top": [
@@ -6152,9 +5232,9 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.3829,
-        "draw": 0.2865,
-        "away": 0.3306
+        "home": 0.3468,
+        "draw": 0.3067,
+        "away": 0.3465
       },
       "market_probabilities": null,
       "scoreline_top": [
@@ -6212,9 +5292,9 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.5988,
-        "draw": 0.192,
-        "away": 0.2092
+        "home": 0.6153,
+        "draw": 0.1844,
+        "away": 0.2004
       },
       "market_probabilities": null,
       "scoreline_top": [
@@ -6272,9 +5352,9 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.337,
-        "draw": 0.2995,
-        "away": 0.3636
+        "home": 0.3372,
+        "draw": 0.2968,
+        "away": 0.3661
       },
       "market_probabilities": null,
       "scoreline_top": [
@@ -6332,9 +5412,9 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.2842,
-        "draw": 0.3269,
-        "away": 0.3889
+        "home": 0.2872,
+        "draw": 0.3402,
+        "away": 0.3726
       },
       "market_probabilities": null,
       "scoreline_top": [
@@ -6392,9 +5472,9 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.4625,
-        "draw": 0.2781,
-        "away": 0.2594
+        "home": 0.4461,
+        "draw": 0.3209,
+        "away": 0.233
       },
       "market_probabilities": null,
       "scoreline_top": [
@@ -6452,9 +5532,9 @@
       "is_neutral": false,
       "snapshot": "24h",
       "probabilities": {
-        "home": 0.8747,
-        "draw": 0.0606,
-        "away": 0.0647
+        "home": 0.8739,
+        "draw": 0.0563,
+        "away": 0.0698
       },
       "market_probabilities": null,
       "scoreline_top": [
@@ -6491,6 +5571,966 @@
         "elo_home": 1881.3,
         "elo_away": 1538.0,
         "elo_diff": 343.3
+      }
+    },
+    {
+      "match_id": "fd-558484",
+      "kickoff_ts_utc": "2026-12-20T11:30:00+00:00",
+      "competition": {
+        "code": "SA",
+        "name": "Serie A"
+      },
+      "home": {
+        "id": "fiorentina",
+        "name": "Fiorentina"
+      },
+      "away": {
+        "id": "bologna",
+        "name": "Bologna"
+      },
+      "venue": null,
+      "is_neutral": false,
+      "snapshot": "24h",
+      "probabilities": {
+        "home": 0.3692,
+        "draw": 0.3156,
+        "away": 0.3152
+      },
+      "market_probabilities": null,
+      "scoreline_top": [
+        {
+          "score": "1-1",
+          "p": 0.1378
+        },
+        {
+          "score": "0-1",
+          "p": 0.1032
+        },
+        {
+          "score": "1-0",
+          "p": 0.1023
+        },
+        {
+          "score": "0-0",
+          "p": 0.0987
+        },
+        {
+          "score": "1-2",
+          "p": 0.0785
+        }
+      ],
+      "expected_goals": {
+        "home": 1.19,
+        "away": 1.2
+      },
+      "derived": {
+        "p_over_2_5": 0.427,
+        "p_btts": 0.4926
+      },
+      "ratings": {
+        "elo_home": 1550.4,
+        "elo_away": 1565.0,
+        "elo_diff": -14.6
+      }
+    },
+    {
+      "match_id": "fd-564795",
+      "kickoff_ts_utc": "2026-12-20T13:00:00+00:00",
+      "competition": {
+        "code": "LL",
+        "name": "La Liga"
+      },
+      "home": {
+        "id": "rayo_vallecano",
+        "name": "Rayo Vallecano"
+      },
+      "away": {
+        "id": "malaga",
+        "name": "M\u00e1laga"
+      },
+      "venue": null,
+      "is_neutral": false,
+      "snapshot": "24h",
+      "probabilities": {
+        "home": 0.5008,
+        "draw": 0.3315,
+        "away": 0.1676
+      },
+      "market_probabilities": null,
+      "scoreline_top": [
+        {
+          "score": "1-1",
+          "p": 0.1272
+        },
+        {
+          "score": "1-0",
+          "p": 0.1197
+        },
+        {
+          "score": "2-0",
+          "p": 0.0978
+        },
+        {
+          "score": "2-1",
+          "p": 0.0938
+        },
+        {
+          "score": "0-0",
+          "p": 0.0876
+        }
+      ],
+      "expected_goals": {
+        "home": 1.55,
+        "away": 0.96
+      },
+      "derived": {
+        "p_over_2_5": 0.4588,
+        "p_btts": 0.4922
+      },
+      "ratings": {
+        "elo_home": 1583.5,
+        "elo_away": 1560.1,
+        "elo_diff": 23.5
+      }
+    },
+    {
+      "match_id": "fd-558487",
+      "kickoff_ts_utc": "2026-12-20T14:00:00+00:00",
+      "competition": {
+        "code": "SA",
+        "name": "Serie A"
+      },
+      "home": {
+        "id": "torino",
+        "name": "Torino"
+      },
+      "away": {
+        "id": "cagliari",
+        "name": "Cagliari"
+      },
+      "venue": null,
+      "is_neutral": false,
+      "snapshot": "24h",
+      "probabilities": {
+        "home": 0.4299,
+        "draw": 0.3359,
+        "away": 0.2341
+      },
+      "market_probabilities": null,
+      "scoreline_top": [
+        {
+          "score": "1-1",
+          "p": 0.1302
+        },
+        {
+          "score": "1-0",
+          "p": 0.1018
+        },
+        {
+          "score": "2-1",
+          "p": 0.0901
+        },
+        {
+          "score": "0-0",
+          "p": 0.0808
+        },
+        {
+          "score": "2-0",
+          "p": 0.0789
+        }
+      ],
+      "expected_goals": {
+        "home": 1.46,
+        "away": 1.14
+      },
+      "derived": {
+        "p_over_2_5": 0.4814,
+        "p_btts": 0.5288
+      },
+      "ratings": {
+        "elo_home": 1541.6,
+        "elo_away": 1497.9,
+        "elo_diff": 43.8
+      }
+    },
+    {
+      "match_id": "fd-558488",
+      "kickoff_ts_utc": "2026-12-20T14:00:00+00:00",
+      "competition": {
+        "code": "SA",
+        "name": "Serie A"
+      },
+      "home": {
+        "id": "venezia",
+        "name": "Venezia FC"
+      },
+      "away": {
+        "id": "monza",
+        "name": "Monza"
+      },
+      "venue": null,
+      "is_neutral": false,
+      "snapshot": "24h",
+      "probabilities": {
+        "home": 0.4656,
+        "draw": 0.2788,
+        "away": 0.2556
+      },
+      "market_probabilities": null,
+      "scoreline_top": [
+        {
+          "score": "1-1",
+          "p": 0.1182
+        },
+        {
+          "score": "2-1",
+          "p": 0.0967
+        },
+        {
+          "score": "1-0",
+          "p": 0.0932
+        },
+        {
+          "score": "2-0",
+          "p": 0.0853
+        },
+        {
+          "score": "1-2",
+          "p": 0.0636
+        }
+      ],
+      "expected_goals": {
+        "home": 1.72,
+        "away": 1.13
+      },
+      "derived": {
+        "p_over_2_5": 0.5437,
+        "p_btts": 0.5629
+      },
+      "ratings": {
+        "elo_home": 1591.8,
+        "elo_away": 1540.2,
+        "elo_diff": 51.7
+      }
+    },
+    {
+      "match_id": "fd-560697",
+      "kickoff_ts_utc": "2026-12-20T14:00:00+00:00",
+      "competition": {
+        "code": "EPL",
+        "name": "Premier League"
+      },
+      "home": {
+        "id": "sunderland",
+        "name": "Sunderland"
+      },
+      "away": {
+        "id": "crystal_palace",
+        "name": "Crystal Palace"
+      },
+      "venue": null,
+      "is_neutral": false,
+      "snapshot": "24h",
+      "probabilities": {
+        "home": 0.452,
+        "draw": 0.276,
+        "away": 0.272
+      },
+      "market_probabilities": null,
+      "scoreline_top": [
+        {
+          "score": "1-1",
+          "p": 0.1408
+        },
+        {
+          "score": "1-0",
+          "p": 0.1287
+        },
+        {
+          "score": "0-0",
+          "p": 0.1242
+        },
+        {
+          "score": "0-1",
+          "p": 0.1084
+        },
+        {
+          "score": "2-0",
+          "p": 0.0787
+        }
+      ],
+      "expected_goals": {
+        "home": 1.16,
+        "away": 0.99
+      },
+      "derived": {
+        "p_over_2_5": 0.3623,
+        "p_btts": 0.4371
+      },
+      "ratings": {
+        "elo_home": 1565.9,
+        "elo_away": 1538.9,
+        "elo_diff": 27.0
+      }
+    },
+    {
+      "match_id": "fd-560694",
+      "kickoff_ts_utc": "2026-12-20T14:00:00+00:00",
+      "competition": {
+        "code": "EPL",
+        "name": "Premier League"
+      },
+      "home": {
+        "id": "nottingham_forest",
+        "name": "Nottingham"
+      },
+      "away": {
+        "id": "everton",
+        "name": "Everton"
+      },
+      "venue": null,
+      "is_neutral": false,
+      "snapshot": "24h",
+      "probabilities": {
+        "home": 0.4241,
+        "draw": 0.2741,
+        "away": 0.3018
+      },
+      "market_probabilities": null,
+      "scoreline_top": [
+        {
+          "score": "1-1",
+          "p": 0.1349
+        },
+        {
+          "score": "1-0",
+          "p": 0.1164
+        },
+        {
+          "score": "0-0",
+          "p": 0.0969
+        },
+        {
+          "score": "2-1",
+          "p": 0.0875
+        },
+        {
+          "score": "0-1",
+          "p": 0.0871
+        }
+      ],
+      "expected_goals": {
+        "home": 1.36,
+        "away": 1.04
+      },
+      "derived": {
+        "p_over_2_5": 0.4317,
+        "p_btts": 0.4883
+      },
+      "ratings": {
+        "elo_home": 1628.0,
+        "elo_away": 1602.1,
+        "elo_diff": 25.9
+      }
+    },
+    {
+      "match_id": "fd-560693",
+      "kickoff_ts_utc": "2026-12-20T14:00:00+00:00",
+      "competition": {
+        "code": "EPL",
+        "name": "Premier League"
+      },
+      "home": {
+        "id": "brighton",
+        "name": "Brighton Hove"
+      },
+      "away": {
+        "id": "ipswich",
+        "name": "Ipswich Town"
+      },
+      "venue": null,
+      "is_neutral": false,
+      "snapshot": "24h",
+      "probabilities": {
+        "home": 0.6261,
+        "draw": 0.233,
+        "away": 0.1409
+      },
+      "market_probabilities": null,
+      "scoreline_top": [
+        {
+          "score": "2-0",
+          "p": 0.1067
+        },
+        {
+          "score": "2-1",
+          "p": 0.0958
+        },
+        {
+          "score": "3-0",
+          "p": 0.0851
+        },
+        {
+          "score": "1-0",
+          "p": 0.085
+        },
+        {
+          "score": "1-1",
+          "p": 0.0843
+        }
+      ],
+      "expected_goals": {
+        "home": 2.39,
+        "away": 0.9
+      },
+      "derived": {
+        "p_over_2_5": 0.6383,
+        "p_btts": 0.5425
+      },
+      "ratings": {
+        "elo_home": 1638.4,
+        "elo_away": 1541.8,
+        "elo_diff": 96.7
+      }
+    },
+    {
+      "match_id": "fd-565897",
+      "kickoff_ts_utc": "2026-12-20T14:30:00+00:00",
+      "competition": {
+        "code": "BL",
+        "name": "Bundesliga"
+      },
+      "home": {
+        "id": "freiburg",
+        "name": "Freiburg"
+      },
+      "away": {
+        "id": "stuttgart",
+        "name": "Stuttgart"
+      },
+      "venue": null,
+      "is_neutral": false,
+      "snapshot": "24h",
+      "probabilities": {
+        "home": 0.3665,
+        "draw": 0.2591,
+        "away": 0.3744
+      },
+      "market_probabilities": null,
+      "scoreline_top": [
+        {
+          "score": "1-1",
+          "p": 0.0985
+        },
+        {
+          "score": "1-2",
+          "p": 0.0891
+        },
+        {
+          "score": "2-1",
+          "p": 0.0722
+        },
+        {
+          "score": "2-2",
+          "p": 0.0687
+        },
+        {
+          "score": "0-2",
+          "p": 0.0577
+        }
+      ],
+      "expected_goals": {
+        "home": 1.54,
+        "away": 1.9
+      },
+      "derived": {
+        "p_over_2_5": 0.669,
+        "p_btts": 0.6739
+      },
+      "ratings": {
+        "elo_home": 1572.3,
+        "elo_away": 1707.1,
+        "elo_diff": -134.8
+      }
+    },
+    {
+      "match_id": "fd-564794",
+      "kickoff_ts_utc": "2026-12-20T15:15:00+00:00",
+      "competition": {
+        "code": "LL",
+        "name": "La Liga"
+      },
+      "home": {
+        "id": "celta",
+        "name": "Celta"
+      },
+      "away": {
+        "id": "atletico_madrid",
+        "name": "Atleti"
+      },
+      "venue": null,
+      "is_neutral": false,
+      "snapshot": "24h",
+      "probabilities": {
+        "home": 0.3009,
+        "draw": 0.3123,
+        "away": 0.3868
+      },
+      "market_probabilities": null,
+      "scoreline_top": [
+        {
+          "score": "1-1",
+          "p": 0.1259
+        },
+        {
+          "score": "1-2",
+          "p": 0.088
+        },
+        {
+          "score": "0-1",
+          "p": 0.0856
+        },
+        {
+          "score": "2-1",
+          "p": 0.0779
+        },
+        {
+          "score": "1-0",
+          "p": 0.075
+        }
+      ],
+      "expected_goals": {
+        "home": 1.3,
+        "away": 1.47
+      },
+      "derived": {
+        "p_over_2_5": 0.5241,
+        "p_btts": 0.5671
+      },
+      "ratings": {
+        "elo_home": 1542.8,
+        "elo_away": 1649.7,
+        "elo_diff": -106.9
+      }
+    },
+    {
+      "match_id": "fd-560699",
+      "kickoff_ts_utc": "2026-12-20T16:30:00+00:00",
+      "competition": {
+        "code": "EPL",
+        "name": "Premier League"
+      },
+      "home": {
+        "id": "arsenal",
+        "name": "Arsenal"
+      },
+      "away": {
+        "id": "man_united",
+        "name": "Man United"
+      },
+      "venue": null,
+      "is_neutral": false,
+      "snapshot": "24h",
+      "probabilities": {
+        "home": 0.5911,
+        "draw": 0.195,
+        "away": 0.2139
+      },
+      "market_probabilities": null,
+      "scoreline_top": [
+        {
+          "score": "2-0",
+          "p": 0.1176
+        },
+        {
+          "score": "1-0",
+          "p": 0.1111
+        },
+        {
+          "score": "1-1",
+          "p": 0.102
+        },
+        {
+          "score": "2-1",
+          "p": 0.0981
+        },
+        {
+          "score": "3-0",
+          "p": 0.0793
+        }
+      ],
+      "expected_goals": {
+        "home": 2.02,
+        "away": 0.83
+      },
+      "derived": {
+        "p_over_2_5": 0.5441,
+        "p_btts": 0.496
+      },
+      "ratings": {
+        "elo_home": 1876.0,
+        "elo_away": 1734.0,
+        "elo_diff": 142.0
+      }
+    },
+    {
+      "match_id": "fd-565900",
+      "kickoff_ts_utc": "2026-12-20T16:30:00+00:00",
+      "competition": {
+        "code": "BL",
+        "name": "Bundesliga"
+      },
+      "home": {
+        "id": "union_berlin",
+        "name": "Union Berlin"
+      },
+      "away": {
+        "id": "hoffenheim",
+        "name": "Hoffenheim"
+      },
+      "venue": null,
+      "is_neutral": false,
+      "snapshot": "24h",
+      "probabilities": {
+        "home": 0.282,
+        "draw": 0.3179,
+        "away": 0.4002
+      },
+      "market_probabilities": null,
+      "scoreline_top": [
+        {
+          "score": "1-1",
+          "p": 0.1076
+        },
+        {
+          "score": "1-2",
+          "p": 0.0908
+        },
+        {
+          "score": "2-1",
+          "p": 0.0742
+        },
+        {
+          "score": "2-2",
+          "p": 0.0659
+        },
+        {
+          "score": "0-1",
+          "p": 0.065
+        }
+      ],
+      "expected_goals": {
+        "home": 1.45,
+        "away": 1.78
+      },
+      "derived": {
+        "p_over_2_5": 0.626,
+        "p_btts": 0.6417
+      },
+      "ratings": {
+        "elo_home": 1464.1,
+        "elo_away": 1607.6,
+        "elo_diff": -143.5
+      }
+    },
+    {
+      "match_id": "fd-558485",
+      "kickoff_ts_utc": "2026-12-20T17:00:00+00:00",
+      "competition": {
+        "code": "SA",
+        "name": "Serie A"
+      },
+      "home": {
+        "id": "genoa",
+        "name": "Genoa"
+      },
+      "away": {
+        "id": "udinese",
+        "name": "Udinese"
+      },
+      "venue": null,
+      "is_neutral": false,
+      "snapshot": "24h",
+      "probabilities": {
+        "home": 0.3359,
+        "draw": 0.3103,
+        "away": 0.3537
+      },
+      "market_probabilities": null,
+      "scoreline_top": [
+        {
+          "score": "1-1",
+          "p": 0.138
+        },
+        {
+          "score": "0-1",
+          "p": 0.1049
+        },
+        {
+          "score": "1-0",
+          "p": 0.1021
+        },
+        {
+          "score": "0-0",
+          "p": 0.0998
+        },
+        {
+          "score": "1-2",
+          "p": 0.0789
+        }
+      ],
+      "expected_goals": {
+        "home": 1.17,
+        "away": 1.2
+      },
+      "derived": {
+        "p_over_2_5": 0.4241,
+        "p_btts": 0.4901
+      },
+      "ratings": {
+        "elo_home": 1507.5,
+        "elo_away": 1629.2,
+        "elo_diff": -121.7
+      }
+    },
+    {
+      "match_id": "fd-564790",
+      "kickoff_ts_utc": "2026-12-20T17:30:00+00:00",
+      "competition": {
+        "code": "LL",
+        "name": "La Liga"
+      },
+      "home": {
+        "id": "alaves",
+        "name": "Alav\u00e9s"
+      },
+      "away": {
+        "id": "elche",
+        "name": "Elche"
+      },
+      "venue": null,
+      "is_neutral": false,
+      "snapshot": "24h",
+      "probabilities": {
+        "home": 0.5023,
+        "draw": 0.2762,
+        "away": 0.2215
+      },
+      "market_probabilities": null,
+      "scoreline_top": [
+        {
+          "score": "1-1",
+          "p": 0.1164
+        },
+        {
+          "score": "2-1",
+          "p": 0.0968
+        },
+        {
+          "score": "1-0",
+          "p": 0.0898
+        },
+        {
+          "score": "2-0",
+          "p": 0.0837
+        },
+        {
+          "score": "1-2",
+          "p": 0.064
+        }
+      ],
+      "expected_goals": {
+        "home": 1.75,
+        "away": 1.16
+      },
+      "derived": {
+        "p_over_2_5": 0.5559,
+        "p_btts": 0.5724
+      },
+      "ratings": {
+        "elo_home": 1552.1,
+        "elo_away": 1496.4,
+        "elo_diff": 55.7
+      }
+    },
+    {
+      "match_id": "fd-564789",
+      "kickoff_ts_utc": "2026-12-20T17:30:00+00:00",
+      "competition": {
+        "code": "LL",
+        "name": "La Liga"
+      },
+      "home": {
+        "id": "getafe",
+        "name": "Getafe"
+      },
+      "away": {
+        "id": "levante",
+        "name": "Levante"
+      },
+      "venue": null,
+      "is_neutral": false,
+      "snapshot": "24h",
+      "probabilities": {
+        "home": 0.4473,
+        "draw": 0.2978,
+        "away": 0.2549
+      },
+      "market_probabilities": null,
+      "scoreline_top": [
+        {
+          "score": "0-0",
+          "p": 0.1634
+        },
+        {
+          "score": "1-0",
+          "p": 0.1553
+        },
+        {
+          "score": "1-1",
+          "p": 0.1397
+        },
+        {
+          "score": "0-1",
+          "p": 0.121
+        },
+        {
+          "score": "2-0",
+          "p": 0.0841
+        }
+      ],
+      "expected_goals": {
+        "home": 1.04,
+        "away": 0.82
+      },
+      "derived": {
+        "p_over_2_5": 0.2842,
+        "p_btts": 0.3676
+      },
+      "ratings": {
+        "elo_home": 1546.4,
+        "elo_away": 1561.1,
+        "elo_diff": -14.7
+      }
+    },
+    {
+      "match_id": "fd-565893",
+      "kickoff_ts_utc": "2026-12-20T18:30:00+00:00",
+      "competition": {
+        "code": "BL",
+        "name": "Bundesliga"
+      },
+      "home": {
+        "id": "schalke",
+        "name": "Schalke"
+      },
+      "away": {
+        "id": "mgladbach",
+        "name": "M'gladbach"
+      },
+      "venue": null,
+      "is_neutral": false,
+      "snapshot": "24h",
+      "probabilities": {
+        "home": 0.3723,
+        "draw": 0.2851,
+        "away": 0.3427
+      },
+      "market_probabilities": null,
+      "scoreline_top": [
+        {
+          "score": "1-1",
+          "p": 0.139
+        },
+        {
+          "score": "1-0",
+          "p": 0.113
+        },
+        {
+          "score": "0-0",
+          "p": 0.106
+        },
+        {
+          "score": "0-1",
+          "p": 0.1021
+        },
+        {
+          "score": "2-1",
+          "p": 0.08
+        }
+      ],
+      "expected_goals": {
+        "home": 1.21,
+        "away": 1.1
+      },
+      "derived": {
+        "p_over_2_5": 0.4071,
+        "p_btts": 0.4755
+      },
+      "ratings": {
+        "elo_home": 1545.3,
+        "elo_away": 1500.0,
+        "elo_diff": 45.2
+      }
+    },
+    {
+      "match_id": "fd-558483",
+      "kickoff_ts_utc": "2026-12-20T19:45:00+00:00",
+      "competition": {
+        "code": "SA",
+        "name": "Serie A"
+      },
+      "home": {
+        "id": "atalanta",
+        "name": "Atalanta"
+      },
+      "away": {
+        "id": "napoli",
+        "name": "Napoli"
+      },
+      "venue": null,
+      "is_neutral": false,
+      "snapshot": "24h",
+      "probabilities": {
+        "home": 0.4609,
+        "draw": 0.257,
+        "away": 0.2821
+      },
+      "market_probabilities": null,
+      "scoreline_top": [
+        {
+          "score": "1-1",
+          "p": 0.1353
+        },
+        {
+          "score": "1-0",
+          "p": 0.1131
+        },
+        {
+          "score": "0-0",
+          "p": 0.0957
+        },
+        {
+          "score": "0-1",
+          "p": 0.0886
+        },
+        {
+          "score": "2-1",
+          "p": 0.0866
+        }
+      ],
+      "expected_goals": {
+        "home": 1.35,
+        "away": 1.07
+      },
+      "derived": {
+        "p_over_2_5": 0.4355,
+        "p_btts": 0.4936
+      },
+      "ratings": {
+        "elo_home": 1675.9,
+        "elo_away": 1687.4,
+        "elo_diff": -11.6
       }
     }
   ]
